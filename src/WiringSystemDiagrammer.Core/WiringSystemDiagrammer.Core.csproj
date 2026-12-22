@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>WiringSystemDiagrammer.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WiringSystemDiagrammer</RootNamespace>
+    <AssemblyName>WiringSystemDiagrammer</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <ProjectReference Include="..\WiringSystemDiagrammer.Core\WiringSystemDiagrammer.Core.csproj" />
+  </ItemGroup>
+</Project>
