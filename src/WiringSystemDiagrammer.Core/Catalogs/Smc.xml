@@ -1,0 +1,3200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog FormatVersion="1">
+  <Items>
+    <CatalogItem CatalogId="SMC:EX9-AC010EN-PSRJ" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010EN-PSRJ</Model>
+      <Name>フィールドバス M12 Dオス - RJ45</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。M12-1→RJ45-1、2→3、3→2、4→6。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="Rj45" Gender="Male" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="橙" Signal="TD-" />
+            <Pin No="3" Wire="白/緑" Signal="RD+" />
+            <Pin No="6" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="白/緑" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020EN-PSRJ" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020EN-PSRJ</Model>
+      <Name>フィールドバス M12 Dオス - RJ45</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。M12-1→RJ45-1、2→3、3→2、4→6。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="Rj45" Gender="Male" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="橙" Signal="TD-" />
+            <Pin No="3" Wire="白/緑" Signal="RD+" />
+            <Pin No="6" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="白/緑" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030EN-PSRJ" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030EN-PSRJ</Model>
+      <Name>フィールドバス M12 Dオス - RJ45</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。M12-1→RJ45-1、2→3、3→2、4→6。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="Rj45" Gender="Male" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="橙" Signal="TD-" />
+            <Pin No="3" Wire="白/緑" Signal="RD+" />
+            <Pin No="6" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="白/緑" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050EN-PSRJ" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050EN-PSRJ</Model>
+      <Name>フィールドバス M12 Dオス - RJ45</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。M12-1→RJ45-1、2→3、3→2、4→6。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="Rj45" Gender="Male" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="橙" Signal="TD-" />
+            <Pin No="3" Wire="白/緑" Signal="RD+" />
+            <Pin No="6" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="白/緑" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100EN-PSRJ" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100EN-PSRJ</Model>
+      <Name>フィールドバス M12 Dオス - RJ45</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。M12-1→RJ45-1、2→3、3→2、4→6。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="Rj45" Gender="Male" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="橙" Signal="TD-" />
+            <Pin No="3" Wire="白/緑" Signal="RD+" />
+            <Pin No="6" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="白/橙" Signal="TD+" />
+            <Pin No="2" Wire="白/緑" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="緑" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100EN-PSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100EN-PSPS</Model>
+      <Name>フィールドバス M12 Dオス 両端 ストレート</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100EN-PAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100EN-PAPA</Model>
+      <Name>フィールドバス M12 Dオス 両端 アングル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1446566" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1446566</Model>
+      <Name>フィールドバス M12 Dオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="黄" Signal="TD+" />
+            <Pin No="2" Wire="白" Signal="RD+" />
+            <Pin No="3" Wire="橙" Signal="TD-" />
+            <Pin No="4" Wire="青" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1446553" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1446553</Model>
+      <Name>Ethernet M12 Dオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="D" ImageId="">
+            <Pin No="1" Wire="" Signal="TD+" />
+            <Pin No="2" Wire="" Signal="RD+" />
+            <Pin No="3" Wire="" Signal="TD-" />
+            <Pin No="4" Wire="" Signal="RD-" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1567720" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1567720</Model>
+      <Name>CC-Link M12 Aメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1567717" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1567717</Model>
+      <Name>CC-Link M12 Aオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075526" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075526</Model>
+      <Name>CC-Link M12 Aオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="SLD" />
+            <Pin No="2" Wire="" Signal="DB" />
+            <Pin No="3" Wire="" Signal="DG" />
+            <Pin No="4" Wire="" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075527" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075527</Model>
+      <Name>CC-Link M12 Aメス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="SLD" />
+            <Pin No="2" Wire="" Signal="DB" />
+            <Pin No="3" Wire="" Signal="DG" />
+            <Pin No="4" Wire="" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557633" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557633</Model>
+      <Name>DeviceNet M12 Aメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557646" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557646</Model>
+      <Name>DeviceNet M12 Aオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075528" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075528</Model>
+      <Name>DeviceNet M12 Aオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="DRAIN" />
+            <Pin No="2" Wire="" Signal="V+" />
+            <Pin No="3" Wire="" Signal="V-" />
+            <Pin No="4" Wire="" Signal="CAN_H" />
+            <Pin No="5" Wire="" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075529" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075529</Model>
+      <Name>DeviceNet M12 Aメス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="DRAIN" />
+            <Pin No="2" Wire="" Signal="V+" />
+            <Pin No="3" Wire="" Signal="V-" />
+            <Pin No="4" Wire="" Signal="CAN_H" />
+            <Pin No="5" Wire="" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557688" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557688</Model>
+      <Name>PROFIBUS DP M12 Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。シールドはナットへ接続。ピン 1・3・5 は未使用。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="2" Coding="" ImageId="">
+            <Pin No="2" Wire="緑" Signal="A Line" />
+            <Pin No="4" Wire="赤" Signal="B Line" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="2" Wire="緑" Signal="A Line" />
+            <Pin No="4" Wire="赤" Signal="B Line" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557691" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557691</Model>
+      <Name>PROFIBUS DP M12 Bオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。シールドはナットへ接続。ピン 1・3・5 は未使用。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="2" Coding="" ImageId="">
+            <Pin No="2" Wire="緑" Signal="A Line" />
+            <Pin No="4" Wire="赤" Signal="B Line" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="2" Wire="緑" Signal="A Line" />
+            <Pin No="4" Wire="赤" Signal="B Line" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075530" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075530</Model>
+      <Name>PROFIBUS DP M12 Bオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="2" Wire="" Signal="A Line" />
+            <Pin No="4" Wire="" Signal="B Line" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1075531" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1075531</Model>
+      <Name>PROFIBUS DP M12 Bメス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="2" Wire="" Signal="A Line" />
+            <Pin No="4" Wire="" Signal="B Line" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100MJ-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100MJ-SSPS</Model>
+      <Name>CC-Link M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100MJ-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100MJ-SAPA</Model>
+      <Name>CC-Link M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="SLD" />
+            <Pin No="2" Wire="白" Signal="DB" />
+            <Pin No="3" Wire="黄" Signal="DG" />
+            <Pin No="4" Wire="青" Signal="DA" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC005DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC005DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC020DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC020DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100DN-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100DN-SSPS</Model>
+      <Name>DeviceNet M12 Aオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC100DN-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC100DN-SAPA</Model>
+      <Name>DeviceNet M12 Aオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="シールド" Signal="DRAIN" />
+            <Pin No="2" Wire="赤" Signal="V+" />
+            <Pin No="3" Wire="黒" Signal="V-" />
+            <Pin No="4" Wire="白" Signal="CAN_H" />
+            <Pin No="5" Wire="青" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557675" Category="Other">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557675</Model>
+      <Name>DeviceNet 終端抵抗 M12 Aオス</Name>
+      <TagPrefix>X</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="接続口" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="DRAIN" />
+            <Pin No="2" Wire="" Signal="V+" />
+            <Pin No="3" Wire="" Signal="V-" />
+            <Pin No="4" Wire="" Signal="CAN_H" />
+            <Pin No="5" Wire="" Signal="CAN_L" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557727" Category="Other">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557727</Model>
+      <Name>PROFIBUS DP 終端抵抗 M12 Bオス</Name>
+      <TagPrefix>X</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="接続口" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="2" Wire="" Signal="A Line" />
+            <Pin No="4" Wire="" Signal="B Line" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1564927" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1564927</Model>
+      <Name>電源 M12 5P Bメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1564930" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1564930</Model>
+      <Name>電源 M12 5P Bメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1564943" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1564943</Model>
+      <Name>電源 M12 5P Bメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1564969" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1564969</Model>
+      <Name>電源 M12 5P Bメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（出力用）" />
+            <Pin No="2" Wire="白" Signal="0V（出力用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御・入力用）" />
+            <Pin No="5" Wire="灰" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1558810" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1558810</Model>
+      <Name>電源 7/8インチ 5Pメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1558823" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1558823</Model>
+      <Name>電源 7/8インチ 5Pメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1558836" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1558836</Model>
+      <Name>電源 7/8インチ 5Pメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1558849" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1558849</Model>
+      <Name>電源 7/8インチ 5Pメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="赤/白" Signal="0V（出力・バルブ用）" />
+            <Pin No="2" Wire="赤" Signal="0V（制御・入力用）" />
+            <Pin No="3" Wire="緑" Signal="FE" />
+            <Pin No="4" Wire="赤/橙" Signal="24V DC（制御・入力用）" />
+            <Pin No="5" Wire="赤/黒" Signal="24V DC（出力・バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1415999" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1415999</Model>
+      <Name>電源 7/8インチ 4Pメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1415996" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1415996</Model>
+      <Name>電源 7/8インチ 4Pメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1416000" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1416000</Model>
+      <Name>電源 7/8インチ 4Pメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1415997" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1415997</Model>
+      <Name>電源 7/8インチ 4Pメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>6</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="赤" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="緑" Signal="24V DC（制御・入力用）" />
+            <Pin No="3" Wire="白" Signal="0V（制御・入力用）" />
+            <Pin No="4" Wire="黒" Signal="0V（バルブ用）" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1578081" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1578081</Model>
+      <Name>電源 7/8インチ 5Pメス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。結線は使用者が行うため線色は空欄。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="Inch78" Gender="Female" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AP010-S" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AP010-S</Model>
+      <Name>電源 M12 5P Aメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けは接続機種により異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AP010-A" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AP010-A</Model>
+      <Name>電源 M12 5P Aメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けは接続機種により異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AP050-S" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AP050-S</Model>
+      <Name>電源 M12 5P Aメス - バラ線 ストレート</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けは接続機種により異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AP050-A" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AP050-A</Model>
+      <Name>電源 M12 5P Aメス - バラ線 アングル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けは接続機種により異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401807" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401807</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>1.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401808" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401808</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401809" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401809</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="24V DC（バルブ用）" />
+            <Pin No="2" Wire="白" Signal="0V（バルブ用）" />
+            <Pin No="3" Wire="青" Signal="24V DC（制御用）" />
+            <Pin No="4" Wire="黒" Signal="0V（制御用）" />
+            <Pin No="5" Wire="緑/黄" Signal="未接続" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401804" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401804</Model>
+      <Name>電源 M12 5P Aメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>1.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けはカタログ参照。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401805" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401805</Model>
+      <Name>電源 M12 5P Aメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けはカタログ参照。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1401806" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1401806</Model>
+      <Name>電源 M12 5P Aメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。信号の割り付けはカタログ参照。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="緑/黄" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010-1" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010-1</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030-1" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030-1</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050-1" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050-1</Model>
+      <Name>電源 M12 5P Bメス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010-7" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010-7</Model>
+      <Name>電源 M12 5P Aオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030-7" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030-7</Model>
+      <Name>電源 M12 5P Aオス - バラ線</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="5" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC002-2" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC002-2</Model>
+      <Name>SIユニット - パワーブロック M12 Bオス - Bメス</Name>
+      <TagPrefix />
+      <LengthM>0.2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC002-3" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC002-3</Model>
+      <Name>SIユニット - パワーブロック M12 Bオス - Aメス</Name>
+      <TagPrefix />
+      <LengthM>0.2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC002-4" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC002-4</Model>
+      <Name>SIユニット - パワーブロック M12 Bオス - 4P Aメス</Name>
+      <TagPrefix />
+      <LengthM>0.2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。オス2→メス3。他のピンは未接続。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="2" Wire="白" Signal="相手3" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="3" Wire="白" Signal="相手2" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC010-5" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC010-5</Model>
+      <Name>AS-Interface電源 M12 4P Aオス - 5P Bメス</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。メス2→オス3。他のピンは未接続。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="3" Wire="白" Signal="相手2" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="2" Wire="白" Signal="相手3" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC030-5" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC030-5</Model>
+      <Name>AS-Interface電源 M12 4P Aオス - 5P Bメス</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。メス2→オス3。他のピンは未接続。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="3" Wire="白" Signal="相手2" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="2" Wire="白" Signal="相手3" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX9-AC050-5" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX9-AC050-5</Model>
+      <Name>AS-Interface電源 M12 4P Aオス - 5P Bメス</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。メス2→オス3。他のピンは未接続。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="3" Wire="白" Signal="相手2" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="B" ImageId="">
+            <Pin No="1" Wire="茶" Signal="相手1" />
+            <Pin No="2" Wire="白" Signal="相手3" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC003-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC003-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC003-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC003-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC005-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC005-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC005-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC005-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC010-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC010-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC010-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC010-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC030-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC030-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC030-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC030-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC050-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC050-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC050-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC050-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC100-SSPS" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC100-SSPS</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス ストレート</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC100-SAPA" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC100-SAPA</Model>
+      <Name>EX500 分岐ケーブル M12 8Pオス - メス アングル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="シールド" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:EX500-AC000-S" Category="Other">
+      <Maker>SMC</Maker>
+      <Model>EX500-AC000-S</Model>
+      <Name>EX500 終端プラグ M12 8Pオス</Name>
+      <TagPrefix>X</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="接続口" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+            <Pin No="6" Wire="" Signal="" />
+            <Pin No="7" Wire="" Signal="" />
+            <Pin No="8" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557769" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557769</Model>
+      <Name>M12 4Pオス - メス</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。同番号直結。線色は資料に記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557772" Category="RelayCable">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557772</Model>
+      <Name>M8 3Pオス - メス</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。同番号直結。線色は資料に記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M8" Gender="Male" Pins="3" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="3" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557730" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557730</Model>
+      <Name>M8 3Pオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="3" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Male" Pins="3" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557743" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557743</Model>
+      <Name>M12 4Pオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557756" Category="RelayConnector">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557756</Model>
+      <Name>M12 4Pオス 現地組立</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557785" Category="Branch">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557785</Model>
+      <Name>M12 Y型分岐 5Pメス×2 - 5Pオス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="②-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="①-4" />
+            <Pin No="5" Wire="" Signal="共通" />
+          </End>
+        </Port>
+        <Port Id="2" Name="①" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="4と内部短絡" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+            <Pin No="5" Wire="" Signal="共通" />
+          </End>
+        </Port>
+        <Port Id="3" Name="②" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="4と内部短絡" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+            <Pin No="5" Wire="" Signal="共通" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="SMC:PCA-1557798" Category="Branch">
+      <Maker>SMC</Maker>
+      <Model>PCA-1557798</Model>
+      <Name>Y型分岐 M8 3Pメス×2 - M12 4Pオス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: SMC カタログ M8/M12 コネクタ・付属品 fbus-p216-249（2026-12-23 確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="②-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="①-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="①" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="3" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+        <Port Id="3" Name="②" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="3" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+  </Items>
+</Catalog>

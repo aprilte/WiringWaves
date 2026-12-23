@@ -1,0 +1,510 @@
+series	model	name	category	end	twin	url
+pr-g	PR-G51N	アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G56N	アンプ内蔵型光電センサ 透過 (スリット内蔵)	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G61N	アンプ内蔵型光電センサ 回帰反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G41N	アンプ内蔵型光電センサ 拡散反射 (長距離)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G42N	アンプ内蔵型光電センサ 拡散反射 (近距離)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G51CN	アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G51P	アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G61P	アンプ内蔵型光電センサ 回帰反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G51CP	アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G61CP	アンプ内蔵型光電センサ 回帰反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G41CP	アンプ内蔵型光電センサ 拡散反射 (長距離)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-g	PR-G42CP	アンプ内蔵型光電センサ 拡散反射 (近距離)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-g/specs/
+pr-m_f	PR-M51N1	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB15N1	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB30N1	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-F51N1	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB15N1	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB30N1	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-M51N3	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB15N3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB30N3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-F51N3	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB15N3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB30N3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-M51CN	超小型アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB15CN	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB30CN	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-F51CN	超小型アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB15CN	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB30CN	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-M51P3	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB15P3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB30P3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-F51P3	超小型アンプ内蔵型光電センサ 透過	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB15P3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB30P3	超小型アンプ内蔵型光電センサ BGS反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-M51CP	超小型アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB15CP	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-MB30CP	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-F51CP	超小型アンプ内蔵型光電センサ 透過	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB15CP	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pr-m_f	PR-FB30CP	超小型アンプ内蔵型光電センサ BGS反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pr-m_f/specs/
+pz-g	PZ-G51CN	アンプ内蔵型光電センサ 透過型 標準	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52CN	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41CN	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42CN	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101CN	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102CN	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61CN	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62CN	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51CP	アンプ内蔵型光電センサ 透過型 標準	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52CP	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	M8-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41CP	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42CP	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101CP	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102CP	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61CP	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62CP	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51EN	アンプ内蔵型光電センサ 透過型 標準	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52EN	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41EN	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42EN	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101EN	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102EN	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61EN	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62EN	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51EP	アンプ内蔵型光電センサ 透過型 標準	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52EP	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41EP	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42EP	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101EP	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102EP	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61EP	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62EP	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51B	アンプ内蔵型光電センサ 透過型 標準	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52B	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41B	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42B	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101B	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102B	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61B	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62B	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51CB	アンプ内蔵型光電センサ 透過型 標準	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52CB	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	M12-4	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41CB	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42CB	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101CB	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102CB	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61CB	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62CB	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51N	アンプ内蔵型光電センサ 透過型 標準	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52N	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41N	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42N	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101N	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102N	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61N	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62N	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G51P	アンプ内蔵型光電センサ 透過型 標準	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G52P	アンプ内蔵型光電センサ 透過型 ハイパワー	Sensor	W0	T	https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G41P	アンプ内蔵型光電センサ 反射型 拡散反射 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G42P	アンプ内蔵型光電センサ 反射型 拡散反射 近距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G101P	アンプ内蔵型光電センサ 反射型 狭視界	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G102P	アンプ内蔵型光電センサ 反射型 限定反射	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G61P	アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+pz-g	PZ-G62P	アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/pz-g/specs/
+lr-z	LR-ZH500N	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB250AN	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB100N	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZH500CN	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB250CN	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB100CN	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZH500P	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB250AP	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB100P	アンプ内蔵型CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZH500CP	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB250CP	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-z	LR-ZB100CP	アンプ内蔵型CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-z/specs/
+lr-t	LR-TB2000	アンプ内蔵型TOFレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-t	LR-TB2000C	アンプ内蔵型TOFレーザセンサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-t	LR-TB2000CL	アンプ内蔵型TOFレーザセンサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-t	LR-TB5000	アンプ内蔵型TOFレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-t	LR-TB5000C	アンプ内蔵型TOFレーザセンサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-t	LR-TB5000CL	アンプ内蔵型TOFレーザセンサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/laser/lr-t/specs/
+lr-w	LR-W500	ホワイトスポット光電センサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-w	LR-W500C	ホワイトスポット光電センサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-w	LR-W70	ホワイトスポット光電センサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-w	LR-W70C	ホワイトスポット光電センサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-w	LR-WF10	ホワイトスポット光電センサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-w	LR-WF10C	ホワイトスポット光電センサ	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/photoelectric/lr-w/specs/
+lr-x	LR-X50	CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X100	CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X250	CMOSレーザセンサ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X50C	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X100C	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X250C	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X50CG	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X100CG	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-X250CG	CMOSレーザセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-XN11N	CMOSレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-XN12N	CMOSレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-XN11P	CMOSレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-XN12P	CMOSレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+lr-x	LR-XN11C	CMOSレーザセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lr-x/specs/
+fs-n	FS-N11N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N12N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N11CN	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N12CN	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N13N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N14N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N11MN	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N11P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N12P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N11CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N12CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N13P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N14P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N13CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N14CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N15CN	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n	FS-N15CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n/specs/
+fs-n40	FS-N41N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N42N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N43N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N44N	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N41P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N42P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N43P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N44P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-n40	FS-N41C	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-n40/specs/
+fs-v30	FS-V31	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V32	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V31C	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V32C	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V33	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V34	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V33C	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V34C	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V31P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V32P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V31CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V32CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V33P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V34P	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V33CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V34CP	デジタルファイバセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+fs-v30	FS-V31M	デジタルファイバセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/fiber-optic/fs-v30/specs/
+lv-n	LV-N11N	汎用タイプデジタルレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N12N	汎用タイプデジタルレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N11CN	汎用タイプデジタルレーザセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N12CN	汎用タイプデジタルレーザセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N11MN	汎用タイプデジタルレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N11P	汎用タイプデジタルレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N12P	汎用タイプデジタルレーザセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N11CP	汎用タイプデジタルレーザセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+lv-n	LV-N12CP	汎用タイプデジタルレーザセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/laser/lv-n/specs/
+ps-n	PS-N11N	アンプ分離型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N12N	アンプ分離型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N11CN	アンプ分離型光電センサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N12CN	アンプ分離型光電センサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N11P	アンプ分離型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N12P	アンプ分離型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N11CP	アンプ分離型光電センサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+ps-n	PS-N12CP	アンプ分離型光電センサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/ps-n/specs/
+px	PX-10	耐油・防水型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/px/specs/
+px	PX-10P	耐油・防水型光電センサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/sensor/photoelectric/px/specs/
+er	ER-08P	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08PNC	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08P(5000)	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08PC	長距離近接センサ 超長距離シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08TPC	長距離近接センサ 超長距離シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08P03C	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12P	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12PNC	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12P(5000)	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12PC	長距離近接センサ 超長距離シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12TPC	長距離近接センサ 超長距離シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12P03C	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18P	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18PNC	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18P(5000)	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18PC	長距離近接センサ 超長距離シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18P03C	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-30P	長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-30PC	長距離近接センサ 超長距離シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-30P03C	長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08N	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08NNC	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08N(5000)	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-08N03C	長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12N	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12NNC	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12N(5000)	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-12N03C	長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18N	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18NNC	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力 N.C.	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18N(5000)	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力 5 m	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-18N03C	長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） NPN出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-30N	長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-30N03C	長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） NPN出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U08P	長距離近接センサ 超長距離非シールド ネジ型 M8 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U08PC	長距離近接センサ 超長距離非シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U08TPC	長距離近接センサ 超長距離非シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U12P	長距離近接センサ 超長距離非シールド ネジ型 M12 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U12PC	長距離近接センサ 超長距離非シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U12TPC	長距離近接センサ 超長距離非シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U18P	長距離近接センサ 超長距離非シールド ネジ型 M18 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U18PC	長距離近接センサ 超長距離非シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U30P	長距離近接センサ 超長距離非シールド ネジ型 M30 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U30PC	長距離近接センサ 超長距離非シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U08N	長距離近接センサ 超長距離非シールド ネジ型 M8 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U12N	長距離近接センサ 超長距離非シールド ネジ型 M12 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U18N	長距離近接センサ 超長距離非シールド ネジ型 M18 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-U30N	長距離近接センサ 超長距離非シールド ネジ型 M30 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08P	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル PNP出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08PC	長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 長距離	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08TPC	長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 長距離	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08P03C	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12P	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12PC	長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12TPC	長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12P03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL18P	長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル PNP出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL18PC	長距離近接センサ 汎用メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL18P03C	長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL30P	長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル PNP出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL30PC	長距離近接センサ 汎用メタル シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL30P03C	長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08N	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル NPN出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL08N03C	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12N	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL12N03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL18N	長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル NPN出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL18N03C	長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL30N	長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル NPN出力 長距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GL30N03C	長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM08P	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル PNP出力 中距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM08PC	長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 中距離	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM08P03C	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力 中距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GS12P	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 短距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GS12PC	長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 短距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GS12P03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 短距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM12P	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 中距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM12PC	長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 中距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM12P03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 中距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM08N	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル NPN出力 中距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM08N03C	長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力 中距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GS12N	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 短距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GS12N03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 短距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM12N	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 中距離	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GM12N03C	長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 中距離	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR08P	長距離近接センサ 耐環境メタル シールド ネジ型 M8 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR08PC	長距離近接センサ 耐環境メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR12P	長距離近接センサ 耐環境メタル シールド ネジ型 M12 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR12PC	長距離近接センサ 耐環境メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR18P	長距離近接センサ 耐環境メタル シールド ネジ型 M18 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR18PC	長距離近接センサ 耐環境メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR08N	長距離近接センサ 耐環境メタル シールド ネジ型 M8 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR12N	長距離近接センサ 耐環境メタル シールド ネジ型 M12 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GR18N	長距離近接センサ 耐環境メタル シールド ネジ型 M18 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW08P	長距離近接センサ 耐溶接メタル シールド ネジ型 M8 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW08PC	長距離近接センサ 耐溶接メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW12P	長距離近接センサ 耐溶接メタル シールド ネジ型 M12 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW12PC	長距離近接センサ 耐溶接メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW18P	長距離近接センサ 耐溶接メタル シールド ネジ型 M18 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW18PC	長距離近接センサ 耐溶接メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力	Sensor	M12-4		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW08N	長距離近接センサ 耐溶接メタル シールド ネジ型 M8 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW12N	長距離近接センサ 耐溶接メタル シールド ネジ型 M12 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-GW18N	長距離近接センサ 耐溶接メタル シールド ネジ型 M18 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M045P	長距離近接センサ 小型メタル シールド 円柱型 ø4.5 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M045PC	長距離近接センサ 小型メタル シールド 円柱型 ø4.5 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M05P	長距離近接センサ 小型メタル シールド ネジ型 M5 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M05PC	長距離近接センサ 小型メタル シールド ネジ型 M5 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08LP	長距離近接センサ 小型メタル シールド ネジ型 M8 L字 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08LPC	長距離近接センサ 小型メタル シールド ネジ型 M8 L字 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08FP	長距離近接センサ 小型メタル シールド 薄型 t＝4.7 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08FPC	長距離近接センサ 小型メタル シールド 薄型 t＝4.7 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M18FP	長距離近接センサ 小型メタル シールド 薄型 t＝8 ケーブル PNP出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M18FPC	長距離近接センサ 小型メタル シールド 薄型 t＝8 コネクタ（M8 3pin） PNP出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M045N	長距離近接センサ 小型メタル シールド 円柱型 ø4.5 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M045NC	長距離近接センサ 小型メタル シールド 円柱型 ø4.5 コネクタ（M8 3pin） NPN出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M05N	長距離近接センサ 小型メタル シールド ネジ型 M5 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M05NC	長距離近接センサ 小型メタル シールド ネジ型 M5 コネクタ（M8 3pin） NPN出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08LN	長距離近接センサ 小型メタル シールド ネジ型 M8 L字 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08LNC	長距離近接センサ 小型メタル シールド ネジ型 M8 L字 コネクタ（M8 3pin） NPN出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08FN	長距離近接センサ 小型メタル シールド 薄型 t＝4.7 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M08FNC	長距離近接センサ 小型メタル シールド 薄型 t＝4.7 コネクタ（M8 3pin） NPN出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M18FN	長距離近接センサ 小型メタル シールド 薄型 t＝8 ケーブル NPN出力	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+er	ER-M18FNC	長距離近接センサ 小型メタル シールド 薄型 t＝8 コネクタ（M8 3pin） NPN出力	Sensor	M8-3		https://www.keyence.co.jp/products/sensor/proximity/er/specs/
+ev-f	EV-112F	スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)	Sensor	W2		https://www.keyence.co.jp/products/sensor/proximity/ev-f/specs/
+ev-f	EV-118F	スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)	Sensor	W2		https://www.keyence.co.jp/products/sensor/proximity/ev-f/specs/
+ev-f	EV-130F	スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)	Sensor	W2		https://www.keyence.co.jp/products/sensor/proximity/ev-f/specs/
+ez	EZ-8M	3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/ez/specs/
+ez	EZ-12M	3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/ez/specs/
+ez	EZ-18M	3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/ez/specs/
+ez	EZ-30M	3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/ez/specs/
+ez	EZ-18T	3線式近接センサ シールド (金属中に埋め込み使用可) 薄型	Sensor	W0		https://www.keyence.co.jp/products/sensor/proximity/ez/specs/
+ai	AI-1000	面光電センサ アンプ	Sensor	W6		https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/
+ai	AI-1000C	面光電センサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/
+cs-l	CS-LC30PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC40PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC50PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC60PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC75PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC100PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC125PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC150PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC175PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC200PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC30P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC40P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC50P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC60P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC75P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC100P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC125P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC150P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC175P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC200P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC30N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC40N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC50N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC60N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC75N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC100N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC125N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC150N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC175N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LC200N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT30PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT40PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT50PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT60PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT80PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT100PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT125PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT150PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT175PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT200PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT30P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT40P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT50P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT60P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT80P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT100P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT125P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT150P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT175P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT200P	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT30N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT40N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT50N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT60N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT80N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT100N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT125N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT150N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT175N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LT200N	ライン型シリンダセンサ	Sensor	W0		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LDC30PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-l	CS-LDT30PC	ライン型シリンダセンサ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-l/specs/
+cs-lg	CS-LGF15PC	ライン型シリンダセンサ チャックタイプ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-lg/specs/
+cs-lg	CS-LGF30PC	ライン型シリンダセンサ チャックタイプ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-lg/specs/
+cs-lg	CS-LGS15PC	ライン型シリンダセンサ チャックタイプ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-lg/specs/
+cs-lg	CS-LGS30PC	ライン型シリンダセンサ チャックタイプ	Sensor	M8-4		https://www.keyence.co.jp/products/pneumatics/cylinder-sensor/cs-lg/specs/
+gp-m	GP-M001T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M010T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M025T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M100T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M250T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M400T	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M001	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M010	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M025	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M100	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M250	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+gp-m	GP-M400	耐環境デジタル圧力センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/pressure/gp-m/specs/
+fl	FL-001	ガイドパルス式レベルセンサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/level/fl/specs/
+fl	FL-S001	ガイドパルス式レベルセンサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/level/fl/specs/
+fl	FL-C001	ガイドパルス式レベルセンサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/level/fl/specs/
+fd-g	FD-G25	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G50	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G80	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G125	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G200	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G25L	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G50L	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G80L	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G125L	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-g	FD-G200L	クランプオン式気体流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-g/specs/
+fd-h	FD-H10	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H10K	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H20	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H20K	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H32	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H32K	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H22F	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H32F	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H47F	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FD-H63F	クランプオン式流量センサ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T8	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T15	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T25	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T50	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T100	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-T200	クランプオン式流量センサ 温度測定	Sensor	M8-4		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-h	FI-1000	クランプオン式流量センサ 表示ユニット	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-h/specs/
+fd-q	FD-Q10C	クランプオン式流量センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-q/specs/
+fd-q	FD-Q20C	クランプオン式流量センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-q/specs/
+fd-q	FD-Q32C	クランプオン式流量センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-q/specs/
+fd-q	FD-Q50C	クランプオン式流量センサ	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-q/specs/
+fd-r	FD-R50	クランプオン式流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-r/specs/
+fd-r	FD-R80	クランプオン式流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-r/specs/
+fd-r	FD-R125	クランプオン式流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-r/specs/
+fd-r	FD-R200	クランプオン式流量計	Sensor	M12-4		https://www.keyence.co.jp/products/process/flow/fd-r/specs/
+fd-ec	FD-ECA1	クランプオン式流量センサ アンプ	Sensor	W6		https://www.keyence.co.jp/products/process/flow/fd-ec/specs/
+fd-ec	FD-ECA1C	クランプオン式流量センサ アンプ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-ec/specs/
+fd-ep	FD-EPA1	流量・圧力デュアルセンサ アンプ	Sensor	W8		https://www.keyence.co.jp/products/process/flow/fd-ep/specs/
+fd-ep	FD-EPA1C	流量・圧力デュアルセンサ アンプ	Sensor	M12-8		https://www.keyence.co.jp/products/process/flow/fd-ep/specs/
+fr	FR-SA1	レーダー式レベルセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/process/level/fr/specs/
+fr	FR-SA2	レーダー式レベルセンサ アンプ	Sensor	W0		https://www.keyence.co.jp/products/process/level/fr/specs/
+fr	FR-SA1C	レーダー式レベルセンサ アンプ	Sensor	M8-4		https://www.keyence.co.jp/products/process/level/fr/specs/
+gs	GS-51P5	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-51N5	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-51P10	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-51N10	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-51PC	セーフティドアセンサ 標準 ロック付	DoorLock	M12-8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-53PC	セーフティドアセンサ 高機能 ロック付	DoorLock	M12-12		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-71P5	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-71N5	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-71P10	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-71N10	セーフティドアセンサ 標準 ロック付	DoorLock	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-71PC	セーフティドアセンサ 標準 ロック付	DoorLock	M12-8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-73PC	セーフティドアセンサ 高機能 ロック付	DoorLock	M12-12		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-11P5	セーフティドアセンサ 標準	DoorSwitch	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-11N5	セーフティドアセンサ 標準	DoorSwitch	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-11P10	セーフティドアセンサ 標準	DoorSwitch	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-11N10	セーフティドアセンサ 標準	DoorSwitch	W8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-11PC	セーフティドアセンサ 標準	DoorSwitch	M12-8		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-10PC	セーフティドアセンサ 単機能	DoorSwitch	M12-5		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-13P5	セーフティドアセンサ 高機能	DoorSwitch	W9		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs	GS-13PC	セーフティドアセンサ 高機能	DoorSwitch	M12-12		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs/specs/
+gs-m	GS-M50P	小型セーフティドアセンサ ヒンジ扉用 小型 端子台	DoorLock	T0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M50N	小型セーフティドアセンサ ヒンジ扉用 小型 端子台	DoorLock	T0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M51P	小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M51N	小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M53P	小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 高機能	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M91P	小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M91N	小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-M93P	小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 高機能	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-ML51P	小型セーフティドアセンサ スライド扉用 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-ML51N	小型セーフティドアセンサ スライド扉用 M12コネクタ 標準	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+gs-m	GS-ML53P	小型セーフティドアセンサ スライド扉用 M12コネクタ 高機能	DoorLock	M12-0		https://www.keyence.co.jp/products/safety/safety-interlock-switches/gs-m/specs/
+iv3	IV3-500CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv3/specs/
+iv3	IV3-500MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv3/specs/
+iv3	IV3-600CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv3/specs/
+iv3	IV3-600MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv3/specs/
+iv4	IV4-H400CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-H400MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-H500CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-H500MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-H600CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-H600MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-400CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-400MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-500CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-500MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-600CA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/
+iv4	IV4-600MA	AI搭載 画像センサ	Sensor	M12-12M+M12-8XF		https://www.keyence.co.jp/products/sensor/vision-sensor/iv4/specs/

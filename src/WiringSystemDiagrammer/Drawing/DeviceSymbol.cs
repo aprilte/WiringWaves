@@ -101,6 +101,13 @@ namespace WiringSystemDiagrammer.Drawing
                         g.DrawArc(pen, 15, 10, 9, 12, -60, 120);
                         g.DrawArc(pen, 15, 5, 15, 22, -60, 120);
                         break;
+                    case PartCategory.Branch:
+                        g.DrawLines(pen, new[] { new PointF(8, 8), new PointF(16, 16), new PointF(8, 24) });
+                        g.DrawLine(pen, 16, 16, 24, 16);
+                        g.FillEllipse(solid, 2, 3, 9, 9);
+                        g.FillEllipse(solid, 2, 20, 9, 9);
+                        g.FillEllipse(solid, 21, 11, 10, 10);
+                        break;
                     case PartCategory.RelayCable:
                         g.DrawBezier(pen, 6, 16, 12, 2, 20, 30, 26, 16);
                         g.FillEllipse(solid, 1, 12, 8, 8);

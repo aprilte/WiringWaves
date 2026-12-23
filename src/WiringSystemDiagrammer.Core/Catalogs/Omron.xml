@@ -1,0 +1,4517 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog FormatVersion="1">
+  <Items>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-B81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-B81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-C81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-C81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-D81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-D81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-E81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-E81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-F81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-F81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>4</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-G81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-G81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-J81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-J81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-K81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-K81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>15</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-L81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-L81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>20</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D422-D81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D422-D81-F</Model>
+      <Name>M12 4Pオス(L字) - メス(L字) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D422-G81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D422-G81-F</Model>
+      <Name>M12 4Pオス(L字) - メス(L字) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D423-D81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D423-D81-F</Model>
+      <Name>M12 4Pオス(L字) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D423-G81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D423-G81-F</Model>
+      <Name>M12 4Pオス(L字) - メス(ストレート) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D424-D81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D424-D81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(L字) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D424-G81-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D424-G81-F</Model>
+      <Name>M12 4Pオス(ストレート) - メス(L字) 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-B81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-B81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-C81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-C81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-D81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-D81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-E81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-E81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-F81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-F81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>4</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-G81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-G81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D425-J81-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D425-J81-S</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D42B-C81-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D42B-C81-PR</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D42B-D81-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D42B-D81-PR</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D42B-G81-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D42B-G81-PR</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D42B-J81-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D42B-J81-PR</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-D81-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-D81-P</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-G81-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-G81-P</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-J81-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-J81-P</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-D81-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-D81-SA</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5W-D421-G81-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5W-D421-G81-SA</Model>
+      <Name>M12 4Pオス(ストレート) - メス(ストレート) 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-C80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-C80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-D80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-D80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-E80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-E80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-G80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-G80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-J80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-J80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-K80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-K80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>15</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-L80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-L80-F</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>20</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-C80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-C80-F</Model>
+      <Name>M12 4Pメス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-D80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-D80-F</Model>
+      <Name>M12 4Pメス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-E80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-E80-F</Model>
+      <Name>M12 4Pメス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-G80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-G80-F</Model>
+      <Name>M12 4Pメス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-J80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-J80-F</Model>
+      <Name>M12 4Pメス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D423-C80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D423-C80-S</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D423-D80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D423-D80-S</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D423-E80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D423-E80-S</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D423-G80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D423-G80-S</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D423-J80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D423-J80-S</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42B-C80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42B-C80-PR</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42B-D80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42B-D80-PR</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42B-G80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42B-G80-PR</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42B-J80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42B-J80-PR</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42C-C80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42C-C80-PR</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42C-D80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42C-D80-PR</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42C-G80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42C-G80-PR</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D42C-J80-PR" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D42C-J80-PR</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-D80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-D80-P</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-G80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-G80-P</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-J80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-J80-P</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-D80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-D80-P</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-G80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-G80-P</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D422-J80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D422-J80-P</Model>
+      <Name>M12 4Pメス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-D80-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-D80-SA</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D421-G80-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D421-G80-SA</Model>
+      <Name>M12 4Pメス(ストレート) - バラ線 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-A80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-A80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-B80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-B80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-C80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-C80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-D80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-D80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-E80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-E80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-G80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-G80-F</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-A80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-A80-F</Model>
+      <Name>M12 4Pオス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-C80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-C80-F</Model>
+      <Name>M12 4Pオス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-D80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-D80-F</Model>
+      <Name>M12 4Pオス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-G80-F" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-G80-F</Model>
+      <Name>M12 4Pオス(L字) - バラ線 難燃PVCロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D423-A80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D423-A80-S</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D423-B80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D423-B80-S</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D423-C80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D423-C80-S</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D423-D80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D423-D80-S</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D423-G80-S" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D423-G80-S</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 難燃PVC細径ロボットケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-A80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-A80-P</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-D80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-D80-P</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-G80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-G80-P</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-A80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-A80-P</Model>
+      <Name>M12 4Pオス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-D80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-D80-P</Model>
+      <Name>M12 4Pオス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D422-G80-P" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D422-G80-P</Model>
+      <Name>M12 4Pオス(L字) - バラ線 耐油PURケーブル</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-A80-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-A80-SA</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5H-D421-C80-SA" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5H-D421-C80-SA</Model>
+      <Name>M12 4Pオス(ストレート) - バラ線 耐スパッタケーブル</Name>
+      <TagPrefix />
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D821-DH0-R" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D821-DH0-R</Model>
+      <Name>M12 8Pメス(ストレート) - バラ線</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D821-GH0-R" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D821-GH0-R</Model>
+      <Name>M12 8Pメス(ストレート) - バラ線</Name>
+      <TagPrefix />
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5F-D821-JH0-R" Category="RelayCable">
+      <Maker>オムロン</Maker>
+      <Model>XS5F-D821-JH0-R</Model>
+      <Name>M12 8Pメス(ストレート) - バラ線</Name>
+      <TagPrefix />
+      <LengthM>10</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="8" Coding="" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="白" Signal="" />
+            <Pin No="2" Wire="茶" Signal="" />
+            <Pin No="3" Wire="緑" Signal="" />
+            <Pin No="4" Wire="黄" Signal="" />
+            <Pin No="5" Wire="灰" Signal="" />
+            <Pin No="6" Wire="桃" Signal="" />
+            <Pin No="7" Wire="青" Signal="" />
+            <Pin No="8" Wire="赤" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D827-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D827-4</Model>
+      <Name>M12 8Pオス パネル取付 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="8" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="8" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+            <Pin No="6" Wire="" Signal="" />
+            <Pin No="7" Wire="" Signal="" />
+            <Pin No="8" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D418" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D418</Model>
+      <Name>M12 4Pオス 組立式 ストレート 圧接</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4C1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4C1</Model>
+      <Name>M12 4Pオス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4C3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4C3</Model>
+      <Name>M12 4Pオス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4C5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4C5</Model>
+      <Name>M12 4Pオス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D421" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D421</Model>
+      <Name>M12 4Pオス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D422" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D422</Model>
+      <Name>M12 4Pオス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D423" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D423</Model>
+      <Name>M12 4Pオス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D424" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D424</Model>
+      <Name>M12 4Pオス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D425" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D425</Model>
+      <Name>M12 4Pオス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D426" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D426</Model>
+      <Name>M12 4Pオス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S1</Model>
+      <Name>M12 4Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S2" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S2</Model>
+      <Name>M12 4Pオス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S3</Model>
+      <Name>M12 4Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S4</Model>
+      <Name>M12 4Pオス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S5</Model>
+      <Name>M12 4Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S6" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S6</Model>
+      <Name>M12 4Pオス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S7" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S7</Model>
+      <Name>M12 4Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D4S9" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D4S9</Model>
+      <Name>M12 4Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D5S1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D5S1</Model>
+      <Name>M12 5Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D5S3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D5S3</Model>
+      <Name>M12 5Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D5S5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D5S5</Model>
+      <Name>M12 5Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D5S7" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D5S7</Model>
+      <Name>M12 5Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5G-D5S9" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5G-D5S9</Model>
+      <Name>M12 5Pオス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D418" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D418</Model>
+      <Name>M12 4Pメス 組立式 ストレート 圧接</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C1</Model>
+      <Name>M12 4Pメス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C3</Model>
+      <Name>M12 4Pメス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C5</Model>
+      <Name>M12 4Pメス 組立式 ストレート 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C2" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C2</Model>
+      <Name>M12 4Pメス 組立式 L字 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C4</Model>
+      <Name>M12 4Pメス 組立式 L字 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4C6" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4C6</Model>
+      <Name>M12 4Pメス 組立式 L字 圧着</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D421" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D421</Model>
+      <Name>M12 4Pメス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D422" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D422</Model>
+      <Name>M12 4Pメス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D423" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D423</Model>
+      <Name>M12 4Pメス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D424" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D424</Model>
+      <Name>M12 4Pメス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D425" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D425</Model>
+      <Name>M12 4Pメス 組立式 ストレート はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D426" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D426</Model>
+      <Name>M12 4Pメス 組立式 L字 はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S1</Model>
+      <Name>M12 4Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S2" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S2</Model>
+      <Name>M12 4Pメス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S3</Model>
+      <Name>M12 4Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S4</Model>
+      <Name>M12 4Pメス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S5</Model>
+      <Name>M12 4Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S6" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S6</Model>
+      <Name>M12 4Pメス 組立式 L字 ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S7" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S7</Model>
+      <Name>M12 4Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D4S9" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D4S9</Model>
+      <Name>M12 4Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D5S1" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D5S1</Model>
+      <Name>M12 5Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D5S3" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D5S3</Model>
+      <Name>M12 5Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D5S5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D5S5</Model>
+      <Name>M12 5Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D5S7" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D5S7</Model>
+      <Name>M12 5Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5C-D5S9" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5C-D5S9</Model>
+      <Name>M12 5Pメス 組立式 ストレート ねじ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。結線は使用者が行うため線色は空欄。適合ケーブル径は型式ごとに異なる。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D426-5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D426-5</Model>
+      <Name>M12 4Pオス パネル取付(リア) 電線付</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D426-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D426-4</Model>
+      <Name>M12 4Pオス パネル取付(リア) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D526-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D526-4</Model>
+      <Name>M12 5Pオス パネル取付(リア) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D427-5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D427-5</Model>
+      <Name>M12 4Pオス パネル取付(フロント) 電線付</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D427-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D427-4</Model>
+      <Name>M12 4Pオス パネル取付(フロント) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5M-D527-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5M-D527-4</Model>
+      <Name>M12 5Pオス パネル取付(フロント) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D426-5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D426-5</Model>
+      <Name>M12 4Pメス パネル取付(リア) 電線付</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D426-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D426-4</Model>
+      <Name>M12 4Pメス パネル取付(リア) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D526-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D526-4</Model>
+      <Name>M12 5Pメス パネル取付(リア) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D427-5" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D427-5</Model>
+      <Name>M12 4Pメス パネル取付(フロント) 電線付</Name>
+      <TagPrefix />
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="茶" Signal="" />
+            <Pin No="2" Wire="白" Signal="" />
+            <Pin No="3" Wire="青" Signal="" />
+            <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D427-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D427-4</Model>
+      <Name>M12 4Pメス パネル取付(フロント) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5P-D527-4" Category="RelayConnector">
+      <Maker>オムロン</Maker>
+      <Model>XS5P-D527-4</Model>
+      <Name>M12 5Pメス パネル取付(フロント) はんだ</Name>
+      <TagPrefix />
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="5" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="5" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+            <Pin No="5" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-B11-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-B11-F</Model>
+      <Name>M12 Y型分岐 メス×2 - オス ケーブル付</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0.5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-C11-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-C11-F</Model>
+      <Name>M12 Y型分岐 メス×2 - オス ケーブル付</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>1</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-D11-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-D11-F</Model>
+      <Name>M12 Y型分岐 メス×2 - オス ケーブル付</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-E11-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-E11-F</Model>
+      <Name>M12 Y型分岐 メス×2 - オス ケーブル付</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-D10-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-D10-F</Model>
+      <Name>M12 Y型分岐 メス×2 - バラ線</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="共通" />
+            <Pin No="2" Wire="白" Signal="CN1-4" />
+            <Pin No="3" Wire="青" Signal="共通" />
+            <Pin No="4" Wire="黒" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="白" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="黒" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-G10-F" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-G10-F</Model>
+      <Name>M12 Y型分岐 メス×2 - バラ線</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>5</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="LooseWire" Shape="None" Gender="None" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="茶" Signal="共通" />
+            <Pin No="2" Wire="白" Signal="CN1-4" />
+            <Pin No="3" Wire="青" Signal="共通" />
+            <Pin No="4" Wire="黒" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="白" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="黒" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-1" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-1</Model>
+      <Name>M12 Y型分岐 メス×2 - オス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS5R-D426-5" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS5R-D426-5</Model>
+      <Name>M12 Y型分岐 全ピン並列</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS5 データシート CSM_XS5_DS_E_14_4（2026-12-23 確認）。XS5 はスマートクリック（ねじ式 XS2 とも嵌合可）。ねじ結線の組立式コネクタは CN1・CN2 に同時接続できない（データシート注記）。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D426-81" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D426-81</Model>
+      <Name>M12 Y型分岐 メス×2 - オス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。信号欄が空のピンは資料で接続先の記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-2" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-2" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN0-2" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN0-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D426-82" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D426-82</Model>
+      <Name>M12 Y型分岐 メス×2 - オス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。信号欄が空のピンは資料で接続先の記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="CN0" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN1-2" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN2-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="CN1" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="CN0-2" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="3" Name="CN2" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D422-1" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D422-1</Model>
+      <Name>M12 T型分岐 メス×2 - オス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。</Note>
+      <Ports>
+        <Port Id="1" Name="C" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="A-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="B-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="A" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="C-2" />
+          </End>
+        </Port>
+        <Port Id="3" Name="B" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="C-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D422-5" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D422-5</Model>
+      <Name>M12 T型分岐 全ピン並列 メス×2 - オス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。</Note>
+      <Ports>
+        <Port Id="1" Name="C" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+        <Port Id="2" Name="A" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+        <Port Id="3" Name="B" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="全口並列" />
+            <Pin No="2" Wire="" Signal="全口並列" />
+            <Pin No="3" Wire="" Signal="全口並列" />
+            <Pin No="4" Wire="" Signal="全口並列" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D423-1" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D423-1</Model>
+      <Name>M12 T型分岐 オス×2 - メス</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。</Note>
+      <Ports>
+        <Port Id="1" Name="A" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="C-2" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="C-4" />
+          </End>
+        </Port>
+        <Port Id="3" Name="C" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="共通" />
+            <Pin No="2" Wire="" Signal="A-4" />
+            <Pin No="3" Wire="" Signal="共通" />
+            <Pin No="4" Wire="" Signal="B-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="OMRON:XS2R-D424-1" Category="Branch">
+      <Maker>オムロン</Maker>
+      <Model>XS2R-D424-1</Model>
+      <Name>M12 T型分岐 メス×2 - オス（直列入力用）</Name>
+      <TagPrefix>BR</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: XS2 データシート CSM_XS2_DS_E_12_10 p.26-27（2026-12-23 確認）。M12 ねじ式。XS5 に無い分岐のみ登録。</Note>
+      <Ports>
+        <Port Id="1" Name="B" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="未接続" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="A-3" />
+            <Pin No="4" Wire="" Signal="C-4" />
+          </End>
+        </Port>
+        <Port Id="2" Name="A" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="未接続" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="B-3" />
+            <Pin No="4" Wire="" Signal="C-3" />
+          </End>
+        </Port>
+        <Port Id="3" Name="C" Side="Right">
+          <End Kind="Connector" Shape="M12" Gender="Female" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="未接続" />
+            <Pin No="2" Wire="" Signal="未接続" />
+            <Pin No="3" Wire="" Signal="A-4" />
+            <Pin No="4" Wire="" Signal="B-4" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+  </Items>
+</Catalog>

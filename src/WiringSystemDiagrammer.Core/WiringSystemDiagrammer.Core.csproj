@@ -2,4 +2,7 @@
   <PropertyGroup>
     <RootNamespace>WiringSystemDiagrammer.Core</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Catalogs\*.xml" LogicalName="WiringSystemDiagrammer.Core.Catalogs.%(Filename)%(Extension)" />
+  </ItemGroup>
 </Project>
