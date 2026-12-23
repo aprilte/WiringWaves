@@ -274,9 +274,10 @@ namespace WiringSystemDiagrammer.Dialogs
                 Ui.Info(this, "極数/芯数は 0 以上の整数で入力してください（" + Cell(row, "name") + "）。");
                 return;
             }
-            if (_ports.Rows.Count == 0)
+            var minPorts = CatalogItem.MinPorts(Category);
+            if (_ports.Rows.Count < minPorts)
             {
-                Ui.Info(this, "接続口を 1 つ以上登録してください。");
+                Ui.Info(this, EnumText.Of(Category) + "は、接続口を " + minPorts + " つ以上登録してください。");
                 return;
             }
             var item = _source.Clone();

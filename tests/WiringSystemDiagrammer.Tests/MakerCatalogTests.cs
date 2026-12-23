@@ -37,6 +37,7 @@ namespace WiringSystemDiagrammer.Tests
             foreach (var item in All.Items)
             {
                 Assert.That(item.Ports.Select(p => p.Id), Is.Unique, item.Model);
+                Assert.That(CatalogItem.MinPorts(item.Category) <= item.Ports.Count, Is.True, item.Model);
                 if (item.IsRelay) Assert.That(item.Ports.Count, Is.EqualTo(2), item.Model);
                 if (item.Category == PartCategory.Branch) Assert.That(item.Ports.Count, Is.EqualTo(3), item.Model);
                 if (item.Category == PartCategory.RelayCable) Assert.That(item.LengthM, Is.Not.EqualTo(0m), item.Model);

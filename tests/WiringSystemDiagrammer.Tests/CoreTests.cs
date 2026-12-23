@@ -55,6 +55,13 @@ namespace WiringSystemDiagrammer.Tests
         }
 
         [Test]
+        public void BranchNeedsTrunkAndTwoLegs()
+        {
+            Assert.That(CatalogItem.MinPorts(PartCategory.Branch), Is.EqualTo(3));
+            Assert.That(CatalogItem.MinPorts(PartCategory.Sensor), Is.EqualTo(1));
+        }
+
+        [Test]
         public void JointRules()
         {
             Assert.That(Joint(M12(Male), M12(Female)), Is.EqualTo(IssueLevel.Ok));

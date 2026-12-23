@@ -159,6 +159,12 @@ namespace WiringSystemDiagrammer.Core
             return XmlStore.Clone(this);
         }
 
+        /// <summary>登録に必要な接続口の数。分岐コネクタは幹線 1 + 枝 2 の 3 口（4 口以上の分岐もある）。</summary>
+        public static int MinPorts(PartCategory category)
+        {
+            return category == PartCategory.Branch ? 3 : 1;
+        }
+
         public static string DefaultTagPrefix(PartCategory category)
         {
             switch (category)
