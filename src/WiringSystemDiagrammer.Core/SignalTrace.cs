@@ -30,6 +30,8 @@ namespace WiringSystemDiagrammer.Core
         public Device Device { get; set; }
         public Port Port { get; set; }
 
+        /// <summary>不明だが、その先で盤・リモート機器へ届く可能性がある。</summary>
+        internal bool MayReachHost { get; set; }
         public bool IsHost
         {
             get { return Kind == TraceEndKind.Reached && SignalTrace.IsHostDevice(Device); }
@@ -92,7 +94,7 @@ namespace WiringSystemDiagrammer.Core
             var result = new List<Issue>();
             if (device.Spec.Category == PartCategory.Branch || IsHostDevice(device)) return result;
             var paths = Trace(project, device, port);
-            var open = paths.Where(p => p.Ends.Any(e => e.Kind == TraceEndKind.Open)).ToList();
+            var open = paths.Where(p => IsCut(p) && p.Ends.Any(e => e.Kind == TraceEndKind.Open)).ToList();
             var isolated = 0 < open.Count && !paths.SelectMany(p => p.Ends).Any(e => e.IsHost);
             if (isolated)
             {
@@ -103,7 +105,7 @@ namespace WiringSystemDiagrammer.Core
                 result.Add(new Issue(IssueLevel.Warning,
                     device.Tag + " の信号が盤・リモート機器まで届いていません（" + string.Join("・", names) + " が未接続）"));
             }
-            foreach (var path in paths.Where(p => p.Registered && IsUsed(p.Pin) && !p.Ends.Any(e => e.IsHost)))
+            foreach (var path in paths.Where(p => p.Registered && IsUsed(p.Pin) && IsCut(p)))
             {
                 var broken = path.Ends.FirstOrDefault(e => e.Kind == TraceEndKind.Broken);
                 if (broken != null)
@@ -120,7 +122,14 @@ namespace WiringSystemDiagrammer.Core
         internal static bool IsSupplyBroken(Project project, Device device, Port port)
         {
             return port.End.PinMap.Any(IsSupply) && Trace(project, device, port)
-                .Any(p => IsSupply(p.Pin) && p.Ends.Any(e => e.Kind == TraceEndKind.Broken) && !p.Ends.Any(e => e.IsHost));
+                .Any(p => IsSupply(p.Pin) && IsCut(p));
+        }
+
+        /// <summary>盤・リモート機器へ届かないと確定しているか。届く可能性のある不明な経路が残る場合は false。</summary>
+        private static bool IsCut(SignalPath path)
+        {
+            return path.Ends.Any(e => e.Kind == TraceEndKind.Broken || e.Kind == TraceEndKind.Open) &&
+                   !path.Ends.Any(e => e.IsHost || e.MayReachHost);
         }
 
         private static bool IsSupply(PinInfo pin)
@@ -169,7 +178,11 @@ namespace WiringSystemDiagrammer.Core
                     side = far;
                 }
                 if (stop == null) current = Join(side, current, targetPort.End, null, target.Tag + " / " + targetPort.Name, out stop);
-                if (stop != null) ends.Add(stop);
+                if (stop != null)
+                {
+                    stop.MayReachHost = stop.Kind == TraceEndKind.Unknown && (IsHostDevice(target) || target.Spec.Category == PartCategory.Branch);
+                    ends.Add(stop);
+                }
                 else Arrive(project, target, targetPort, current, ends, visited);
             }
         }
@@ -180,12 +193,16 @@ namespace WiringSystemDiagrammer.Core
             var place = device.Tag + " / " + port.Name + PinName(pin);
             if (device.Spec.Category != PartCategory.Branch)
             {
-                ends.Add(new TraceEnd { Kind = TraceEndKind.Reached, Device = device, Port = port, Text = place });
+                ends.Add(Trim(pin.Signal) == NotConnected
+                    ? Broken(place + "（未接続のピン）")
+                    : new TraceEnd { Kind = TraceEndKind.Reached, Device = device, Port = port, Text = place });
                 return;
             }
             if (port.End.PinMap.Count == 0)
             {
-                ends.Add(Unknown(place + "（内部結線が未登録）"));
+                var unknown = Unknown(place + "（内部結線が未登録）");
+                unknown.MayReachHost = true;
+                ends.Add(unknown);
                 return;
             }
             var linked = Linked(device.Spec, port, pin);
@@ -193,9 +210,10 @@ namespace WiringSystemDiagrammer.Core
             if (exits.Count == 0)
             {
                 // 信号欄が空のピンは「資料に記載なし」。未接続とは断定しない。
-                ends.Add(0 < linked.Count && linked.All(l => Trim(l.Item2.Signal) == NotConnected)
-                    ? Broken(place + "（内部で未接続）")
-                    : Unknown(place + "（内部結線が不明）"));
+                var isolated = 0 < linked.Count && linked.All(l => Trim(l.Item2.Signal) == NotConnected);
+                var end = isolated ? Broken(place + "（内部で未接続）") : Unknown(place + "（内部結線が不明）");
+                end.MayReachHost = !isolated;
+                ends.Add(end);
                 return;
             }
             foreach (var exit in exits)
@@ -257,8 +275,11 @@ namespace WiringSystemDiagrammer.Core
                 {
                     var matches = to.PinMap.Where(p => Trim(p.No) == no).ToList();
                     if (matches.Count == 1) return matches[0];
-                    stop = matches.Count == 0 ? Broken(place + " " + no + "番（結線なし）") : Unknown(place + " " + no + "番（ピン番号が重複）");
-                    return null;
+                    if (1 < matches.Count) stop = Unknown(place + " " + no + "番（ピン番号が重複）");
+                    // 中継部品は芯線の一覧なので、無い番号は欠芯。機器側は登録漏れの可能性があるため断定しない。
+                    else if (far != null) stop = Broken(place + " " + no + "番（結線なし）");
+                    else if (to.Pins == 0 || PinNumbers(to).Contains(no)) stop = Unknown(place + " " + no + "番（ピン配置に記載なし）");
+                    if (stop != null) return null;
                 }
                 if (0 < to.Pins && !PinNumbers(to).Contains(no))
                 {
@@ -287,6 +308,11 @@ namespace WiringSystemDiagrammer.Core
             if (near.PinMap.Count == 0 || far.PinMap.Count == 0)
             {
                 stop = Unknown(place + "（ピン配置が未登録）");
+                return null;
+            }
+            if (Trim(pin.Signal) == NotConnected)
+            {
+                stop = Broken(place + PinName(pin) + "（未接続の芯線）");
                 return null;
             }
             foreach (var key in new Func<PinInfo, string>[] { p => p.Signal, p => p.Wire })

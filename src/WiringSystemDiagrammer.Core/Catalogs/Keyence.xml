@@ -5650,9 +5650,9 @@
       <LengthM>0</LengthM>
       <LeadTimeDays>0</LeadTimeDays>
       <IncludeInParts>true</IncludeInParts>
-      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/（2026-12-23 確認）。消費（資料の記載）: 0.35 A 以下 (電源電圧 20 V 時、出力負荷除く)。ピン配置は未確認。</Note>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/（2026-12-23 確認）。DC24V 時の消費電流は資料に記載なし。もれ電流・他条件の値: 0.35 A 以下 (電源電圧 20 V 時、出力負荷除く)。ピン配置は未確認。</Note>
       <Ports>
-        <Port Id="1" Name="接続口" Side="Left" Supply="DC24V" CurrentMa="350">
+        <Port Id="1" Name="接続口" Side="Left">
           <End Kind="LooseWire" Shape="None" Gender="None" Pins="6" Coding="" ImageId="" />
         </Port>
       </Ports>
@@ -5665,9 +5665,9 @@
       <LengthM>0</LengthM>
       <LeadTimeDays>0</LeadTimeDays>
       <IncludeInParts>true</IncludeInParts>
-      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/（2026-12-23 確認）。消費（資料の記載）: 0.35 A 以下 (電源電圧 20 V 時、出力負荷除く)。ピン配置は未確認。</Note>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/ai/specs/（2026-12-23 確認）。DC24V 時の消費電流は資料に記載なし。もれ電流・他条件の値: 0.35 A 以下 (電源電圧 20 V 時、出力負荷除く)。ピン配置は未確認。</Note>
       <Ports>
-        <Port Id="1" Name="接続口" Side="Left" Supply="DC24V" CurrentMa="350">
+        <Port Id="1" Name="接続口" Side="Left">
           <End Kind="Connector" Shape="M8" Gender="Male" Pins="4" Coding="" ImageId="" />
         </Port>
       </Ports>

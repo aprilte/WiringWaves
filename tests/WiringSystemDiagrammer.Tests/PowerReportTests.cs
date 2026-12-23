@@ -128,6 +128,26 @@ namespace WiringSystemDiagrammer.Tests
             Assert.That(rows.Single(r => r.IsTotal).CurrentMa, Is.EqualTo(130m));
         }
 
+        /// <summary>電源線が未接続の口へ出るだけの負荷は除く。途中が不明なら合計に残す。</summary>
+        [Test]
+        public void SupplyEndingAtOpenPortIsExcludedButUnknownIsKept()
+        {
+            var remote = Add(PartCategory.Remote, Pin("X0", ConnectorGender.Female), Pin("PWR", ConnectorGender.Male, "DC24V"));
+            var spec = Find("OMRON:XS5R-D426-1").Clone();
+            foreach (var port in spec.Ports) port.End.PinMap[0].Signal = port.Name == "CN1" ? "CN2-1" : "";
+            var branch = _project.AddDevice(spec, 0, 0);
+            Wire(remote, 0, branch, 0);
+            Wire(branch, 1, _project.AddDevice(Find("KEYENCE:LR-W500C"), 0, 0), 0);
+            Assert.That(PowerReport.Build(_project)[0].CurrentMa, Is.EqualTo(0m));
+
+            foreach (var port in branch.Spec.Ports) port.End.PinMap[0].Signal = "共通";
+            var cable = new CatalogItem { Category = PartCategory.RelayCable };
+            cable.Ports.Add(Pin("", ConnectorGender.Male));
+            cable.Ports.Add(Pin("", ConnectorGender.Female));
+            ConnectionChecker.InsertRelay(_project, _project.Connections[0], cable);
+            Assert.That(PowerReport.Build(_project)[0].CurrentMa, Is.EqualTo(65m));
+        }
+
         [Test]
         public void LoopOfBranchesIsCountedOnce()
         {
@@ -174,13 +194,13 @@ namespace WiringSystemDiagrammer.Tests
             return PowerSpec.Normalize(text);
         }
 
-        /// <summary>同梱センサー: 値の無い品は、資料に 24V 時の記載が無い EV-F と FL だけ。</summary>
+        /// <summary>同梱センサー: 値の無い品は、資料に 24V 時の記載が無い AI・EV-F・FL だけ。</summary>
         [Test]
         public void BundledSensorsHavePower()
         {
             var sensors = All.Items.Where(i => i.Maker == "キーエンス" && !i.IsRelay).ToList();
             var none = sensors.Where(i => !i.Ports.Any(p => p.HasPower)).Select(i => i.Model);
-            Assert.That(none, Is.EquivalentTo(new[] { "EV-112F", "EV-118F", "EV-130F", "FL-001", "FL-S001", "FL-C001" }));
+            Assert.That(none, Is.EquivalentTo(new[] { "AI-1000", "AI-1000C", "EV-112F", "EV-118F", "EV-130F", "FL-001", "FL-S001", "FL-C001" }));
             Assert.That(sensors.SelectMany(i => i.Ports).Where(p => p.HasPower).All(p => 0 < PowerSpec.Current(p) && PowerSpec.Normalize(p.Supply) == p.Supply), Is.True);
         }
     }

@@ -185,6 +185,49 @@ namespace WiringSystemDiagrammer.Tests
         }
 
         [Test]
+        public void PartialPinMapOfDeviceIsUnknownNotBroken()
+        {
+            var sensor = Sensor("+V", "出力2", "0V", "出力1");
+            _remote.Spec.Ports[0].End.PinMap.Add(new PinInfo { No = "1", Signal = "+V" });
+            _remote.Spec.Ports[0].End.PinMap.Add(new PinInfo { No = "2", Signal = "未接続" });
+            var wire = Wire(_remote, 0, sensor, 0);
+            var paths = SignalTrace.Trace(_project, sensor, sensor.Spec.Ports[0]);
+            Assert.That(paths.Select(p => p.Ends.Single().Kind).ToArray(), Is.EqualTo(new[]
+            {
+                TraceEndKind.Reached, TraceEndKind.Broken, TraceEndKind.Unknown, TraceEndKind.Unknown
+            }));
+            Assert.That(Issues(wire), Does.Contain("出力2").And.Not.Contain("出力1"));
+        }
+
+        /// <summary>隣の枝の結線先が不明でも、幹線側の未接続は見逃さない。</summary>
+        [Test]
+        public void UnknownSiblingDoesNotHideOpenTrunk()
+        {
+            var branch = _project.AddDevice(Find("OMRON:XS5R-D426-1"), 0, 0);
+            var sensor = Sensor("+V", "", "0V", "出力");
+            var sibling = Sensor("+V", "", "0V", "出力");
+            sibling.Spec.Ports[0].End.PinMap.RemoveAll(p => p.No == "1");
+            var leg = Wire(branch, 1, sensor, 0);
+            Wire(branch, 2, sibling, 0);
+            Assert.That(Issues(leg), Does.Contain(branch.Tag + " / CN0"));
+        }
+
+        /// <summary>幹線側のケーブルが不明なときは、空いている枝があっても「届いていない」とは言わない。</summary>
+        [Test]
+        public void UnknownTrunkIsNotWarnedAsOpen()
+        {
+            var branch = _project.AddDevice(Find("OMRON:XS5R-D426-1"), 0, 0);
+            var sensor = Sensor("+V", "", "0V", "出力");
+            var trunk = Wire(_remote, 0, branch, 0);
+            var leg = Wire(branch, 1, sensor, 0);
+            var cable = new CatalogItem { Category = PartCategory.RelayCable };
+            foreach (var gender in new[] { ConnectorGender.Male, ConnectorGender.Female })
+                cable.Ports.Add(new Port { End = Termination.Connector(ConnectorShape.M12, gender, 4, "A") });
+            ConnectionChecker.InsertRelay(_project, trunk, cable);
+            Assert.That(Issues(leg), Is.Empty);
+        }
+
+        [Test]
         public void WireColorIsKeptAtTerminalBlock()
         {
             var panelSpec = new CatalogItem { Category = PartCategory.Panel };
@@ -232,7 +275,8 @@ namespace WiringSystemDiagrammer.Tests
                 foreach (var pin in item.Ports[0].End.PinMap)
                 {
                     var end = paths.Where(p => p.Pin.No == pin.No).SelectMany(p => p.Ends).ToList();
-                    if (end.Count != 1 || end[0].Kind != TraceEndKind.Reached)
+                    var expected = pin.Signal == SignalTrace.NotConnected ? TraceEndKind.Broken : TraceEndKind.Reached;
+                    if (end.Count != 1 || end[0].Kind != expected)
                         failed.Add(item.Model + " " + pin.Text + " → " + string.Join("、", end.Select(e => e.Text)));
                 }
             }
