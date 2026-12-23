@@ -21,7 +21,7 @@ namespace WiringSystemDiagrammer.Views
         private const float MaxZoom = 4f;
 
         private readonly ProjectDocument _document;
-        private readonly DiagramRenderer _renderer = new DiagramRenderer();
+        private readonly DiagramRenderer _renderer;
         private readonly HashSet<string> _selection = new HashSet<string>();
         private readonly Dictionary<string, PointF> _moveOrigin = new Dictionary<string, PointF>();
         private Mode _mode;
@@ -34,9 +34,11 @@ namespace WiringSystemDiagrammer.Views
         private Device _wireDevice;
         private Port _wirePort;
 
-        public DiagramCanvas(ProjectDocument document)
+        public DiagramCanvas(ProjectDocument document, ConnectorImageStore images)
         {
             _document = document;
+            _renderer = new DiagramRenderer(images);
+            images.Changed += (s, e) => Invalidate();
             _renderer.Selection = _selection;
             SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint | ControlStyles.OptimizedDoubleBuffer |
                      ControlStyles.ResizeRedraw | ControlStyles.Selectable, true);
@@ -56,6 +58,21 @@ namespace WiringSystemDiagrammer.Views
             get { return _renderer.ShowProcurement; }
             set { _renderer.ShowProcurement = value; Invalidate(); }
         }
+
+        /// <summary>表示モード。切り替えると全体表示に戻す。</summary>
+        public DiagramViewMode ViewMode
+        {
+            get { return _renderer.Mode; }
+            set
+            {
+                if (_renderer.Mode == value) return;
+                CancelDrag();
+                _renderer.Mode = value;
+                ZoomToFit();
+            }
+        }
+
+        private DiagramGeometry Geometry { get { return DiagramGeometry.For(_renderer.Mode); } }
 
         public float Zoom { get { return _zoom; } }
 
@@ -83,7 +100,7 @@ namespace WiringSystemDiagrammer.Views
 
         public void ZoomToFit()
         {
-            var content = RectangleF.Inflate(DiagramGeometry.ContentBounds(_document.Project), 20, 20);
+            var content = RectangleF.Inflate(Geometry.ContentBounds(_document.Project), 20, 20);
             if (_document.Project.Devices.Count == 0 || Width <= 0 || Height <= 0)
             {
                 _zoom = 1f;
@@ -125,8 +142,8 @@ namespace WiringSystemDiagrammer.Views
                 return;
             }
             var at = ToWorld(client ?? new Point(Width / 2, Height / 2));
-            var x = Snap(at.X - DiagramGeometry.DeviceWidth / 2);
-            var y = Snap(at.Y - DiagramGeometry.HeaderHeight / 2);
+            var x = Snap((at.X - DiagramGeometry.DeviceWidth / 2) / Geometry.ScaleX);
+            var y = Snap((at.Y - DiagramGeometry.HeaderHeight / 2) / Geometry.ScaleY);
             // 同じ位置へ続けて追加しても重ならないよう下へずらす。
             while (client == null && project.Devices.Any(d => Math.Abs(d.X - x) < 5 && Math.Abs(d.Y - y) < 5)) y += 100;
             var device = project.AddDevice(item, x, y);
@@ -260,13 +277,13 @@ namespace WiringSystemDiagrammer.Views
                     {
                         var device = _document.Project.FindDevice(pair.Key);
                         if (device == null) continue;
-                        device.X = Snap(pair.Value.X + dx);
-                        device.Y = Snap(pair.Value.Y + dy);
+                        device.X = Snap(pair.Value.X + dx / Geometry.ScaleX);
+                        device.Y = Snap(pair.Value.Y + dy / Geometry.ScaleY);
                     }
                     break;
                 case Mode.Route:
                     var connection = SelectedConnection;
-                    var layout = connection == null ? null : DiagramGeometry.Layout(_document.Project, connection);
+                    var layout = connection == null ? null : Geometry.Layout(_document.Project, connection);
                     if (layout != null) connection.RouteOffset = _routeOrigin + (layout.OffsetIsVertical ? dy : dx);
                     break;
             }
@@ -400,7 +417,7 @@ namespace WiringSystemDiagrammer.Views
             var a = ToWorld(screen.Location);
             var b = ToWorld(new Point(screen.Right, screen.Bottom));
             var band = RectangleF.FromLTRB(a.X, a.Y, b.X, b.Y);
-            var inside = _document.Project.Devices.Where(d => band.IntersectsWith(DiagramGeometry.BoundsOf(d))).Select(d => d.Id);
+            var inside = _document.Project.Devices.Where(d => band.IntersectsWith(Geometry.BoundsOf(d))).Select(d => d.Id);
             Select(_selection.Concat(inside).ToList());
         }
 
@@ -424,7 +441,7 @@ namespace WiringSystemDiagrammer.Views
             {
                 foreach (var candidate in d.Spec.Ports)
                 {
-                    if (!RectangleF.Inflate(DiagramGeometry.GlyphBounds(d, candidate), 3, 3).Contains(p)) continue;
+                    if (!RectangleF.Inflate(Geometry.GlyphBounds(d, candidate), 3, 3).Contains(p)) continue;
                     device = d;
                     port = candidate;
                     return true;
@@ -437,7 +454,7 @@ namespace WiringSystemDiagrammer.Views
 
         private Device HitDevice(PointF p)
         {
-            return Enumerable.Reverse(_document.Project.Devices).FirstOrDefault(d => DiagramGeometry.BoundsOf(d).Contains(p));
+            return Enumerable.Reverse(_document.Project.Devices).FirstOrDefault(d => Geometry.BoundsOf(d).Contains(p));
         }
 
         private Connection HitConnection(PointF p)
@@ -446,7 +463,7 @@ namespace WiringSystemDiagrammer.Views
             var bestDistance = 7 / _zoom;
             foreach (var c in _document.Project.Connections)
             {
-                var layout = DiagramGeometry.Layout(_document.Project, c);
+                var layout = Geometry.Layout(_document.Project, c);
                 if (layout == null) continue;
                 if (layout.Relays.Any(r => r.Bounds.Contains(p))) return c;
                 var distance = DiagramGeometry.DistanceToPath(layout.Points, p);
@@ -459,7 +476,7 @@ namespace WiringSystemDiagrammer.Views
 
         private void DrawPendingWire(Graphics g)
         {
-            var from = DiagramGeometry.TipOf(_wireDevice, _wirePort);
+            var from = Geometry.TipOf(_wireDevice, _wirePort);
             var to = ToWorld(_lastAt);
             Device target;
             Port port;

@@ -108,6 +108,24 @@ namespace WiringSystemDiagrammer.Core
         public List<Connection> Connections { get; set; } = new List<Connection>();
         public List<ProcurementRecord> Procurements { get; set; } = new List<ProcurementRecord>();
 
+        /// <summary>
+        /// 使用中のコネクタ画像。ファイル保存時だけ値を持つ（編集中に持つと Undo 履歴へ毎回複製されるため、
+        /// 編集中は ProjectDocument.EmbeddedImages に置く）。
+        /// </summary>
+        public List<ConnectorImage> Images { get; set; }
+
+        public bool ShouldSerializeImages()
+        {
+            return Images != null && 0 < Images.Count;
+        }
+
+        /// <summary>機器と中継部品のすべての端末。</summary>
+        public IEnumerable<Termination> AllTerminations()
+        {
+            return Devices.Select(d => d.Spec).Concat(Connections.SelectMany(c => c.Relays).Select(r => r.Spec))
+                .SelectMany(s => s.Ports).Select(p => p.End);
+        }
+
         public Device FindDevice(string id)
         {
             return Devices.FirstOrDefault(d => d.Id == id);

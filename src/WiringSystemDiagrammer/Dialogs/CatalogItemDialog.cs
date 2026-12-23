@@ -11,6 +11,10 @@ namespace WiringSystemDiagrammer.Dialogs
     /// <summary>カタログ品目・配置機器・手入力中継部品の共通編集画面。</summary>
     internal class CatalogItemDialog : Form
     {
+        private const string AutoImage = "（自動）";
+        private const string MissingImage = "（指定画像が見つかりません）";
+        private readonly ConnectorImageStore _images;
+        private readonly Dictionary<string, string> _imageNames = new Dictionary<string, string>();
         private readonly CatalogItem _source;
         private readonly bool _relayOnly;
         private readonly ComboBox _category = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Dock = DockStyle.Fill };
@@ -26,14 +30,15 @@ namespace WiringSystemDiagrammer.Dialogs
         private readonly Panel _preview = new Panel { Dock = DockStyle.Fill, BackColor = Color.White };
         private readonly FlowLayoutPanel _portBar = new FlowLayoutPanel { Dock = DockStyle.Fill, AutoSize = true, Margin = new Padding(0) };
 
-        public CatalogItemDialog(CatalogItem source, string title, bool relayOnly)
+        public CatalogItemDialog(CatalogItem source, string title, bool relayOnly, ConnectorImageStore images)
         {
+            _images = images;
             _source = source;
             _relayOnly = relayOnly;
             Text = title;
             Font = Ui.Font;
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(820, 580);
+            ClientSize = new Size(840, 580);
             MinimumSize = new Size(720, 520);
             StartPosition = FormStartPosition.CenterParent;
             MinimizeBox = false;
@@ -47,6 +52,7 @@ namespace WiringSystemDiagrammer.Dialogs
 
             _category.SelectedIndexChanged += (s, e) => CategoryChanged();
             _ports.CellValueChanged += (s, e) => _preview.Invalidate();
+            _ports.CellEndEdit += (s, e) => _preview.Invalidate();
             _ports.CurrentCellDirtyStateChanged += (s, e) =>
             {
                 if (_ports.IsCurrentCellDirty && _ports.CurrentCell is DataGridViewComboBoxCell)
@@ -78,6 +84,18 @@ namespace WiringSystemDiagrammer.Dialogs
             _ports.Columns.Add(Combo("gender", "オス/メス", 80, EnumText.Texts<ConnectorGender>()));
             _ports.Columns.Add(Ui.Column("pins", "極数/芯数", 80));
             _ports.Columns.Add(Ui.Column("coding", "コード", 60));
+            // 表示名 → 画像 ID。同名の画像は番号を付けて区別する。
+            _imageNames[AutoImage] = "";
+            foreach (var image in _images.All)
+            {
+                if (_imageNames.ContainsValue(image.Id)) continue;
+                var name = image.Name;
+                for (var n = 2; _imageNames.ContainsKey(name); n++) name = image.Name + " (" + n + ")";
+                _imageNames[name] = image.Id;
+            }
+            foreach (var id in _source.Ports.Select(p => p.End.ImageId ?? "").Distinct().Where(id => !_imageNames.ContainsValue(id)).ToList())
+                _imageNames[MissingImage + id] = id;
+            _ports.Columns.Add(Combo("image", "外観画像", 170, _imageNames.Keys));
         }
 
         private void BuildLayout()
@@ -128,7 +146,7 @@ namespace WiringSystemDiagrammer.Dialogs
             root.Controls.Add(fields, 0, 0);
             root.Controls.Add(_portBar, 0, 1);
             root.Controls.Add(_ports, 0, 2);
-            root.Controls.Add(Ui.Label("形状プレビュー（オス＝塗りピン、メス＝白抜きピン。ピン配置は略図）"), 0, 3);
+            root.Controls.Add(Ui.Label("形状プレビュー（オス＝塗りピン、メス＝白抜きピン。ピン配置は略図）と外観画像"), 0, 3);
             root.Controls.Add(_preview, 0, 4);
             root.Controls.Add(buttons, 0, 5);
             Controls.Add(root);
@@ -172,7 +190,8 @@ namespace WiringSystemDiagrammer.Dialogs
         {
             var end = port.End;
             var index = _ports.Rows.Add(port.Name, EnumText.Of(port.Side), EnumText.Of(end.Kind), EnumText.Of(end.Shape),
-                EnumText.Of(end.Gender), end.Pins.ToString(), end.Coding);
+                EnumText.Of(end.Gender), end.Pins.ToString(), end.Coding,
+                _imageNames.First(x => x.Value == (end.ImageId ?? "")).Key);
             _ports.Rows[index].Tag = port.Id;
             _preview.Invalidate();
         }
@@ -207,7 +226,8 @@ namespace WiringSystemDiagrammer.Dialogs
                     Kind = kind, Pins = Math.Max(0, pins),
                     Shape = connector ? EnumText.Parse<ConnectorShape>(Cell(row, "shape")) : ConnectorShape.None,
                     Gender = connector ? EnumText.Parse<ConnectorGender>(Cell(row, "gender")) : ConnectorGender.None,
-                    Coding = connector ? Cell(row, "coding") : ""
+                    Coding = connector ? Cell(row, "coding") : "",
+                    ImageId = connector ? ImageIdOf(row) : ""
                 }
             };
         }
@@ -264,11 +284,20 @@ namespace WiringSystemDiagrammer.Dialogs
                         g.DrawString("…他 " + (ports.Count - ports.IndexOf(port)), Font, Brushes.DimGray, x, 36);
                         break;
                     }
-                    ShapeGlyph.Draw(g, port.End, new RectangleF(x + 49, 6, 52, 52), port.Side == PortSide.Left ? -1 : 1);
+                    var direction = port.Side == PortSide.Left ? -1 : 1;
+                    ShapeGlyph.Draw(g, port.End, new RectangleF(x + 14, 6, 52, 52), direction);
+                    if (port.End.Kind == TerminationKind.Connector)
+                        ConnectorPicture.Draw(g, _images, port.End, new RectangleF(x + 76, 8, 62, 48), direction);
                     g.DrawString(port.Name + "\n" + port.End.Summary, Font, Brushes.Black, new RectangleF(x, 62, 150, 40), format);
                     x += 154;
                 }
             }
+        }
+
+        private string ImageIdOf(DataGridViewRow row)
+        {
+            string id;
+            return _imageNames.TryGetValue(Cell(row, "image"), out id) ? id : "";
         }
 
         private static string Cell(DataGridViewRow row, string name)

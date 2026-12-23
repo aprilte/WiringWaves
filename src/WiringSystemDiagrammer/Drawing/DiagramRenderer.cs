@@ -18,6 +18,20 @@ namespace WiringSystemDiagrammer.Drawing
         private readonly StringFormat _far = Format(StringAlignment.Far);
         private readonly StringFormat _center = Format(StringAlignment.Center);
 
+        private readonly ConnectorImageStore _images;
+        private DiagramGeometry _geometry = DiagramGeometry.Concept;
+
+        public DiagramRenderer(ConnectorImageStore images)
+        {
+            _images = images;
+        }
+
+        public DiagramViewMode Mode
+        {
+            get { return _geometry.Mode; }
+            set { _geometry = DiagramGeometry.For(value); }
+        }
+
         public ISet<string> Selection { get; set; } = new HashSet<string>();
 
         /// <summary>機器の手配状態を右上の印で表示するか。</summary>
@@ -32,7 +46,7 @@ namespace WiringSystemDiagrammer.Drawing
                 foreach (var r in project.Procurements) records[r.Key] = r.Status;
 
             var layouts = project.Connections
-                .Select(c => new { Connection = c, Layout = DiagramGeometry.Layout(project, c) })
+                .Select(c => new { Connection = c, Layout = _geometry.Layout(project, c) })
                 .Where(x => x.Layout != null).ToList();
             foreach (var x in layouts) DrawWire(g, project, x.Connection, x.Layout);
             foreach (var x in layouts) DrawRelays(g, x.Connection, x.Layout, records);
@@ -80,11 +94,11 @@ namespace WiringSystemDiagrammer.Drawing
             {
                 var r = item.Bounds;
                 var relay = item.Relay;
-                var glyph = Math.Min(20f, r.Width * 0.3f);
+                var glyph = Math.Min(_geometry.GlyphWidth, r.Width * 0.3f);
                 var left = 0 < item.Direction ? relay.FromEnd : relay.ToEnd;
                 var right = 0 < item.Direction ? relay.ToEnd : relay.FromEnd;
                 using (var back = new SolidBrush(Color.White)) g.FillRectangle(back, r);
-                var body = RectangleF.FromLTRB(r.Left + glyph, r.Top + 3, r.Right - glyph, r.Bottom - 3);
+                var body = RectangleF.FromLTRB(r.Left + glyph, r.Top + r.Height / 2 - 8, r.Right - glyph, r.Top + r.Height / 2 + 8);
                 var cable = relay.Spec.Category == PartCategory.RelayCable;
                 var name = string.IsNullOrWhiteSpace(relay.Spec.Model) ? relay.Spec.Name : relay.Spec.Model;
                 using (var brush = new SolidBrush(cable ? Color.FromArgb(70, 82, 98) : Color.FromArgb(225, 230, 237)))
@@ -97,15 +111,15 @@ namespace WiringSystemDiagrammer.Drawing
                 if (0 < lengthWidth)
                     g.DrawString(relay.Spec.LengthText, _smallFont, Brushes.Gold,
                         new RectangleF(body.Right - lengthWidth, body.Y, lengthWidth, body.Height), _center);
-                ShapeGlyph.Draw(g, left, new RectangleF(r.Left, r.Top, glyph, r.Height), -1);
-                ShapeGlyph.Draw(g, right, new RectangleF(r.Right - glyph, r.Top, glyph, r.Height), 1);
-                DrawStatusDot(g, relay.Spec, records, r.Right - glyph - 5, r.Top - 3);
+                DrawEnd(g, left, new RectangleF(r.Left, r.Top, glyph, r.Height), -1);
+                DrawEnd(g, right, new RectangleF(r.Right - glyph, r.Top, glyph, r.Height), 1);
+                DrawStatusDot(g, relay.Spec, records, body.Right - 5, body.Top - 6);
             }
         }
 
         private void DrawDevice(Graphics g, Device device, IDictionary<string, ProcurementStatus> records)
         {
-            var b = DiagramGeometry.BoundsOf(device);
+            var b = _geometry.BoundsOf(device);
             var color = DeviceSymbol.ColorOf(device.Spec.Category);
             if (Selection.Contains(device.Id))
                 using (var halo = new Pen(Color.FromArgb(120, 70, 150, 255), 8)) g.DrawRectangle(halo, b.X, b.Y, b.Width, b.Height);
@@ -126,15 +140,22 @@ namespace WiringSystemDiagrammer.Drawing
             var bothSides = device.Spec.Ports.Select(p => p.Side).Distinct().Skip(1).Any();
             foreach (var port in device.Spec.Ports)
             {
-                var glyph = DiagramGeometry.GlyphBounds(device, port);
+                var glyph = _geometry.GlyphBounds(device, port);
                 var direction = DiagramGeometry.DirectionOf(device, port);
-                ShapeGlyph.Draw(g, port.End, glyph, direction);
+                DrawEnd(g, port.End, glyph, direction);
+                var middle = glyph.Y + glyph.Height / 2;
                 var width = bothSides ? b.Width / 2 - 6 : b.Width - 10;
                 var x = 0 < direction ? b.Right - width - 4 : b.X + 4;
                 var format = 0 < direction ? _far : _near;
-                g.DrawString(port.Name, _textFont, Brushes.Black, new RectangleF(x, glyph.Y - 3, width, 14), format);
-                g.DrawString(port.End.Summary, _smallFont, Brushes.DimGray, new RectangleF(x, glyph.Y + 9, width, 13), format);
+                g.DrawString(port.Name, _textFont, Brushes.Black, new RectangleF(x, middle - 13, width, 14), format);
+                g.DrawString(port.End.Summary, _smallFont, Brushes.DimGray, new RectangleF(x, middle - 1, width, 13), format);
             }
+        }
+
+        private void DrawEnd(Graphics g, Termination end, RectangleF bounds, int direction)
+        {
+            if (Mode == DiagramViewMode.Appearance) ConnectorPicture.Draw(g, _images, end, bounds, direction);
+            else ShapeGlyph.Draw(g, end, bounds, direction);
         }
 
         private void DrawStatusDot(Graphics g, CatalogItem part, IDictionary<string, ProcurementStatus> records, float x, float y)

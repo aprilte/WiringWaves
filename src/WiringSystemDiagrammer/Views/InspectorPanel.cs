@@ -13,6 +13,7 @@ namespace WiringSystemDiagrammer.Views
         private readonly ProjectDocument _document;
         private readonly DiagramCanvas _canvas;
         private readonly Func<Catalog> _catalog;
+        private readonly ConnectorImageStore _images;
 
         private readonly TableLayoutPanel _devicePanel = NewTable();
         private readonly TextBox _tag = NewText();
@@ -34,11 +35,12 @@ namespace WiringSystemDiagrammer.Views
 
         private bool _loading;
 
-        public InspectorPanel(ProjectDocument document, DiagramCanvas canvas, Func<Catalog> catalog)
+        public InspectorPanel(ProjectDocument document, DiagramCanvas canvas, Func<Catalog> catalog, ConnectorImageStore images)
         {
             _document = document;
             _canvas = canvas;
             _catalog = catalog;
+            _images = images;
             AutoScroll = true;
 
             AddRow(_devicePanel, "タグ", _tag);
@@ -113,7 +115,7 @@ namespace WiringSystemDiagrammer.Views
             Apply();
             var device = ShownDevice;
             if (device == null) return;
-            using (var dialog = new CatalogItemDialog(device.Spec, device.Tag + " の仕様（この図面だけに反映）", false))
+            using (var dialog = new CatalogItemDialog(device.Spec, device.Tag + " の仕様（この図面だけに反映）", false, _images))
             {
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 var removed = _document.Project.ReplaceSpec(device, dialog.Result);
@@ -143,7 +145,7 @@ namespace WiringSystemDiagrammer.Views
             var item = new CatalogItem { Category = PartCategory.RelayCable };
             item.Ports.Add(new Port { Name = "A端", Side = PortSide.Left, End = Termination.Loose(4) });
             item.Ports.Add(new Port { Name = "B端", Side = PortSide.Right, End = Termination.Loose(4) });
-            using (var dialog = new CatalogItemDialog(item, "中継部品の手入力", true))
+            using (var dialog = new CatalogItemDialog(item, "中継部品の手入力", true, _images))
             {
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 ConnectionChecker.InsertRelay(_document.Project, wire, dialog.Result);
@@ -156,7 +158,7 @@ namespace WiringSystemDiagrammer.Views
             Apply();
             var relay = SelectedRelay();
             if (relay == null) return;
-            using (var dialog = new CatalogItemDialog(relay.Spec, "中継部品の編集（この配線だけに反映）", true))
+            using (var dialog = new CatalogItemDialog(relay.Spec, "中継部品の編集（この配線だけに反映）", true, _images))
             {
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 relay.Spec = dialog.Result;

@@ -226,6 +226,62 @@ namespace WiringSystemDiagrammer.Tests
         }
 
         [Test]
+        public void ConnectorImageUsesMostSpecificMatch()
+        {
+            var any = new ConnectorImage { Id = "any", Shape = ConnectorShape.M12 };
+            var male = new ConnectorImage { Id = "male", Shape = ConnectorShape.M12, Gender = Male, Pins = 4 };
+            var coded = new ConnectorImage { Id = "coded", Shape = ConnectorShape.M12, Gender = Male, Pins = 4, Coding = "a" };
+            var all = new[] { any, male, coded };
+            Func<Termination, string> match = end => ConnectorImage.Match(all, end)?.Id;
+            Assert.That(match(M12(Male)), Is.EqualTo("coded"));
+            Assert.That(match(M12(Male, 4, "D")), Is.EqualTo("male"));
+            Assert.That(match(M12(Female)), Is.EqualTo("any"));
+            Assert.That(match(Termination.Connector(ConnectorShape.M8, Male, 4)), Is.Null);
+            Assert.That(match(Termination.Loose(4)), Is.Null);
+
+            var chosen = M12(Male);
+            chosen.ImageId = "any";
+            Assert.That(match(chosen), Is.EqualTo("any"), "個別指定を優先");
+            chosen.ImageId = "deleted";
+            Assert.That(match(chosen), Is.EqualTo("coded"), "指定画像が無ければ自動選択");
+        }
+
+        [Test]
+        public void OnlyUsedImagesAreEmbeddedInFileAndNotInHistory()
+        {
+            var used = new ConnectorImage { Shape = ConnectorShape.M12, Gender = Male, Data = new byte[] { 1, 2, 3 } };
+            var unused = new ConnectorImage { Shape = ConnectorShape.DSub, Data = new byte[] { 9 } };
+            var document = new ProjectDocument();
+            document.Project.AddDevice(Item(PartCategory.Sensor, "PX", M12(Male)), 0, 0);
+            document.Commit();
+            var path = Path.Combine(Path.GetTempPath(), "wsd-" + Guid.NewGuid().ToString("N") + ".wsdx");
+            try
+            {
+                document.Save(path, new[] { unused, used });
+                Assert.That(document.IsDirty, Is.False);
+                var opened = new ProjectDocument();
+                opened.Open(path);
+                Assert.That(opened.EmbeddedImages.Select(i => i.Id), Is.EqualTo(new[] { used.Id }));
+                Assert.That(opened.EmbeddedImages[0].Data, Is.EqualTo(used.Data));
+                Assert.That(opened.Project.Images, Is.Null);
+                opened.Commit();
+                Assert.That(opened.IsDirty || opened.CanUndo, Is.False);
+
+                // Undo 後の再 Commit で、やり直し履歴が消えないこと
+                opened.Project.Devices[0].X = 50;
+                opened.Commit();
+                opened.Undo();
+                opened.Commit();
+                Assert.That(opened.CanRedo, Is.True);
+                Assert.That(opened.EmbeddedImages, Has.Count.EqualTo(1));
+            }
+            finally
+            {
+                File.Delete(path);
+            }
+        }
+
+        [Test]
         public void DateAndCsvText()
         {
             DateTime? date;

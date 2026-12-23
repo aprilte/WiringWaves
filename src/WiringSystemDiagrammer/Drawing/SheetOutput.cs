@@ -14,13 +14,13 @@ namespace WiringSystemDiagrammer.Drawing
     {
         private const int MaxPixels = 12000;
 
-        public static void SaveDiagramPng(Project project, bool showProcurement, string path)
+        public static void SaveDiagramPng(Project project, ConnectorImageStore images, DiagramViewMode mode, bool showProcurement, string path)
         {
-            var content = RectangleF.Inflate(DiagramGeometry.ContentBounds(project), 30, 30);
+            var content = RectangleF.Inflate(DiagramGeometry.For(mode).ContentBounds(project), 30, 30);
             var scale = Math.Min(2f, MaxPixels / Math.Max(content.Width, content.Height));
             using (var bitmap = new Bitmap((int)Math.Ceiling(content.Width * scale), (int)Math.Ceiling(content.Height * scale)))
             using (var g = Graphics.FromImage(bitmap))
-            using (var renderer = new DiagramRenderer { ShowProcurement = showProcurement })
+            using (var renderer = new DiagramRenderer(images) { Mode = mode, ShowProcurement = showProcurement })
             {
                 g.Clear(Color.White);
                 g.ScaleTransform(scale, scale);
@@ -48,18 +48,19 @@ namespace WiringSystemDiagrammer.Drawing
             }
         }
 
-        public static void PreviewDiagram(IWin32Window owner, Project project, bool showProcurement)
+        public static void PreviewDiagram(IWin32Window owner, Project project, ConnectorImageStore images,
+            DiagramViewMode mode, bool showProcurement)
         {
             Preview(owner, project, (g, area, page) =>
             {
                 const float footer = 24;
-                var content = RectangleF.Inflate(DiagramGeometry.ContentBounds(project), 10, 10);
+                var content = RectangleF.Inflate(DiagramGeometry.For(mode).ContentBounds(project), 10, 10);
                 var scale = Math.Min(area.Width / content.Width, (area.Height - footer) / content.Height);
                 var state = g.Save();
                 g.TranslateTransform(area.X, area.Y);
                 g.ScaleTransform(scale, scale);
                 g.TranslateTransform(-content.X, -content.Y);
-                using (var renderer = new DiagramRenderer { ShowProcurement = showProcurement }) renderer.Draw(g, project);
+                using (var renderer = new DiagramRenderer(images) { Mode = mode, ShowProcurement = showProcurement }) renderer.Draw(g, project);
                 g.Restore(state);
                 g.DrawRectangle(Pens.Black, area.X, area.Y, area.Width, area.Height);
                 g.DrawString(PartsSheet.TitleLine(project), Ui.Font, Brushes.Black, area.X + 6, area.Bottom - footer + 4);

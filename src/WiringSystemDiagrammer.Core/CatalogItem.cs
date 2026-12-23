@@ -19,6 +19,9 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>M12 の A / B / D / X など。空は未指定。</summary>
         [XmlAttribute] public string Coding { get; set; } = "";
 
+        /// <summary>外観画像の個別指定。空は端末仕様による自動選択。</summary>
+        [XmlAttribute] public string ImageId { get; set; } = "";
+
         public static Termination Connector(ConnectorShape shape, ConnectorGender gender, int pins, string coding = "")
         {
             return new Termination

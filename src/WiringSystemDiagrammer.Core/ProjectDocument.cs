@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace WiringSystemDiagrammer.Core
 {
@@ -18,6 +19,9 @@ namespace WiringSystemDiagrammer.Core
 
         public Project Project { get; private set; }
         public string FilePath { get; private set; }
+
+        /// <summary>開いた図面ファイルに埋め込まれていたコネクタ画像。</summary>
+        public List<ConnectorImage> EmbeddedImages { get; private set; }
         public bool IsDirty { get { return _history[_index] != _saved; } }
         public bool CanUndo { get { return 0 < _index; } }
         public bool CanRedo { get { return _index < _history.Count - 1; } }
@@ -32,13 +36,24 @@ namespace WiringSystemDiagrammer.Core
 
         public void Open(string path)
         {
-            Reset(XmlStore.LoadProject(path), path);
+            var project = XmlStore.LoadProject(path);
+            var images = project.Images;
+            project.Images = null;
+            Reset(project, path);
+            EmbeddedImages = images ?? new List<ConnectorImage>();
             Raise();
         }
 
-        public void Save(string path)
+        /// <param name="availableImages">利用できるコネクタ画像。図面で使っているものだけを埋め込む。</param>
+        public void Save(string path, IEnumerable<ConnectorImage> availableImages)
         {
-            XmlStore.Save(path, Project);
+            var available = availableImages.ToList();
+            var used = Project.AllTerminations().Select(end => ConnectorImage.Match(available, end))
+                .Where(i => i != null).Distinct().ToList();
+            var file = XmlStore.Clone(Project);
+            file.Images = used;
+            XmlStore.Save(path, file);
+            EmbeddedImages = used;
             FilePath = path;
             _saved = _history[_index];
             Raise();
@@ -78,6 +93,7 @@ namespace WiringSystemDiagrammer.Core
         {
             Project = project;
             FilePath = path;
+            EmbeddedImages = new List<ConnectorImage>();
             _history.Clear();
             _history.Add(XmlStore.ToXml(project));
             _index = 0;

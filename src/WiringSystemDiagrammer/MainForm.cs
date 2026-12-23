@@ -17,6 +17,9 @@ namespace WiringSystemDiagrammer
         private const string CatalogFilter = "カタログ (*.xml)|*.xml";
         private readonly ProjectDocument _document = new ProjectDocument();
         private readonly CatalogRepository _repository = new CatalogRepository();
+        private readonly ConnectorImageStore _images;
+        private readonly RadioButton _conceptButton = ModeButton(DiagramViewMode.Concept);
+        private readonly RadioButton _appearanceButton = ModeButton(DiagramViewMode.Appearance);
         private readonly DiagramCanvas _canvas;
         private readonly CatalogTree _palette = new CatalogTree { Dock = DockStyle.Fill, AllowItemDrag = true };
         private readonly InspectorPanel _inspector;
@@ -39,8 +42,9 @@ namespace WiringSystemDiagrammer
             StartPosition = FormStartPosition.CenterScreen;
             KeyPreview = true;
 
-            _canvas = new DiagramCanvas(_document) { Dock = DockStyle.Fill, FindCatalogItem = id => _repository.Catalog.Find(id) };
-            _inspector = new InspectorPanel(_document, _canvas, () => _repository.Catalog) { Dock = DockStyle.Fill };
+            _images = new ConnectorImageStore(() => _document.EmbeddedImages);
+            _canvas = new DiagramCanvas(_document, _images) { Dock = DockStyle.Fill, FindCatalogItem = id => _repository.Catalog.Find(id) };
+            _inspector = new InspectorPanel(_document, _canvas, () => _repository.Catalog, _images) { Dock = DockStyle.Fill };
             _wiringList = new WiringListView(_document) { Dock = DockStyle.Fill };
             _parts = new PartsView(_document) { Dock = DockStyle.Fill };
 
@@ -79,6 +83,14 @@ namespace WiringSystemDiagrammer
             {
                 Ui.Error(this, "カタログを読み込めませんでした。空のカタログで起動します。\n" + CatalogRepository.FilePath, ex);
             }
+            try
+            {
+                _images.Load();
+            }
+            catch (Exception ex)
+            {
+                Ui.Error(this, "コネクタ画像を読み込めませんでした。仮アイコンで表示します。\n" + ConnectorImageStore.FilePath, ex);
+            }
             _palette.Show(_repository.Catalog);
             RefreshAll();
             if (_startupFile != null) Open(_startupFile);
@@ -102,7 +114,16 @@ namespace WiringSystemDiagrammer
             palettePanel.Controls.Add(paletteBar);
             _left.Panel1.Controls.Add(palettePanel);
             _left.Panel2.Controls.Add(_right);
+            var modeBar = new FlowLayoutPanel { Dock = DockStyle.Top, AutoSize = true, WrapContents = false, Padding = new Padding(2) };
+            modeBar.Controls.Add(Ui.Label("表示モード"));
+            modeBar.Controls.Add(_conceptButton);
+            modeBar.Controls.Add(_appearanceButton);
+            modeBar.Controls.Add(Ui.Button("コネクタ画像の登録...", EditImages));
+            _conceptButton.Checked = true;
+            _appearanceButton.CheckedChanged += (s, e) =>
+                _canvas.ViewMode = _appearanceButton.Checked ? DiagramViewMode.Appearance : DiagramViewMode.Concept;
             _right.Panel1.Controls.Add(_canvas);
+            _right.Panel1.Controls.Add(modeBar);
             _right.Panel2.Controls.Add(_inspector);
 
             AddPage("系統図", _left);
@@ -113,6 +134,23 @@ namespace WiringSystemDiagrammer
             status.Items.Add(_status);
             status.Items.Add(_counts);
             Controls.Add(status);
+        }
+
+        private static RadioButton ModeButton(DiagramViewMode mode)
+        {
+            return new RadioButton { Text = EnumText.Of(mode), Appearance = Appearance.Button, AutoSize = true, Padding = new Padding(4, 1, 4, 1) };
+        }
+
+        private void ToggleMode()
+        {
+            if (_appearanceButton.Checked) _conceptButton.Checked = true;
+            else _appearanceButton.Checked = true;
+        }
+
+        private void EditImages()
+        {
+            _inspector.Apply();
+            using (var dialog = new ConnectorImageListDialog(_images, _document.Project)) dialog.ShowDialog(this);
         }
 
         private void AddPage(string title, Control content)
@@ -152,6 +190,7 @@ namespace WiringSystemDiagrammer
             Item(view, "全体表示(&F)", Keys.F4, _canvas.ZoomToFit);
             Item(view, "拡大", Keys.F6, () => _canvas.ZoomAt(new Point(_canvas.Width / 2, _canvas.Height / 2), 1.25f));
             Item(view, "縮小", Keys.F5, () => _canvas.ZoomAt(new Point(_canvas.Width / 2, _canvas.Height / 2), 0.8f));
+            Item(view, "接続概念図 / コネクタ外観の切り替え(&M)", Keys.F7, ToggleMode);
             var procurement = new ToolStripMenuItem("手配状態を系統図に表示(&P)") { CheckOnClick = true };
             procurement.CheckedChanged += (s, e) =>
             {
@@ -168,6 +207,8 @@ namespace WiringSystemDiagrammer
             catalog.DropDownItems.Add(new ToolStripSeparator());
             Item(catalog, "読み込み（追加）(&I)...", Keys.None, ImportCatalog);
             Item(catalog, "書き出し(&X)...", Keys.None, ExportCatalog);
+            catalog.DropDownItems.Add(new ToolStripSeparator());
+            Item(catalog, "コネクタ画像の登録(&G)...", Keys.None, EditImages);
 
             MainMenuStrip = menu;
             Controls.Add(menu);
@@ -283,7 +324,7 @@ namespace WiringSystemDiagrammer
             }
             try
             {
-                _document.Save(path);
+                _document.Save(path, _images.All);
                 _status.Text = "保存しました：" + path;
                 return true;
             }
@@ -323,7 +364,7 @@ namespace WiringSystemDiagrammer
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 try
                 {
-                    SheetOutput.SaveDiagramPng(_document.Project, _canvas.ShowProcurement, dialog.FileName);
+                    SheetOutput.SaveDiagramPng(_document.Project, _images, _canvas.ViewMode, _canvas.ShowProcurement, dialog.FileName);
                     _status.Text = "出力しました：" + dialog.FileName;
                 }
                 catch (Exception ex)
@@ -337,7 +378,7 @@ namespace WiringSystemDiagrammer
         {
             try
             {
-                SheetOutput.PreviewDiagram(this, _document.Project, _canvas.ShowProcurement);
+                SheetOutput.PreviewDiagram(this, _document.Project, _images, _canvas.ViewMode, _canvas.ShowProcurement);
             }
             catch (Exception ex)
             {
@@ -373,7 +414,7 @@ namespace WiringSystemDiagrammer
 
         private void EditCatalog(CatalogItem source, string title, bool isNew)
         {
-            using (var dialog = new CatalogItemDialog(source, title, !isNew && source.IsRelay))
+            using (var dialog = new CatalogItemDialog(source, title, !isNew && source.IsRelay, _images))
             {
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 var item = dialog.Result;

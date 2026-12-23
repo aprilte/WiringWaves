@@ -25,22 +25,51 @@ namespace WiringSystemDiagrammer.Drawing
         public bool OffsetIsVertical;
     }
 
-    /// <summary>機器・接続口・配線経路の座標計算（単位は図面座標）。</summary>
-    internal static class DiagramGeometry
+    /// <summary>
+    /// 機器・接続口・配線経路の座標計算（単位は表示座標）。
+    /// コネクタ外観モードは端末の絵が大きいため、行を高くし、機器の間隔も同じ比率以上に広げる。
+    /// 保存する機器座標は両モード共通で、切り替えても変化しない。
+    /// </summary>
+    internal class DiagramGeometry
     {
+        public static readonly DiagramGeometry Concept = new DiagramGeometry(DiagramViewMode.Concept, 26, 20, 20, 1f, 1f);
+        public static readonly DiagramGeometry Appearance = new DiagramGeometry(DiagramViewMode.Appearance, 52, 60, 46, 1.6f, 2f);
+
         public const float DeviceWidth = 210;
         public const float HeaderHeight = 50;
-        public const float RowHeight = 26;
-        public const float GlyphSize = 20;
         public const float Grid = 10;
         private const float Stub = 16;
         private const float TrunkPitch = 10;
 
-        public static RectangleF BoundsOf(Device device)
+        public readonly DiagramViewMode Mode;
+        public readonly float RowHeight;
+        public readonly float GlyphWidth;
+        public readonly float GlyphHeight;
+
+        /// <summary>機器座標から表示座標への倍率。</summary>
+        public readonly float ScaleX;
+        public readonly float ScaleY;
+
+        private DiagramGeometry(DiagramViewMode mode, float rowHeight, float glyphWidth, float glyphHeight, float scaleX, float scaleY)
+        {
+            Mode = mode;
+            RowHeight = rowHeight;
+            GlyphWidth = glyphWidth;
+            GlyphHeight = glyphHeight;
+            ScaleX = scaleX;
+            ScaleY = scaleY;
+        }
+
+        public static DiagramGeometry For(DiagramViewMode mode)
+        {
+            return mode == DiagramViewMode.Appearance ? Appearance : Concept;
+        }
+
+        public RectangleF BoundsOf(Device device)
         {
             var rows = Math.Max(1, Math.Max(
                 device.Spec.Ports.Count(p => p.Side == PortSide.Left), device.Spec.Ports.Count(p => p.Side == PortSide.Right)));
-            return new RectangleF(device.X, device.Y, DeviceWidth, HeaderHeight + rows * RowHeight + 6);
+            return new RectangleF(device.X * ScaleX, device.Y * ScaleY, DeviceWidth, HeaderHeight + rows * RowHeight + 6);
         }
 
         public static int DirectionOf(Device device, Port port)
@@ -48,23 +77,24 @@ namespace WiringSystemDiagrammer.Drawing
             return device.SideOf(port) == PortSide.Left ? -1 : 1;
         }
 
-        public static RectangleF GlyphBounds(Device device, Port port)
+        public RectangleF GlyphBounds(Device device, Port port)
         {
             var index = device.Spec.Ports.Where(p => p.Side == port.Side).TakeWhile(p => p.Id != port.Id).Count();
-            var y = device.Y + HeaderHeight + index * RowHeight + (RowHeight - GlyphSize) / 2;
-            var x = 0 < DirectionOf(device, port) ? device.X + DeviceWidth : device.X - GlyphSize;
-            return new RectangleF(x, y, GlyphSize, GlyphSize);
+            var body = BoundsOf(device);
+            var y = body.Y + HeaderHeight + index * RowHeight + (RowHeight - GlyphHeight) / 2;
+            var x = 0 < DirectionOf(device, port) ? body.Right : body.Left - GlyphWidth;
+            return new RectangleF(x, y, GlyphWidth, GlyphHeight);
         }
 
         /// <summary>配線がつながる点。</summary>
-        public static PointF TipOf(Device device, Port port)
+        public PointF TipOf(Device device, Port port)
         {
             var r = GlyphBounds(device, port);
             return new PointF(0 < DirectionOf(device, port) ? r.Right : r.Left, r.Top + r.Height / 2);
         }
 
         /// <summary>配線の経路と中継部品の位置。接続先が見つからないときは null。</summary>
-        public static ConnectionLayout Layout(Project project, Connection c)
+        public ConnectionLayout Layout(Project project, Connection c)
         {
             var from = project.FindDevice(c.FromDevice);
             var to = project.FindDevice(c.ToDevice);
@@ -78,7 +108,7 @@ namespace WiringSystemDiagrammer.Drawing
             return layout;
         }
 
-        private static PointF[] Route(Device from, Port fromPort, Device to, Port toPort, float offset, ConnectionLayout layout)
+        private PointF[] Route(Device from, Port fromPort, Device to, Port toPort, float offset, ConnectionLayout layout)
         {
             var a = TipOf(from, fromPort);
             var b = TipOf(to, toPort);
@@ -118,7 +148,7 @@ namespace WiringSystemDiagrammer.Drawing
             return new[] { a, new PointF(ax, a.Y), new PointF(ax, middle), new PointF(bx, middle), new PointF(bx, b.Y), b };
         }
 
-        private static void PlaceRelays(ConnectionLayout layout, Connection c)
+        private void PlaceRelays(ConnectionLayout layout, Connection c)
         {
             var best = 0;
             var bestLength = -1f;
@@ -139,9 +169,9 @@ namespace WiringSystemDiagrammer.Drawing
             if (c.Relays.Count == 0) return;
 
             const float gap = 12;
-            const float height = 22;
+            var height = GlyphHeight + 2;
             const float labelSpace = 40;
-            var widths = c.Relays.Select(r => r.Spec.Category == PartCategory.RelayCable ? 230f : 170f).ToList();
+            var widths = c.Relays.Select(r => r.Spec.Category == PartCategory.RelayCable ? 190f + 2 * GlyphWidth : 130f + 2 * GlyphWidth).ToList();
             var total = widths.Sum() + gap * c.Relays.Count;
             var scale = Math.Max(0.3f, Math.Min(1f, (bestLength - labelSpace) / total));
             // 接続先側へ寄せ、機器がそろっていれば中継部品も縦にそろうようにする。
@@ -159,13 +189,13 @@ namespace WiringSystemDiagrammer.Drawing
             }
         }
 
-        public static RectangleF ContentBounds(Project project)
+        public RectangleF ContentBounds(Project project)
         {
             var result = RectangleF.Empty;
             var first = true;
-            foreach (var r in project.Devices.Select(d => RectangleF.Inflate(BoundsOf(d), GlyphSize, 0))
+            foreach (var r in project.Devices.Select(d => RectangleF.Inflate(BoundsOf(d), GlyphWidth, 0))
                 .Concat(project.Connections.Select(c => Layout(project, c)).Where(l => l != null).Select(l => RectangleF.FromLTRB(
-                    l.Points.Min(p => p.X), l.Points.Min(p => p.Y) - 20, l.Points.Max(p => p.X), l.Points.Max(p => p.Y) + 20))))
+                    l.Points.Min(p => p.X), l.Points.Min(p => p.Y) - GlyphHeight, l.Points.Max(p => p.X), l.Points.Max(p => p.Y) + GlyphHeight))))
             {
                 result = first ? r : RectangleF.Union(result, r);
                 first = false;
