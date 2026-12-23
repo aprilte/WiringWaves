@@ -28,6 +28,7 @@ namespace WiringSystemDiagrammer.Views
         private readonly Label _ends = NewInfo();
         private readonly ListBox _relays = new ListBox { Dock = DockStyle.Fill, Height = 110, HorizontalScrollbar = true };
         private readonly Label _result = NewInfo();
+        private readonly Label _trace = NewInfo();
         private readonly Label _empty = new Label
         {
             Dock = DockStyle.Fill, ForeColor = Color.DimGray, Padding = new Padding(8), TextAlign = ContentAlignment.TopLeft
@@ -60,6 +61,8 @@ namespace WiringSystemDiagrammer.Views
                 Ui.Button("向き反転", FlipRelay), Ui.Button("削除", RemoveRelay)));
             AddWide(_wirePanel, Ui.Label("接続判定"));
             AddWide(_wirePanel, _result);
+            AddWide(_wirePanel, Ui.Label("信号の行き先"));
+            AddWide(_wirePanel, _trace);
 
             Controls.Add(_devicePanel);
             Controls.Add(_wirePanel);
@@ -248,6 +251,14 @@ namespace WiringSystemDiagrammer.Views
                          string.Join("\n", device.Spec.Ports.Select(p => "・" + p.Name + "：" + p.End.Summary + "　接続 " +
                              _document.Project.CountConnections(device.Id, p.Id) +
                              string.Concat(p.End.PinMap.Select(pin => "\n　　" + pin.Text))));
+            var traces = device.Spec.Category == PartCategory.Branch ? "" : string.Concat(device.Spec.Ports.Select(p => TraceText(device, p)));
+            if (traces != "") _spec.Text += "\n\n信号の行き先" + traces;
+        }
+
+        private string TraceText(Device device, Port port)
+        {
+            var paths = SignalTrace.Trace(_document.Project, device, port);
+            return paths.Count == 0 ? "" : "\n・" + device.Tag + " / " + port.Name + string.Concat(paths.Select(p => "\n　　" + p.Text));
         }
 
         private void LoadWire(Connection wire)
@@ -266,9 +277,16 @@ namespace WiringSystemDiagrammer.Views
             if (0 < _relays.Items.Count) _relays.SelectedIndex = Math.Max(0, Math.Min(selected, _relays.Items.Count - 1));
             var issues = ConnectionChecker.Check(_document.Project, wire);
             _result.Text = issues.Count == 0
-                ? "OK（形状・オスメス・極数・コーディングの範囲で不一致なし）"
+                ? "OK（形状・オスメス・極数・コーディングと、登録済みピン配置の範囲で不一致なし）"
                 : string.Join("\n", issues.Select(i => "[" + EnumText.Of(i.Level) + "] " + i.Text));
             _result.ForeColor = issues.Count == 0 ? Color.SeaGreen : Drawing.DiagramRenderer.LevelColor(ConnectionChecker.Worst(issues));
+
+            var project = _document.Project;
+            var ends = new[] { Tuple.Create(wire.FromDevice, wire.FromPort), Tuple.Create(wire.ToDevice, wire.ToPort) };
+            var traces = string.Concat(ends.Select(e => Tuple.Create(project.FindDevice(e.Item1), e.Item2))
+                .Where(e => e.Item1 != null && e.Item1.Spec.Category != PartCategory.Branch && e.Item1.FindPort(e.Item2) != null)
+                .Select(e => TraceText(e.Item1, e.Item1.FindPort(e.Item2))));
+            _trace.Text = traces == "" ? "ピン配置が未登録のため追跡できません" : traces.TrimStart('\n');
         }
 
         private static bool SameText(string a, string b)

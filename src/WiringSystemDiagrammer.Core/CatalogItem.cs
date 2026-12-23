@@ -40,7 +40,7 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>外観画像の個別指定。空は端末仕様による自動選択。</summary>
         [XmlAttribute] public string ImageId { get; set; } = "";
 
-        /// <summary>ピン配置。空は未登録。接続判定には使わない。</summary>
+        /// <summary>ピン配置。空は未登録。信号の追跡（SignalTrace）に使う。</summary>
         [XmlElement("Pin")] public List<PinInfo> PinMap { get; set; } = new List<PinInfo>();
 
         public static Termination Connector(ConnectorShape shape, ConnectorGender gender, int pins, string coding = "")

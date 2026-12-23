@@ -151,8 +151,7 @@ def omron():
     wire = [('1', '茶', '共通'), ('2', '白', 'CN1-4'), ('3', '青', '共通'), ('4', '黒', 'CN2-4')]
     for c in 'DG':
         branch('XS5R-D426-%s10-F' % c, 'M12 Y型分岐 メス×2 - バラ線',
-               [('CN0', 'Left', loose(wire))] + [(n, s, dict(e, pins=[(a, b, d.replace('CN0-2', '白').replace('CN0-4', '黒')) for a, b, d in e['pins']]))
-                                                 for n, s, e in joined[1:]], meters(length[c]), src + warn)
+               [('CN0', 'Left', loose(wire))] + joined[1:], meters(length[c]), src + warn)
     parallel = lambda gender: m12(gender, pinmap=[(n, '', '全口並列') for n in '1234'])
     branch('XS5R-D426-1', 'M12 Y型分岐 メス×2 - オス', joined, note=src + warn)
     branch('XS5R-D426-5', 'M12 Y型分岐 全ピン並列', [('CN0', 'Left', parallel(M)), ('CN1', 'Right', parallel(F)), ('CN2', 'Right', parallel(F))], note=src + warn)

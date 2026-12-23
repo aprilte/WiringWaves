@@ -32,7 +32,14 @@ namespace WiringSystemDiagrammer.Dialogs
             cancel.DialogResult = DialogResult.Cancel;
             bar.Controls.Add(cancel);
             bar.Controls.Add(Ui.Button("OK", Accept));
+            var hint = new Label
+            {
+                Dock = DockStyle.Bottom, AutoSize = true, ForeColor = Color.DimGray, Padding = new Padding(4),
+                Text = "分岐コネクタの内部結線は、信号欄に次のように書くと追跡できます。\n" +
+                       "　共通 / 全口並列：同じ番号どうし　　CN0-2：口 CN0 の 2 番\n　4と内部短絡：同じ口の 4 番　　未接続：結線なし"
+            };
             Controls.Add(_grid);
+            Controls.Add(hint);
             Controls.Add(bar);
             CancelButton = cancel;
         }
