@@ -266,7 +266,9 @@ namespace WiringSystemDiagrammer.Views
         private string TraceText(Device device, Port port)
         {
             var paths = SignalTrace.Trace(_document.Project, device, port);
-            return paths.Count == 0 ? "" : "\n・" + device.Tag + " / " + port.Name + string.Concat(paths.Select(p => "\n　　" + p.Text));
+            if (paths.Count == 0 && _document.Project.CountConnections(device.Id, port.Id) == 0) return "";
+            return "\n・" + device.Tag + " / " + port.Name +
+                   (paths.Count == 0 ? "\n　　不明（ピン配置が未登録）" : string.Concat(paths.Select(p => "\n　　" + p.Text)));
         }
 
         private void LoadWire(Connection wire)

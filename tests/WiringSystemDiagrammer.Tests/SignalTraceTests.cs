@@ -143,6 +143,47 @@ namespace WiringSystemDiagrammer.Tests
             Assert.That(SignalTrace.Trace(_project, remote, remote.Spec.Ports[0]).Select(p => p.Pin.No), Is.EqualTo(new[] { "1", "3", "4" }));
         }
 
+        /// <summary>別のピンが盤へ届いていても、未接続の口へ出る信号は注意にする。</summary>
+        [Test]
+        public void OpenSignalIsWarnedEvenWhenAnotherPinReachesHost()
+        {
+            var branch = _project.AddDevice(Find("OMRON:XS2R-D423-1"), 0, 0);
+            var sensor = Sensor("+V", "出力2", "0V", "出力1");
+            Wire(_remote, 0, branch, 0);
+            var leg = Wire(branch, 2, sensor, 0);
+            Assert.That(Issues(leg), Does.Contain("出力1").And.Contain(branch.Tag + " / B").And.Not.Contain("出力2"));
+        }
+
+        [Test]
+        public void DuplicatePinNumberIsUnknown()
+        {
+            var branch = _project.AddDevice(Find("OMRON:XS5R-D426-1"), 0, 0);
+            branch.Spec.Ports[1].End.PinMap.Add(new PinInfo { No = "4", Signal = "未接続" });
+            var sensor = Sensor("+V", "", "0V", "出力");
+            Wire(_remote, 0, branch, 0);
+            var leg = Wire(branch, 1, sensor, 0);
+            var path = SignalTrace.Trace(_project, sensor, sensor.Spec.Ports[0]).Single(p => p.Pin.No == "4");
+            Assert.That(path.Ends.Single().Kind, Is.EqualTo(TraceEndKind.Unknown));
+            Assert.That(Issues(leg), Is.Empty);
+        }
+
+        /// <summary>端子台の口を持つ分岐: どの端子につなぐかは現地で決まるため、途切れとは断定しない。</summary>
+        [Test]
+        public void PinMissingFromBranchMapIsUnknown()
+        {
+            var spec = Find("OMRON:XS5R-D426-1").Clone();
+            spec.Ports[1].End.Kind = TerminationKind.Terminal;
+            var branch = _project.AddDevice(spec, 0, 0);
+            var sensorSpec = new CatalogItem { Category = PartCategory.Sensor };
+            sensorSpec.Ports.Add(new Port { End = Termination.Loose(3) });
+            sensorSpec.Ports[0].End.PinMap.Add(new PinInfo { Wire = "黒", Signal = "出力" });
+            var sensor = _project.AddDevice(sensorSpec, 0, 0);
+            Wire(_remote, 0, branch, 0);
+            var leg = Wire(branch, 1, sensor, 0);
+            Assert.That(SignalTrace.Trace(_project, sensor, sensor.Spec.Ports[0]).Single().Ends.Single().Kind, Is.EqualTo(TraceEndKind.Unknown));
+            Assert.That(Issues(leg), Is.Empty);
+        }
+
         [Test]
         public void WireColorIsKeptAtTerminalBlock()
         {

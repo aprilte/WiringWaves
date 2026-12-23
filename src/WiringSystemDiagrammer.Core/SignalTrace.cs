@@ -93,7 +93,8 @@ namespace WiringSystemDiagrammer.Core
             if (device.Spec.Category == PartCategory.Branch || IsHostDevice(device)) return result;
             var paths = Trace(project, device, port);
             var open = paths.Where(p => p.Ends.Any(e => e.Kind == TraceEndKind.Open)).ToList();
-            if (0 < open.Count && !paths.SelectMany(p => p.Ends).Any(e => e.IsHost))
+            var isolated = 0 < open.Count && !paths.SelectMany(p => p.Ends).Any(e => e.IsHost);
+            if (isolated)
             {
                 // 共通線は空いている枝にも出るため、全信号に共通する口（＝幹線側）を優先して示す。
                 var sets = open.Select(p => p.Ends.Where(e => e.Kind == TraceEndKind.Open).Select(PortName).ToList()).ToList();
@@ -107,8 +108,25 @@ namespace WiringSystemDiagrammer.Core
                 var broken = path.Ends.FirstOrDefault(e => e.Kind == TraceEndKind.Broken);
                 if (broken != null)
                     result.Add(new Issue(IssueLevel.Warning, device.Tag + " の「" + path.Pin.Text + "」は " + broken.Text + " で途切れます"));
+                // 全ピンが届いていない場合は、上の 1 件にまとめて表示済み。
+                else if (!isolated && path.Ends.Any(e => e.Kind == TraceEndKind.Open))
+                    result.Add(new Issue(IssueLevel.Warning, device.Tag + " の「" + path.Pin.Text + "」は盤・リモート機器まで届いていません（" +
+                        string.Join("・", path.Ends.Where(e => e.Kind == TraceEndKind.Open).Select(PortName).Distinct()) + " が未接続）"));
             }
             return result;
+        }
+
+        /// <summary>電源線（+V / 0V）が、盤・リモート機器へ届く前に途切れると確定しているか。不明な場合は false。</summary>
+        internal static bool IsSupplyBroken(Project project, Device device, Port port)
+        {
+            return port.End.PinMap.Any(IsSupply) && Trace(project, device, port)
+                .Any(p => IsSupply(p.Pin) && p.Ends.Any(e => e.Kind == TraceEndKind.Broken) && !p.Ends.Any(e => e.IsHost));
+        }
+
+        private static bool IsSupply(PinInfo pin)
+        {
+            var signal = Trim(pin.Signal);
+            return signal == "0V" || signal.EndsWith("+V", StringComparison.Ordinal);
         }
 
         /// <summary>極数から決まるピン番号。M8 / M12 の 3 極は 2 番が欠番で 1・3・4。</summary>
@@ -175,7 +193,7 @@ namespace WiringSystemDiagrammer.Core
             if (exits.Count == 0)
             {
                 // 信号欄が空のピンは「資料に記載なし」。未接続とは断定しない。
-                ends.Add(linked.All(l => Trim(l.Item2.Signal) == NotConnected)
+                ends.Add(0 < linked.Count && linked.All(l => Trim(l.Item2.Signal) == NotConnected)
                     ? Broken(place + "（内部で未接続）")
                     : Unknown(place + "（内部結線が不明）"));
                 return;
@@ -237,9 +255,10 @@ namespace WiringSystemDiagrammer.Core
                 }
                 if (0 < to.PinMap.Count)
                 {
-                    var match = to.PinMap.FirstOrDefault(p => Trim(p.No) == no);
-                    if (match == null) stop = Broken(place + " " + no + "番（結線なし）");
-                    return match;
+                    var matches = to.PinMap.Where(p => Trim(p.No) == no).ToList();
+                    if (matches.Count == 1) return matches[0];
+                    stop = matches.Count == 0 ? Broken(place + " " + no + "番（結線なし）") : Unknown(place + " " + no + "番（ピン番号が重複）");
+                    return null;
                 }
                 if (0 < to.Pins && !PinNumbers(to).Contains(no))
                 {

@@ -99,6 +99,35 @@ namespace WiringSystemDiagrammer.Tests
             Assert.That(rows.Single(r => r.IsTotal).CurrentMa, Is.EqualTo(27m));
         }
 
+        /// <summary>電源線が分岐やケーブルの中で途切れる負荷は、その系統の合計に入れない。全体には残す。</summary>
+        [Test]
+        public void LoadWithBrokenSupplyLineIsExcludedFromSystem()
+        {
+            var remote = Add(PartCategory.Remote, Pin("X0", ConnectorGender.Female), Pin("X1", ConnectorGender.Female), Pin("PWR", ConnectorGender.Male, "DC24V"));
+            var branch = _project.AddDevice(Find("OMRON:XS2R-D424-1"), 0, 0);
+            var s1 = _project.AddDevice(Find("KEYENCE:LR-W500C"), 0, 0);
+            var s2 = _project.AddDevice(Find("KEYENCE:LR-W500C"), 0, 0);
+            Wire(remote, 0, branch, 0);
+            Wire(branch, 1, s1, 0);
+            Wire(remote, 1, s2, 0);
+            var cable = new CatalogItem { Category = PartCategory.RelayCable, Model = "2C" };
+            foreach (var gender in new[] { ConnectorGender.Male, ConnectorGender.Female })
+            {
+                var port = Pin("", gender);
+                port.End.PinMap.AddRange(new[] { "3", "4" }.Select(n => new PinInfo { No = n }));
+                cable.Ports.Add(port);
+            }
+            ConnectionChecker.InsertRelay(_project, _project.Connections.Last(), cable);
+            var rows = PowerReport.Build(_project);
+            foreach (var name in new[] { "RIO1 / X0", "RIO1 / X1" })
+            {
+                var row = rows.Single(r => r.Name == name);
+                Assert.That(row.CurrentMa, Is.EqualTo(0m), name);
+                Assert.That(string.Join(",", row.Missing), Does.Contain("電源線"), name);
+            }
+            Assert.That(rows.Single(r => r.IsTotal).CurrentMa, Is.EqualTo(130m));
+        }
+
         [Test]
         public void LoopOfBranchesIsCountedOnce()
         {
@@ -133,6 +162,9 @@ namespace WiringSystemDiagrammer.Tests
         }
 
         [TestCase("24", ExpectedResult = "DC24V")]
+        [TestCase("DC24.0V", ExpectedResult = "DC24V")]
+        [TestCase("AC100.50V", ExpectedResult = "AC100.5V")]
+        [TestCase("100", ExpectedResult = "DC100V")]
         [TestCase("dc 24v", ExpectedResult = "DC24V")]
         [TestCase("AC200V 三相", ExpectedResult = "AC200V 三相")]
         [TestCase("", ExpectedResult = "")]

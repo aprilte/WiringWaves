@@ -19,7 +19,8 @@ namespace WiringSystemDiagrammer.Core
             var m = Format.Match(text);
             if (!m.Success) return null;
             var kind = m.Groups[1].Value == "" ? "DC" : m.Groups[1].Value.ToUpperInvariant();
-            return (kind + m.Groups[2].Value + "V " + m.Groups[3].Value).Trim();
+            var volts = decimal.Parse(m.Groups[2].Value, CultureInfo.InvariantCulture).ToString("0.############", CultureInfo.InvariantCulture);
+            return (kind + volts + "V " + m.Groups[3].Value).Trim();
         }
 
         /// <summary>直流の電圧。交流・未登録は 0。</summary>
@@ -77,7 +78,7 @@ namespace WiringSystemDiagrammer.Core
         public decimal PowerW { get; set; }
         public List<string> Loads { get; } = new List<string>();
 
-        /// <summary>値が未登録のため、合計に入っていない負荷。空でなければ合計は実際より小さい。</summary>
+        /// <summary>値が未登録、または電源線が途切れているため、合計に入っていない負荷。</summary>
         public List<string> Missing { get; } = new List<string>();
     }
 
@@ -87,7 +88,7 @@ namespace WiringSystemDiagrammer.Core
     /// </summary>
     public static class PowerReport
     {
-        public static readonly string[] Headers = { "系統", "電源", "負荷数", "電流 [mA]", "電力 [W]", "負荷", "未登録（合計に含まず）" };
+        public static readonly string[] Headers = { "系統", "電源", "負荷数", "電流 [mA]", "電力 [W]", "負荷", "合計に含まない負荷" };
         private const string NoData = "電源未登録";
 
         /// <summary>系統ごとの行、系統外の行、全体の行の順に返す。</summary>
@@ -99,13 +100,14 @@ namespace WiringSystemDiagrammer.Core
             {
                 foreach (var port in device.Spec.Ports.Where(p => !p.HasPower))
                 {
-                    var ends = Downstream(project, device, port);
+                    var cut = new List<string>();
+                    var ends = Downstream(project, device, port, cut);
                     foreach (var end in ends) covered.Add(Key(end.Item1, end.Item2));
-                    rows.AddRange(Sum(device.Tag + " / " + port.Name, ends, device.Id));
+                    rows.AddRange(Sum(device.Tag + " / " + port.Name, ends, device.Id, cut));
                 }
             }
             var all = project.Devices.SelectMany(d => d.Spec.Ports.Select(p => Tuple.Create(d, p))).ToList();
-            rows.AddRange(Sum("系統外（盤・リモート機器につながっていない）",
+            rows.AddRange(Sum("系統外（盤・リモート機器から受電していない）",
                 all.Where(e => e.Item2.HasPower && !covered.Contains(Key(e.Item1, e.Item2))).ToList(), ""));
             var total = Sum("全体", all, "");
             foreach (var row in total) row.IsTotal = true;
@@ -116,9 +118,9 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>指定した接続口の系統。負荷が無ければ空。</summary>
         public static List<PowerRow> System(Project project, Device device, Port port)
         {
-            return port.HasPower || !SignalTrace.IsHostDevice(device)
-                ? new List<PowerRow>()
-                : Sum(device.Tag + " / " + port.Name, Downstream(project, device, port), device.Id);
+            if (port.HasPower || !SignalTrace.IsHostDevice(device)) return new List<PowerRow>();
+            var cut = new List<string>();
+            return Sum(device.Tag + " / " + port.Name, Downstream(project, device, port, cut), device.Id, cut);
         }
 
         public static string TotalText(Project project)
@@ -146,7 +148,8 @@ namespace WiringSystemDiagrammer.Core
         }
 
         /// <summary>電圧ごとに合計する。電圧の異なる電流は足し合わせない。</summary>
-        private static List<PowerRow> Sum(string name, List<Tuple<Device, Port>> ends, string deviceId)
+        private static List<PowerRow> Sum(string name, List<Tuple<Device, Port>> ends, string deviceId,
+            IEnumerable<string> cut = null)
         {
             var rows = new List<PowerRow>();
             foreach (var group in ends.Where(e => e.Item2.HasPower).GroupBy(e => PowerSpec.Normalize(e.Item2.Supply) ?? e.Item2.Supply))
@@ -165,7 +168,8 @@ namespace WiringSystemDiagrammer.Core
                 }
                 rows.Add(row);
             }
-            var missing = ends.Select(e => e.Item1).Distinct().Where(NeedsPower).Select(d => d.Tag + " " + NoData).ToList();
+            var missing = ends.Select(e => e.Item1).Distinct().Where(NeedsPower).Select(d => d.Tag + " " + NoData)
+                .Concat(cut ?? new string[0]).ToList();
             if (0 < missing.Count)
             {
                 if (rows.Count == 0) rows.Add(new PowerRow { Name = name, DeviceId = deviceId });
@@ -181,7 +185,8 @@ namespace WiringSystemDiagrammer.Core
                 && !device.Spec.Ports.Any(p => p.HasPower);
         }
 
-        private static List<Tuple<Device, Port>> Downstream(Project project, Device source, Port sourcePort)
+        /// <summary>口の先にある負荷。電源線の途切れが確定した負荷は除き、cut へ入れる。導通が不明な負荷は含める。</summary>
+        private static List<Tuple<Device, Port>> Downstream(Project project, Device source, Port sourcePort, List<string> cut)
         {
             var result = new List<Tuple<Device, Port>>();
             var visited = new HashSet<string> { Key(source, sourcePort) };
@@ -196,6 +201,8 @@ namespace WiringSystemDiagrammer.Core
                     if (!visited.Add(Key(device, end.Item2))) continue;
                     IEnumerable<Port> next = new Port[0];
                     if (device.Spec.Category == PartCategory.Branch) next = device.Spec.Ports;
+                    else if (end.Item2.HasPower && SignalTrace.IsSupplyBroken(project, device, end.Item2))
+                        cut.Add(Label(device, end.Item2) + " 電源線の途切れ");
                     else
                     {
                         result.Add(end);
