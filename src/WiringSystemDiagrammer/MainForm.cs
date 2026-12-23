@@ -25,6 +25,7 @@ namespace WiringSystemDiagrammer
         private readonly InspectorPanel _inspector;
         private readonly WiringListView _wiringList;
         private readonly PartsView _parts;
+        private readonly PowerView _power;
         private readonly TabControl _tabs = new TabControl { Dock = DockStyle.Fill };
         private readonly SplitContainer _left = new SplitContainer { Dock = DockStyle.Fill, FixedPanel = FixedPanel.Panel1 };
         private readonly SplitContainer _right = new SplitContainer { Dock = DockStyle.Fill, FixedPanel = FixedPanel.Panel2 };
@@ -47,6 +48,7 @@ namespace WiringSystemDiagrammer
             _inspector = new InspectorPanel(_document, _canvas, () => _repository.Catalog, _images) { Dock = DockStyle.Fill };
             _wiringList = new WiringListView(_document) { Dock = DockStyle.Fill };
             _parts = new PartsView(_document) { Dock = DockStyle.Fill };
+            _power = new PowerView(_document, FillPower) { Dock = DockStyle.Fill };
 
             BuildPages();
             BuildMenu();
@@ -58,6 +60,11 @@ namespace WiringSystemDiagrammer
             };
             _palette.ItemActivated += (s, e) => _canvas.AddItem(_palette.SelectedItem, null);
             _wiringList.WireActivated += id =>
+            {
+                _tabs.SelectedIndex = 0;
+                _canvas.Select(new[] { id });
+            };
+            _power.DeviceActivated += id =>
             {
                 _tabs.SelectedIndex = 0;
                 _canvas.Select(new[] { id });
@@ -129,6 +136,7 @@ namespace WiringSystemDiagrammer
             AddPage("系統図", _left);
             AddPage("配線一覧", _wiringList);
             AddPage("部品図・手配", _parts);
+            AddPage("消費電力", _power);
             Controls.Add(_tabs);
             var status = new StatusStrip();
             status.Items.Add(_status);
@@ -263,7 +271,7 @@ namespace WiringSystemDiagrammer
             Text = (_document.IsDirty ? "*" : "") + name + (p.Title == "" ? "" : "（" + p.Title + "）") + " - " + Ui.AppName;
             var levels = p.Connections.Select(c => ConnectionChecker.Worst(ConnectionChecker.Check(p, c))).ToList();
             _counts.Text = "機器 " + p.Devices.Count + "　配線 " + p.Connections.Count + "　接続NG " +
-                           levels.Count(l => l == IssueLevel.Error) + "　注意 " + levels.Count(l => l == IssueLevel.Warning);
+                           levels.Count(l => l == IssueLevel.Error) + "　注意 " + levels.Count(l => l == IssueLevel.Warning) + "　" + PowerReport.TotalText(p);
             foreach (var refresh in _refreshCommands) refresh();
             RefreshPage();
         }
@@ -272,6 +280,14 @@ namespace WiringSystemDiagrammer
         {
             if (_tabs.SelectedIndex == 1) _wiringList.Reload();
             else if (_tabs.SelectedIndex == 2) _parts.Reload();
+            else if (_tabs.SelectedIndex == 3) _power.Reload();
+        }
+
+        private void FillPower()
+        {
+            var filled = _document.Project.FillPower(_repository.Catalog);
+            if (0 < filled) _document.Commit();
+            Ui.Info(this, filled + " 台の電源仕様をカタログから補いました。登録済みの値は変更していません。");
         }
 
         private bool ConfirmDiscard()
@@ -438,12 +454,19 @@ namespace WiringSystemDiagrammer
                 ChangeCatalog(c => c.Items.RemoveAll(i => i.CatalogId == item.CatalogId));
         }
 
-        /// <summary>既存カタログへ後から追加する。登録済みの品目は、利用者の編集を守るため変更しない。</summary>
+        /// <summary>既存カタログへ後から追加する。登録済みの品目は利用者の編集を守るため変更せず、空の電源仕様だけを補う。</summary>
         private void AddMakerCatalogs()
         {
             var added = 0;
-            ChangeCatalog(c => added = c.Merge(MakerCatalog.LoadAll()));
-            Ui.Info(this, "同梱メーカーカタログから " + added + " 件を追加しました。登録済みの品目は変更していません。");
+            var filled = 0;
+            ChangeCatalog(c =>
+            {
+                var bundled = MakerCatalog.LoadAll();
+                filled = c.FillPower(bundled);
+                added = c.Merge(bundled);
+            });
+            Ui.Info(this, "同梱メーカーカタログから " + added + " 件を追加し、登録済みの " + filled +
+                          " 件に電源仕様を補いました。登録済みの値は変更していません。");
         }
 
         private void ImportCatalog()

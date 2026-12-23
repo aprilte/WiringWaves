@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Globalization;
 using System.Linq;
 using System.Xml.Serialization;
@@ -94,7 +95,22 @@ namespace WiringSystemDiagrammer.Core
         [XmlAttribute] public string Id { get; set; } = NewId.Create();
         [XmlAttribute] public string Name { get; set; } = "";
         [XmlAttribute] public PortSide Side { get; set; }
+
+        /// <summary>この口で受電する電源の電圧（DC24V など）。空は、受電しない口または未登録。</summary>
+        [XmlAttribute, DefaultValue("")] public string Supply { get; set; } = "";
+
+        /// <summary>消費電流 [mA]。0 は未登録（電力から換算）。</summary>
+        [XmlAttribute, DefaultValue(typeof(decimal), "0")] public decimal CurrentMa { get; set; }
+
+        /// <summary>消費電力 [W]。0 は未登録（電流から換算）。</summary>
+        [XmlAttribute, DefaultValue(typeof(decimal), "0")] public decimal PowerW { get; set; }
         public Termination End { get; set; } = new Termination();
+
+        [XmlIgnore]
+        public bool HasPower
+        {
+            get { return !string.IsNullOrEmpty(Supply); }
+        }
     }
 
     /// <summary>カタログ品目。図面へ配置するときは複製して埋め込む（図面ファイル単体で完結させるため）。</summary>
@@ -154,6 +170,21 @@ namespace WiringSystemDiagrammer.Core
             get { return string.Join(" / ", Ports.Select(p => p.End.Summary).Distinct()); }
         }
 
+        /// <summary>電源仕様がどの口にも無いときだけ、同じ品目の電源仕様を写す。写したら true。</summary>
+        public bool FillPower(CatalogItem source)
+        {
+            if (source == null || Ports.Any(p => p.HasPower)) return false;
+            foreach (var port in Ports)
+            {
+                var from = source.Ports.FirstOrDefault(p => p.Id == port.Id);
+                if (from == null) continue;
+                port.Supply = from.Supply;
+                port.CurrentMa = from.CurrentMa;
+                port.PowerW = from.PowerW;
+            }
+            return Ports.Any(p => p.HasPower);
+        }
+
         public CatalogItem Clone()
         {
             return XmlStore.Clone(this);
@@ -193,6 +224,14 @@ namespace WiringSystemDiagrammer.Core
         public CatalogItem Find(string catalogId)
         {
             return Items.FirstOrDefault(i => i.CatalogId == catalogId);
+        }
+
+        /// <summary>登録済みの品目のうち、電源仕様が空のものだけを補い、件数を返す。</summary>
+        public int FillPower(Catalog source)
+        {
+            var known = source.Items.Where(i => !string.IsNullOrEmpty(i.CatalogId)).ToDictionary(i => i.CatalogId);
+            CatalogItem from;
+            return Items.Count(i => known.TryGetValue(i.CatalogId ?? "", out from) && i.FillPower(from));
         }
 
         /// <summary>登録番号が未登録の品目だけを追加し、件数を返す。既存の品目は変更しない。</summary>

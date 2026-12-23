@@ -250,9 +250,17 @@ namespace WiringSystemDiagrammer.Views
                          "\n品名　　" + device.Spec.Name + "\n\n接続口\n" +
                          string.Join("\n", device.Spec.Ports.Select(p => "・" + p.Name + "：" + p.End.Summary + "　接続 " +
                              _document.Project.CountConnections(device.Id, p.Id) +
+                             (p.HasPower ? "\n　　消費 " + PowerSpec.Text(p) : "") +
+                             string.Concat(PowerReport.System(_document.Project, device, p).Select(SystemText)) +
                              string.Concat(p.End.PinMap.Select(pin => "\n　　" + pin.Text))));
             var traces = device.Spec.Category == PartCategory.Branch ? "" : string.Concat(device.Spec.Ports.Select(p => TraceText(device, p)));
             if (traces != "") _spec.Text += "\n\n信号の行き先" + traces;
+        }
+
+        private static string SystemText(PowerRow row)
+        {
+            return (row.Supply == "" ? "" : "\n　　系統の負荷 " + row.Supply + " " + PowerSpec.CurrentText(row.CurrentMa) + " " + PowerSpec.PowerText(row.PowerW)) +
+                   (row.Missing.Count == 0 ? "" : "\n　　合計に含まず：" + string.Join(", ", row.Missing));
         }
 
         private string TraceText(Device device, Port port)
