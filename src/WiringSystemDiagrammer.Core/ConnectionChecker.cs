@@ -19,6 +19,22 @@ namespace WiringSystemDiagrammer.Core
     /// <summary>接続元 → 中継 → 接続先の各接合点で、端末どうしが結合できるかを判定する。</summary>
     public static class ConnectionChecker
     {
+        /// <summary>M12 A コードの 5 極メスには 4 極オスを接続できる（逆は対象外）。</summary>
+        private static bool IsFivePoleSocketForFourPolePlug(Termination a, Termination b)
+        {
+            var socket = a.Gender == ConnectorGender.Female ? a : b;
+            var plug = a.Gender == ConnectorGender.Female ? b : a;
+            return IsM12A(socket) && IsM12A(plug)
+                && socket.Gender == ConnectorGender.Female && socket.Pins == 5
+                && plug.Gender == ConnectorGender.Male && plug.Pins == 4;
+        }
+
+        private static bool IsM12A(Termination end)
+        {
+            return end.Shape == ConnectorShape.M12
+                && string.Equals((end.Coding ?? "").Trim(), "A", StringComparison.OrdinalIgnoreCase);
+        }
+
         /// <summary>接合 1 か所の判定。問題が無ければ空。</summary>
         public static List<Issue> CheckJoint(Termination a, Termination b)
         {
@@ -51,8 +67,12 @@ namespace WiringSystemDiagrammer.Core
             else if (a.Gender == b.Gender)
                 result.Add(new Issue(IssueLevel.Error, EnumText.Of(a.Gender) + "どうしは嵌合できません"));
 
-            if (0 < a.Pins && 0 < b.Pins && a.Pins != b.Pins)
-                result.Add(new Issue(IssueLevel.Warning, "極数が異なります（" + a.Pins + "P と " + b.Pins + "P）"));
+            if (0 < a.Pins && 0 < b.Pins && a.Pins != b.Pins && !IsFivePoleSocketForFourPolePlug(a, b))
+            {
+                var bothM8 = a.Shape == ConnectorShape.M8 && b.Shape == ConnectorShape.M8;
+                result.Add(new Issue(bothM8 ? IssueLevel.Error : IssueLevel.Warning,
+                    "極数が異なります（" + a.Pins + "P と " + b.Pins + "P）" + (bothM8 ? "。M8 は極数違いを嵌合できません" : "")));
+            }
 
             var codeA = (a.Coding ?? "").Trim();
             var codeB = (b.Coding ?? "").Trim();

@@ -26,6 +26,11 @@ namespace WiringSystemDiagrammer.Tests
             return Termination.Connector(ConnectorShape.M12, gender, pins, coding);
         }
 
+        private static Termination M8(ConnectorGender gender, int pins)
+        {
+            return Termination.Connector(ConnectorShape.M8, gender, pins);
+        }
+
         private static IssueLevel Joint(Termination a, Termination b)
         {
             var forward = ConnectionChecker.Worst(ConnectionChecker.CheckJoint(a, b));
@@ -54,7 +59,13 @@ namespace WiringSystemDiagrammer.Tests
         {
             Assert.That(Joint(M12(Male), M12(Female)), Is.EqualTo(IssueLevel.Ok));
             Assert.That(Joint(M12(Male), M12(Male)), Is.EqualTo(IssueLevel.Error));
-            Assert.That(Joint(M12(Male), M12(Female, 5)), Is.EqualTo(IssueLevel.Warning));
+            Assert.That(Joint(M12(Male), M12(Female, 5)), Is.EqualTo(IssueLevel.Ok));
+            Assert.That(Joint(M12(Male, 5), M12(Female)), Is.EqualTo(IssueLevel.Warning));
+            Assert.That(Joint(M12(Male, 4, "B"), M12(Female, 5, "B")), Is.EqualTo(IssueLevel.Warning));
+            Assert.That(Joint(M12(Male, 3), M12(Female, 5)), Is.EqualTo(IssueLevel.Warning));
+            Assert.That(Joint(M8(Male, 4), M8(Female, 4)), Is.EqualTo(IssueLevel.Ok));
+            Assert.That(Joint(M8(Male, 3), M8(Female, 4)), Is.EqualTo(IssueLevel.Error));
+            Assert.That(Joint(M8(Male, 4), M8(Female, 3)), Is.EqualTo(IssueLevel.Error));
             Assert.That(Joint(M12(Male), M12(Female, 4, "D")), Is.EqualTo(IssueLevel.Error));
             Assert.That(Joint(M12(Male), Termination.Connector(ConnectorShape.M8, Female, 4)), Is.EqualTo(IssueLevel.Error));
             Assert.That(Joint(M12(Male), Termination.Terminal(4)), Is.EqualTo(IssueLevel.Error));
