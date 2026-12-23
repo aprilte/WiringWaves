@@ -38,7 +38,7 @@ namespace WiringSystemDiagrammer.Dialogs
             Text = title;
             Font = Ui.Font;
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(840, 580);
+            ClientSize = new Size(920, 580);
             MinimumSize = new Size(720, 520);
             StartPosition = FormStartPosition.CenterParent;
             MinimizeBox = false;
@@ -75,6 +75,12 @@ namespace WiringSystemDiagrammer.Dialogs
             return c == PartCategory.RelayCable || c == PartCategory.RelayConnector;
         }
 
+        /// <summary>分岐コネクタにはケーブル付きの品がある。</summary>
+        private static bool HasLength(PartCategory c)
+        {
+            return c == PartCategory.RelayCable || c == PartCategory.Branch;
+        }
+
         private void BuildPortColumns()
         {
             _ports.Columns.Add(Ui.Column("name", "接続口名", 120));
@@ -96,6 +102,11 @@ namespace WiringSystemDiagrammer.Dialogs
             foreach (var id in _source.Ports.Select(p => p.End.ImageId ?? "").Distinct().Where(id => !_imageNames.ContainsValue(id)).ToList())
                 _imageNames[MissingImage + id] = id;
             _ports.Columns.Add(Combo("image", "外観画像", 170, _imageNames.Keys));
+            _ports.Columns.Add(new DataGridViewButtonColumn { Name = "map", HeaderText = "ピン配置", Width = 80 });
+            _ports.CellContentClick += (s, e) =>
+            {
+                if (0 <= e.RowIndex && 0 <= e.ColumnIndex && _ports.Columns[e.ColumnIndex].Name == "map") EditPinMap(_ports.Rows[e.RowIndex]);
+            };
         }
 
         private void BuildLayout()
@@ -170,7 +181,7 @@ namespace WiringSystemDiagrammer.Dialogs
         private void CategoryChanged()
         {
             var relay = IsRelayCategory(Category);
-            _length.Enabled = Category == PartCategory.RelayCable;
+            _length.Enabled = HasLength(Category);
             _prefix.Enabled = !relay;
             _portBar.Visible = !relay;
             _ports.Columns["side"].Visible = !relay;
@@ -193,7 +204,21 @@ namespace WiringSystemDiagrammer.Dialogs
                 EnumText.Of(end.Gender), end.Pins.ToString(), end.Coding,
                 _imageNames.First(x => x.Value == (end.ImageId ?? "")).Key);
             _ports.Rows[index].Tag = port.Id;
+            SetPinMap(_ports.Rows[index], end.PinMap);
             _preview.Invalidate();
+        }
+
+        private static void SetPinMap(DataGridViewRow row, List<PinInfo> map)
+        {
+            row.Cells["map"].Tag = map;
+            row.Cells["map"].Value = map.Count == 0 ? "登録..." : map.Count + " 件...";
+        }
+
+        private void EditPinMap(DataGridViewRow row)
+        {
+            _ports.EndEdit();
+            using (var dialog = new PinMapDialog((List<PinInfo>)row.Cells["map"].Tag, Cell(row, "name") + " のピン配置"))
+                if (dialog.ShowDialog(this) == DialogResult.OK) SetPinMap(row, dialog.Result);
         }
 
         private void DuplicatePort()
@@ -227,7 +252,8 @@ namespace WiringSystemDiagrammer.Dialogs
                     Shape = connector ? EnumText.Parse<ConnectorShape>(Cell(row, "shape")) : ConnectorShape.None,
                     Gender = connector ? EnumText.Parse<ConnectorGender>(Cell(row, "gender")) : ConnectorGender.None,
                     Coding = connector ? Cell(row, "coding") : "",
-                    ImageId = connector ? ImageIdOf(row) : ""
+                    ImageId = connector ? ImageIdOf(row) : "",
+                    PinMap = ((List<PinInfo>)row.Cells["map"].Tag).ToList()
                 }
             };
         }
@@ -259,7 +285,7 @@ namespace WiringSystemDiagrammer.Dialogs
             item.Model = _model.Text.Trim();
             item.Name = _name.Text.Trim();
             item.TagPrefix = _prefix.Text.Trim();
-            item.LengthM = Category == PartCategory.RelayCable ? _length.Value : 0;
+            item.LengthM = HasLength(Category) ? _length.Value : 0;
             item.LeadTimeDays = (int)_lead.Value;
             item.IncludeInParts = _include.Checked;
             item.Note = _note.Text;

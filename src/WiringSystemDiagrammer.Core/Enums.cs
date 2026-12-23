@@ -18,6 +18,7 @@ namespace WiringSystemDiagrammer.Core
         [Description("ライトカーテン")] LightCurtain,
         [Description("表示灯")] SignalLight,
         [Description("ブザー")] Buzzer,
+        [Description("分岐コネクタ")] Branch,
         [Description("中継コネクタ")] RelayConnector,
         [Description("中継ケーブル")] RelayCable,
         [Description("その他")] Other
@@ -41,7 +42,8 @@ namespace WiringSystemDiagrammer.Core
         [Description("角形")] Rectangular,
         [Description("D-sub")] DSub,
         [Description("RJ45")] Rj45,
-        [Description("DIN(バルブ)")] DinValve
+        [Description("DIN(バルブ)")] DinValve,
+        [Description("7/8インチ")] Inch78
     }
 
     public enum ConnectorGender

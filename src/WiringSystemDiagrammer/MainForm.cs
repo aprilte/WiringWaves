@@ -205,6 +205,7 @@ namespace WiringSystemDiagrammer
             Item(catalog, "選択品目を複製して登録(&C)...", Keys.None, CopyCatalogItem);
             Item(catalog, "選択品目を削除(&D)", Keys.None, DeleteCatalogItem);
             catalog.DropDownItems.Add(new ToolStripSeparator());
+            Item(catalog, "同梱メーカーカタログを追加(&M)", Keys.None, AddMakerCatalogs);
             Item(catalog, "読み込み（追加）(&I)...", Keys.None, ImportCatalog);
             Item(catalog, "書き出し(&X)...", Keys.None, ExportCatalog);
             catalog.DropDownItems.Add(new ToolStripSeparator());
@@ -437,6 +438,14 @@ namespace WiringSystemDiagrammer
                 ChangeCatalog(c => c.Items.RemoveAll(i => i.CatalogId == item.CatalogId));
         }
 
+        /// <summary>既存カタログへ後から追加する。登録済みの品目は、利用者の編集を守るため変更しない。</summary>
+        private void AddMakerCatalogs()
+        {
+            var added = 0;
+            ChangeCatalog(c => added = c.Merge(MakerCatalog.LoadAll()));
+            Ui.Info(this, "同梱メーカーカタログから " + added + " 件を追加しました。登録済みの品目は変更していません。");
+        }
+
         private void ImportCatalog()
         {
             using (var dialog = new OpenFileDialog { Filter = CatalogFilter })
@@ -446,15 +455,7 @@ namespace WiringSystemDiagrammer
                 {
                     var imported = XmlStore.Load<Catalog>(dialog.FileName);
                     var added = 0;
-                    ChangeCatalog(c =>
-                    {
-                        foreach (var item in imported.Items.Where(i => c.Find(i.CatalogId) == null))
-                        {
-                            if (item.CatalogId == "") item.CatalogId = NewId.Create();
-                            c.Items.Add(item);
-                            added++;
-                        }
-                    });
+                    ChangeCatalog(c => added = c.Merge(imported));
                     Ui.Info(this, added + " 件を追加しました。登録番号が既にある " + (imported.Items.Count - added) + " 件は変更していません。");
                 }
                 catch (Exception ex)

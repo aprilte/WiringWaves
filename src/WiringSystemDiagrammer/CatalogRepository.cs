@@ -12,11 +12,16 @@ namespace WiringSystemDiagrammer
 
         public Catalog Catalog { get; private set; } = new Catalog();
 
-        /// <summary>初回は見本カタログを作る。読み込みに失敗した場合は例外を返し、既存ファイルには触れない。</summary>
+        /// <summary>初回は見本と同梱メーカーカタログで作る。読み込みに失敗した場合は例外を返し、既存ファイルには触れない。</summary>
         public void Load()
         {
             if (File.Exists(FilePath)) Catalog = XmlStore.Load<Catalog>(FilePath);
-            else Replace(SampleCatalog.Create());
+            else
+            {
+                var first = SampleCatalog.Create();
+                first.Merge(MakerCatalog.LoadAll());
+                Replace(first);
+            }
         }
 
         public void Replace(Catalog catalog)

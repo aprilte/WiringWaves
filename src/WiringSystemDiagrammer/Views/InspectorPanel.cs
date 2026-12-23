@@ -246,7 +246,8 @@ namespace WiringSystemDiagrammer.Views
             _spec.Text = "区分　　" + EnumText.Of(device.Spec.Category) + "\nメーカー　" + device.Spec.Maker + "\n型式　　" + device.Spec.Model +
                          "\n品名　　" + device.Spec.Name + "\n\n接続口\n" +
                          string.Join("\n", device.Spec.Ports.Select(p => "・" + p.Name + "：" + p.End.Summary + "　接続 " +
-                             _document.Project.CountConnections(device.Id, p.Id)));
+                             _document.Project.CountConnections(device.Id, p.Id) +
+                             string.Concat(p.End.PinMap.Select(pin => "\n　　" + pin.Text))));
         }
 
         private void LoadWire(Connection wire)

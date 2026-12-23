@@ -80,6 +80,7 @@ namespace WiringSystemDiagrammer.Drawing
             {
                 case ConnectorShape.M8:
                 case ConnectorShape.M12:
+                case ConnectorShape.Inch78:
                 case ConnectorShape.MetalCircular:
                     RingPins(g, r, pins, male);
                     break;
@@ -101,6 +102,7 @@ namespace WiringSystemDiagrammer.Drawing
                     path.AddEllipse(RectangleF.Inflate(r, -r.Width * 0.1f, -r.Height * 0.1f));
                     break;
                 case ConnectorShape.M12:
+                case ConnectorShape.Inch78:
                 case ConnectorShape.MetalCircular:
                     path.AddEllipse(r);
                     break;

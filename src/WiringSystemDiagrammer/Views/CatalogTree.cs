@@ -16,6 +16,8 @@ namespace WiringSystemDiagrammer.Views
         {
             Dock = DockStyle.Fill, HideSelection = false, ShowNodeToolTips = true, BorderStyle = BorderStyle.None, ItemHeight = 22
         };
+        /// <summary>1 メーカーがこの件数を超えるときは畳んで表示する。</summary>
+        private const int ExpandLimit = 30;
         private Catalog _catalog = new Catalog();
 
         public CatalogTree()
@@ -77,36 +79,57 @@ namespace WiringSystemDiagrammer.Views
         public void SelectItem(string catalogId)
         {
             foreach (TreeNode group in _tree.Nodes)
-                foreach (TreeNode node in group.Nodes)
-                    if (((CatalogItem)node.Tag).CatalogId == catalogId)
-                    {
-                        _tree.SelectedNode = node;
-                        node.EnsureVisible();
-                    }
+                foreach (TreeNode maker in group.Nodes)
+                    foreach (TreeNode node in maker.Nodes)
+                        if (((CatalogItem)node.Tag).CatalogId == catalogId)
+                        {
+                            _tree.SelectedNode = node;
+                            node.EnsureVisible();
+                        }
         }
 
         private void Reload()
         {
             var words = _search.Text.Split(new[] { ' ', '　' }, StringSplitOptions.RemoveEmptyEntries);
             var items = _catalog.Items.Where(i => (Filter == null || Filter(i)) && words.All(w => Matches(i, w)));
+            var shown = 0;
             _tree.BeginUpdate();
             _tree.Nodes.Clear();
             foreach (var group in items.GroupBy(i => i.Category).OrderBy(x => (int)x.Key))
             {
                 var key = group.Key.ToString();
                 var parent = new TreeNode(EnumText.Of(group.Key) + " (" + group.Count() + ")") { ImageKey = key, SelectedImageKey = key };
-                foreach (var item in group.OrderBy(i => i.Model, StringComparer.Ordinal))
-                    parent.Nodes.Add(new TreeNode(string.IsNullOrWhiteSpace(item.Name) ? item.Model : item.Name + "  " + item.LengthText)
+                foreach (var makerGroup in group.GroupBy(i => (i.Maker ?? "").Trim()).OrderBy(x => x.Key, StringComparer.Ordinal))
+                {
+                    var maker = new TreeNode((makerGroup.Key == "" ? "（メーカー未入力）" : makerGroup.Key) + " (" + makerGroup.Count() + ")")
                     {
-                        Tag = item, ImageKey = key, SelectedImageKey = key,
-                        ToolTipText = item.Maker + " " + item.Model + "\n" + item.EndsSummary
-                    });
+                        ImageKey = key, SelectedImageKey = key
+                    };
+                    foreach (var item in makerGroup.OrderBy(i => i.Model, StringComparer.Ordinal).ThenBy(i => i.LengthM))
+                        maker.Nodes.Add(new TreeNode((item.Title + "  " + item.LengthText).Trim())
+                        {
+                            Tag = item, ImageKey = key, SelectedImageKey = key, ToolTipText = ToolTipOf(item)
+                        });
+                    parent.Nodes.Add(maker);
+                    if (makerGroup.Count() <= ExpandLimit) maker.Expand();
+                    shown += makerGroup.Count();
+                }
                 _tree.Nodes.Add(parent);
+                parent.Expand();
             }
-            _tree.ExpandAll();
+            if (shown <= ExpandLimit * 4) _tree.ExpandAll();
             if (0 < _tree.Nodes.Count) _tree.Nodes[0].EnsureVisible();
             _tree.EndUpdate();
             Raise(ItemSelected);
+        }
+
+        private static string ToolTipOf(CatalogItem item)
+        {
+            var lines = new List<string> { item.Maker + " " + item.Model, item.EndsSummary };
+            lines.AddRange(item.Ports.Where(p => 0 < p.End.PinMap.Count)
+                .Select(p => p.Name + "： " + string.Join(" / ", p.End.PinMap.Select(pin => pin.Text))));
+            if (!string.IsNullOrWhiteSpace(item.Note)) lines.Add(item.Note);
+            return string.Join("\n", lines);
         }
 
         private static bool Matches(CatalogItem item, string word)

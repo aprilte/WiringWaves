@@ -6,6 +6,24 @@ using System.Xml.Serialization;
 
 namespace WiringSystemDiagrammer.Core
 {
+    /// <summary>
+    /// ピン 1 本の割り付け。ケーブルの両端は番号・線色・信号で対応付ける（番号が両端で異なる品は信号欄に相手先を書く）。
+    /// </summary>
+    public class PinInfo
+    {
+        [XmlAttribute] public string No { get; set; } = "";
+
+        /// <summary>芯線の色。空は未確認または電線なし。</summary>
+        [XmlAttribute] public string Wire { get; set; } = "";
+        [XmlAttribute] public string Signal { get; set; } = "";
+
+        [XmlIgnore]
+        public string Text
+        {
+            get { return string.Join(" ", new[] { No, Wire, Signal }.Where(t => !string.IsNullOrWhiteSpace(t))); }
+        }
+    }
+
     /// <summary>端末仕様（コネクタ・バラ線・端子台）。</summary>
     public class Termination
     {
@@ -21,6 +39,9 @@ namespace WiringSystemDiagrammer.Core
 
         /// <summary>外観画像の個別指定。空は端末仕様による自動選択。</summary>
         [XmlAttribute] public string ImageId { get; set; } = "";
+
+        /// <summary>ピン配置。空は未登録。接続判定には使わない。</summary>
+        [XmlElement("Pin")] public List<PinInfo> PinMap { get; set; } = new List<PinInfo>();
 
         public static Termination Connector(ConnectorShape shape, ConnectorGender gender, int pins, string coding = "")
         {
@@ -104,11 +125,11 @@ namespace WiringSystemDiagrammer.Core
             get { return Category == PartCategory.RelayConnector || Category == PartCategory.RelayCable; }
         }
 
-        /// <summary>盤・リモート機器のように、他の機器を接続される側か。</summary>
+        /// <summary>盤・リモート機器・分岐コネクタのように、他の機器を接続される側か。</summary>
         [XmlIgnore]
         public bool IsHost
         {
-            get { return Category == PartCategory.Panel || Category == PartCategory.Remote; }
+            get { return Category == PartCategory.Panel || Category == PartCategory.Remote || Category == PartCategory.Branch; }
         }
 
         [XmlIgnore]
@@ -152,6 +173,7 @@ namespace WiringSystemDiagrammer.Core
                 case PartCategory.LightCurtain: return "LC";
                 case PartCategory.SignalLight: return "PL";
                 case PartCategory.Buzzer: return "BZ";
+                case PartCategory.Branch: return "BR";
                 default: return "X";
             }
         }
@@ -165,6 +187,21 @@ namespace WiringSystemDiagrammer.Core
         public CatalogItem Find(string catalogId)
         {
             return Items.FirstOrDefault(i => i.CatalogId == catalogId);
+        }
+
+        /// <summary>登録番号が未登録の品目だけを追加し、件数を返す。既存の品目は変更しない。</summary>
+        public int Merge(Catalog other)
+        {
+            var known = new HashSet<string>(Items.Select(i => i.CatalogId));
+            var added = 0;
+            foreach (var item in other.Items)
+            {
+                if (string.IsNullOrEmpty(item.CatalogId)) item.CatalogId = NewId.Create();
+                if (!known.Add(item.CatalogId)) continue;
+                Items.Add(item);
+                added++;
+            }
+            return added;
         }
     }
 

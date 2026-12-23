@@ -181,7 +181,7 @@ namespace WiringSystemDiagrammer.Core
             return null;
         }
 
-        /// <summary>配線を追加する。盤・リモート側が必ず接続元になるよう向きをそろえる。</summary>
+        /// <summary>配線を追加する。盤・リモート・分岐の順に接続元になるよう向きをそろえる。</summary>
         public Connection Connect(Device a, Port portA, Device b, Port portB)
         {
             var reason = WhyCannotConnect(a, portA, b, portB);
@@ -247,8 +247,13 @@ namespace WiringSystemDiagrammer.Core
 
         private static int HostRank(Device device)
         {
-            if (device.Spec.Category == PartCategory.Panel) return 2;
-            return device.Spec.Category == PartCategory.Remote ? 1 : 0;
+            switch (device.Spec.Category)
+            {
+                case PartCategory.Panel: return 3;
+                case PartCategory.Remote: return 2;
+                case PartCategory.Branch: return 1;
+                default: return 0;
+            }
         }
     }
 }
