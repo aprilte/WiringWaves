@@ -97,6 +97,8 @@ namespace WiringSystemDiagrammer.Core
                 result.Add(new Issue(IssueLevel.Warning, "盤・リモート機器を介さない機器間の接続です"));
 
             result.AddRange(CheckChain(fromPort.End, connection.Relays, toPort.End, from.Tag, to.Tag));
+            result.AddRange(SignalTrace.Check(project, from, fromPort));
+            result.AddRange(SignalTrace.Check(project, to, toPort));
             return result;
         }
 

@@ -4176,7 +4176,7 @@
             <Pin No="1" Wire="" Signal="共通" />
             <Pin No="2" Wire="" Signal="未接続" />
             <Pin No="3" Wire="" Signal="共通" />
-            <Pin No="4" Wire="" Signal="白" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
           </End>
         </Port>
         <Port Id="3" Name="CN2" Side="Right">
@@ -4184,7 +4184,7 @@
             <Pin No="1" Wire="" Signal="共通" />
             <Pin No="2" Wire="" Signal="未接続" />
             <Pin No="3" Wire="" Signal="共通" />
-            <Pin No="4" Wire="" Signal="黒" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
           </End>
         </Port>
       </Ports>
@@ -4212,7 +4212,7 @@
             <Pin No="1" Wire="" Signal="共通" />
             <Pin No="2" Wire="" Signal="未接続" />
             <Pin No="3" Wire="" Signal="共通" />
-            <Pin No="4" Wire="" Signal="白" />
+            <Pin No="4" Wire="" Signal="CN0-2" />
           </End>
         </Port>
         <Port Id="3" Name="CN2" Side="Right">
@@ -4220,7 +4220,7 @@
             <Pin No="1" Wire="" Signal="共通" />
             <Pin No="2" Wire="" Signal="未接続" />
             <Pin No="3" Wire="" Signal="共通" />
-            <Pin No="4" Wire="" Signal="黒" />
+            <Pin No="4" Wire="" Signal="CN0-4" />
           </End>
         </Port>
       </Ports>

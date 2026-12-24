@@ -220,6 +220,12 @@ namespace WiringSystemDiagrammer.Core
                 (c.ToDevice == device.Id && device.FindPort(c.ToPort) == null));
         }
 
+        /// <summary>配置済みの機器のうち、電源仕様が空のものをカタログから補い、件数を返す。</summary>
+        public int FillPower(Catalog catalog)
+        {
+            return Devices.Count(d => !string.IsNullOrEmpty(d.Spec.CatalogId) && d.Spec.FillPower(catalog.Find(d.Spec.CatalogId)));
+        }
+
         /// <summary>選択機器と、その間の配線を複製する。</summary>
         public List<Device> Duplicate(ICollection<string> deviceIds, float dx, float dy)
         {

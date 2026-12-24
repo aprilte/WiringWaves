@@ -70,7 +70,7 @@ class Maker:
                 ET.SubElement(e, tag).text = value
             ports = ET.SubElement(e, 'Ports')
             for n, (port_name, side, end) in enumerate(i['ports'], 1):
-                p = ET.SubElement(ports, 'Port', Id=str(n), Name=port_name, Side=side)
+                p = ET.SubElement(ports, 'Port', Id=str(n), Name=port_name, Side=side, **end.get('power', {}))
                 t = ET.SubElement(p, 'End', Kind=end['Kind'], Shape=end['Shape'], Gender=end['Gender'],
                                   Pins=str(end['Pins']), Coding=end['Coding'], ImageId='')
                 for no, wire, signal in end['pins']:
@@ -151,8 +151,7 @@ def omron():
     wire = [('1', '茶', '共通'), ('2', '白', 'CN1-4'), ('3', '青', '共通'), ('4', '黒', 'CN2-4')]
     for c in 'DG':
         branch('XS5R-D426-%s10-F' % c, 'M12 Y型分岐 メス×2 - バラ線',
-               [('CN0', 'Left', loose(wire))] + [(n, s, dict(e, pins=[(a, b, d.replace('CN0-2', '白').replace('CN0-4', '黒')) for a, b, d in e['pins']]))
-                                                 for n, s, e in joined[1:]], meters(length[c]), src + warn)
+               [('CN0', 'Left', loose(wire))] + joined[1:], meters(length[c]), src + warn)
     parallel = lambda gender: m12(gender, pinmap=[(n, '', '全口並列') for n in '1234'])
     branch('XS5R-D426-1', 'M12 Y型分岐 メス×2 - オス', joined, note=src + warn)
     branch('XS5R-D426-5', 'M12 Y型分岐 全ピン並列', [('CN0', 'Left', parallel(M)), ('CN1', 'Right', parallel(F)), ('CN2', 'Right', parallel(F))], note=src + warn)
@@ -389,6 +388,14 @@ def keyence():
         # 線色はコネクタ側では適合ケーブルの色
         return conn(shape, gender, int(count), coding, pinmap)
 
+    # 消費電流・消費電力。値は通常時・DC24V・負荷電流を除く。条件が複数ある型式は最大値（詳細は備考に転記）。
+    with open(os.path.join(HERE, 'keyence_power.tsv'), encoding='utf-8') as f:
+        power_table = {r['model']: r for r in csv.DictReader(f, delimiter='\t')}
+
+    def supply(end, ma, watt=''):
+        if ma or watt:
+            end['power'] = dict([('Supply', 'DC24V')] + ([('CurrentMa', ma)] if ma else []) + ([('PowerW', watt)] if watt else []))
+
     with open(os.path.join(HERE, 'keyence.tsv'), encoding='utf-8') as f:
         for row in csv.DictReader(f, delimiter='\t'):
             series, model = row['series'], row['model']
@@ -401,6 +408,12 @@ def keyence():
                 ports = [('接続口', 'Left', end(codes[0], series, model, False))]
             note = '出典: キーエンス ' + row['url'] + '（' + CHECKED + '）。'
             ends = [p[2] for p in ports]
+            spec = power_table[model]
+            supply(ends[0], spec['ma'], spec['w'])
+            if row['twin']:
+                supply(ends[1], spec['ma2'])
+            text = re.sub(r'\s*\*\d+', '', spec['text']).strip()
+            note += ('消費（資料の記載）: ' if 'power' in ends[0] else 'DC24V 時の消費電流は資料に記載なし。もれ電流・他条件の値: ') + text + '。'
             if not all(e['pins'] for e in ends):
                 note += 'ピン配置は未確認。'
             if any(e['Kind'] != 'Connector' and e['Pins'] == 0 for e in ends):

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Globalization;
 using System.Linq;
 using System.Windows.Forms;
 using WiringSystemDiagrammer.Core;
@@ -38,7 +39,7 @@ namespace WiringSystemDiagrammer.Dialogs
             Text = title;
             Font = Ui.Font;
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(920, 580);
+            ClientSize = new Size(1160, 580);
             MinimumSize = new Size(720, 520);
             StartPosition = FormStartPosition.CenterParent;
             MinimizeBox = false;
@@ -81,6 +82,12 @@ namespace WiringSystemDiagrammer.Dialogs
             return c == PartCategory.RelayCable || c == PartCategory.Branch;
         }
 
+        /// <summary>中継部品と分岐は結線だけなので、消費電力を持たない。</summary>
+        private static bool HasPower(PartCategory c)
+        {
+            return !IsRelayCategory(c) && c != PartCategory.Branch;
+        }
+
         private void BuildPortColumns()
         {
             _ports.Columns.Add(Ui.Column("name", "接続口名", 120));
@@ -103,6 +110,9 @@ namespace WiringSystemDiagrammer.Dialogs
                 _imageNames[MissingImage + id] = id;
             _ports.Columns.Add(Combo("image", "外観画像", 170, _imageNames.Keys));
             _ports.Columns.Add(new DataGridViewButtonColumn { Name = "map", HeaderText = "ピン配置", Width = 80 });
+            _ports.Columns.Add(Ui.Column("supply", "電源電圧", 80));
+            _ports.Columns.Add(Ui.Column("current", "消費電流 [mA]", 95));
+            _ports.Columns.Add(Ui.Column("power", "消費電力 [W]", 95));
             _ports.CellContentClick += (s, e) =>
             {
                 if (0 <= e.RowIndex && 0 <= e.ColumnIndex && _ports.Columns[e.ColumnIndex].Name == "map") EditPinMap(_ports.Rows[e.RowIndex]);
@@ -185,6 +195,7 @@ namespace WiringSystemDiagrammer.Dialogs
             _prefix.Enabled = !relay;
             _portBar.Visible = !relay;
             _ports.Columns["side"].Visible = !relay;
+            foreach (var name in new[] { "supply", "current", "power" }) _ports.Columns[name].Visible = HasPower(Category);
             if (relay)
             {
                 while (2 < _ports.Rows.Count) _ports.Rows.RemoveAt(_ports.Rows.Count - 1);
@@ -205,7 +216,23 @@ namespace WiringSystemDiagrammer.Dialogs
                 _imageNames.First(x => x.Value == (end.ImageId ?? "")).Key);
             _ports.Rows[index].Tag = port.Id;
             SetPinMap(_ports.Rows[index], end.PinMap);
+            _ports.Rows[index].Cells["supply"].Value = port.Supply;
+            _ports.Rows[index].Cells["current"].Value = NumberText(port.CurrentMa);
+            _ports.Rows[index].Cells["power"].Value = NumberText(port.PowerW);
             _preview.Invalidate();
+        }
+
+        private static string NumberText(decimal value)
+        {
+            return value == 0 ? "" : value.ToString("0.###", CultureInfo.InvariantCulture);
+        }
+
+        /// <summary>空は 0。負の数や数値以外は false。</summary>
+        private static bool TryNumber(string text, out decimal value)
+        {
+            value = 0;
+            return text == "" || (decimal.TryParse(text, NumberStyles.AllowDecimalPoint | NumberStyles.AllowThousands,
+                CultureInfo.InvariantCulture, out value) && 0 <= value);
         }
 
         private static void SetPinMap(DataGridViewRow row, List<PinInfo> map)
@@ -241,11 +268,16 @@ namespace WiringSystemDiagrammer.Dialogs
         {
             int pins;
             int.TryParse(Cell(row, "pins"), out pins);
+            decimal current, power;
+            TryNumber(Cell(row, "current"), out current);
+            TryNumber(Cell(row, "power"), out power);
+            var supply = HasPower(Category) ? PowerSpec.Normalize(Cell(row, "supply")) ?? "" : "";
             var kind = EnumText.Parse<TerminationKind>(Cell(row, "kind"));
             var connector = kind == TerminationKind.Connector;
             return new Port
             {
                 Id = (string)row.Tag, Name = Cell(row, "name"), Side = EnumText.Parse<PortSide>(Cell(row, "side")),
+                Supply = supply, CurrentMa = supply == "" ? 0 : current, PowerW = supply == "" ? 0 : power,
                 End = new Termination
                 {
                     Kind = kind, Pins = Math.Max(0, pins),
@@ -272,6 +304,19 @@ namespace WiringSystemDiagrammer.Dialogs
                 var text = Cell(row, "pins");
                 if (text == "" || (int.TryParse(text, out pins) && 0 <= pins)) continue;
                 Ui.Info(this, "極数/芯数は 0 以上の整数で入力してください（" + Cell(row, "name") + "）。");
+                return;
+            }
+            foreach (DataGridViewRow row in _ports.Rows)
+            {
+                if (!HasPower(Category)) break;
+                decimal current, power;
+                var name = "（" + Cell(row, "name") + "）。";
+                var supply = PowerSpec.Normalize(Cell(row, "supply"));
+                if (!TryNumber(Cell(row, "current"), out current) || !TryNumber(Cell(row, "power"), out power))
+                    Ui.Info(this, "消費電流・消費電力は 0 以上の数値で入力してください" + name);
+                else if (supply == null) Ui.Info(this, "電源電圧は DC24V、AC200V のように入力してください" + name);
+                else if (supply == "" && (0 < current || 0 < power)) Ui.Info(this, "消費電流・消費電力には、電源電圧も入力してください" + name);
+                else continue;
                 return;
             }
             var minPorts = CatalogItem.MinPorts(Category);
