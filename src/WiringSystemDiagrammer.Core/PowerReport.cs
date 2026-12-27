@@ -178,10 +178,10 @@ namespace WiringSystemDiagrammer.Core
             return rows;
         }
 
-        /// <summary>電源仕様がどの口にも無い機器。盤は供給側、分岐は結線だけなので対象外。</summary>
+        /// <summary>電源仕様がどの口にも無い機器。盤は供給側、中継盤と分岐は結線だけなので対象外。</summary>
         private static bool NeedsPower(Device device)
         {
-            return device.Spec.Category != PartCategory.Panel && device.Spec.Category != PartCategory.Branch
+            return device.Spec.Category != PartCategory.Panel && !device.Spec.IsJunction
                 && !device.Spec.Ports.Any(p => p.HasPower);
         }
 
@@ -201,6 +201,7 @@ namespace WiringSystemDiagrammer.Core
                     if (!visited.Add(Key(device, end.Item2))) continue;
                     IEnumerable<Port> next = new Port[0];
                     if (device.Spec.Category == PartCategory.Branch) next = device.Spec.Ports;
+                    else if (device.Spec.Category == PartCategory.RelayBox) next = SignalTrace.LinkedPorts(device.Spec, end.Item2);
                     else if (end.Item2.HasPower && SignalTrace.IsSupplyBroken(project, device, end.Item2))
                         cut.Add(Label(device, end.Item2) + " 電源線の途切れ");
                     else

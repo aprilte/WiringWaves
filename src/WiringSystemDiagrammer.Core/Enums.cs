@@ -9,6 +9,7 @@ namespace WiringSystemDiagrammer.Core
     public enum PartCategory
     {
         [Description("制御盤")] Panel,
+        [Description("中継盤")] RelayBox,
         [Description("リモート機器")] Remote,
         [Description("センサー")] Sensor,
         [Description("モーター")] Motor,

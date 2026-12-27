@@ -11,7 +11,8 @@ namespace WiringSystemDiagrammer.Drawing
         {
             switch (category)
             {
-                case PartCategory.Panel: return Color.FromArgb(52, 73, 94);
+                case PartCategory.Panel:
+                case PartCategory.RelayBox: return Color.FromArgb(52, 73, 94);
                 case PartCategory.Remote: return Color.FromArgb(41, 98, 155);
                 case PartCategory.Sensor: return Color.FromArgb(0, 121, 107);
                 case PartCategory.Motor:
@@ -42,6 +43,15 @@ namespace WiringSystemDiagrammer.Drawing
                         g.DrawLine(pen, 16, 2, 16, 30);
                         g.FillRectangle(solid, 12, 14, 2, 5);
                         g.FillRectangle(solid, 18, 14, 2, 5);
+                        break;
+                    case PartCategory.RelayBox:
+                        Box(g, pen, fill, 2, 3, 28, 26);
+                        for (var y = 7; y <= 21; y += 7)
+                        {
+                            g.FillRectangle(solid, 6, y, 5, 4);
+                            g.FillRectangle(solid, 21, y, 5, 4);
+                            g.DrawLine(pen, 11, y + 2, 21, y + 2);
+                        }
                         break;
                     case PartCategory.Remote:
                         Box(g, pen, fill, 2, 7, 28, 18);

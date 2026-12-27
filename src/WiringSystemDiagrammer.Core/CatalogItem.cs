@@ -147,11 +147,18 @@ namespace WiringSystemDiagrammer.Core
             get { return Category == PartCategory.RelayConnector || Category == PartCategory.RelayCable; }
         }
 
-        /// <summary>盤・リモート機器・分岐コネクタのように、他の機器を接続される側か。</summary>
+        /// <summary>盤・リモート機器・中継盤・分岐コネクタのように、他の機器を接続される側か。</summary>
         [XmlIgnore]
         public bool IsHost
         {
-            get { return Category == PartCategory.Panel || Category == PartCategory.Remote || Category == PartCategory.Branch; }
+            get { return Category == PartCategory.Panel || Category == PartCategory.Remote || IsJunction; }
+        }
+
+        /// <summary>中継盤・分岐コネクタのように、信号を内部で通り抜けさせる機器か。</summary>
+        [XmlIgnore]
+        public bool IsJunction
+        {
+            get { return Category == PartCategory.RelayBox || Category == PartCategory.Branch; }
         }
 
         [XmlIgnore]
@@ -206,10 +213,10 @@ namespace WiringSystemDiagrammer.Core
             return XmlStore.Clone(this);
         }
 
-        /// <summary>登録に必要な接続口の数。分岐コネクタは幹線 1 + 枝 2 の 3 口（4 口以上の分岐もある）。</summary>
+        /// <summary>登録に必要な接続口の数。中継盤は左右の 2 口、分岐コネクタは幹線 1 + 枝 2 の 3 口（それ以上もある）。</summary>
         public static int MinPorts(PartCategory category)
         {
-            return category == PartCategory.Branch ? 3 : 1;
+            return category == PartCategory.Branch ? 3 : category == PartCategory.RelayBox ? 2 : 1;
         }
 
         public static string DefaultTagPrefix(PartCategory category)
@@ -217,6 +224,7 @@ namespace WiringSystemDiagrammer.Core
             switch (category)
             {
                 case PartCategory.Panel: return "CP";
+                case PartCategory.RelayBox: return "JB";
                 case PartCategory.Remote: return "RIO";
                 case PartCategory.Sensor: return "S";
                 case PartCategory.Motor: return "M";

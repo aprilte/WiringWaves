@@ -48,7 +48,7 @@ class Maker:
 
     def add(self, category, model, name, ports, length='', note='', prefix=None, kind='', output=''):
         if prefix is None:
-            prefix = {'Branch': 'BR', 'Sensor': 'S', 'LightCurtain': 'LC', 'DoorSwitch': 'DS', 'Other': 'X'}.get(category, '')
+            prefix = {'Branch': 'BR', 'RelayBox': 'JB', 'Sensor': 'S', 'LightCurtain': 'LC', 'DoorSwitch': 'DS', 'Other': 'X'}.get(category, '')
         self.items.append(dict(category=category, model=model, name=name, ports=ports, length=length, note=note, prefix=prefix,
                                attrs={k: v for k, v in (('Kind', kind), ('Output', output)) if v}))
 
@@ -464,9 +464,20 @@ def keyence():
     k.write()
 
 
+def common():
+    """メーカー品ではない汎用の型枠。左右の同じ順番の口が、同じ番号の端子どうしで直結する。"""
+    c = Maker('（汎用）', 'COMMON')
+    for n in (4, 8, 16):
+        c.add('RelayBox', '中継盤-%d回路' % n, '左右端子台 4P×%d' % n,
+              [('L%d' % i, 'Left', terminal(4)) for i in range(1, n + 1)] + [('R%d' % i, 'Right', terminal(4)) for i in range(1, n + 1)],
+              note='実在の型式ではない汎用の型枠。L1 と R1 のように、左右の同じ番号の口・端子どうしが直結。型式・端子数は実物に合わせて編集する。')
+    c.write()
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     omron()
     balluff()
     smc()
+    common()
     keyence()

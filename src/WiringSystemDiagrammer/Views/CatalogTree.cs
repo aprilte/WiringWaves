@@ -115,15 +115,15 @@ namespace WiringSystemDiagrammer.Views
             Raise(ItemSelected);
         }
 
-        /// <summary>種類・出力形式の段を順に作り、最後に品目を並べる。分類の無い段は省く。</summary>
+        /// <summary>種類・出力形式の段を順に作り、最後に品目を並べる。分類の無い品目は、段を作らず同じ場所に並べる。</summary>
         private static void AddItems(TreeNode parent, List<CatalogItem> items, string key, int depth)
         {
             if (depth < CatalogClass.Levels.Length)
             {
-                var groups = CatalogClass.Levels[depth].Split(items);
-                foreach (var group in groups)
+                List<CatalogItem> unclassified;
+                foreach (var group in CatalogClass.Levels[depth].Split(items, out unclassified))
                     AddItems(AddGroup(parent.Nodes, group.Key, group.Value.Count, key), group.Value, key, depth + 1);
-                if (groups.Count == 0) AddItems(parent, items, key, depth + 1);
+                AddItems(parent, unclassified, key, depth + 1);
                 return;
             }
             foreach (var item in items.OrderBy(i => i.Model, StringComparer.Ordinal).ThenBy(i => i.LengthM))

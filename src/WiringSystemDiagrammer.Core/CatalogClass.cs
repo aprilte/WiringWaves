@@ -20,30 +20,28 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>種類、出力形式の順の段。</summary>
         public static readonly Level[] Levels =
         {
-            new Level("（種類なし）", i => i.Kind, Kinds),
-            new Level("（出力形式なし）", i => i.Output, Outputs)
+            new Level(i => i.Kind, Kinds),
+            new Level(i => i.Output, Outputs)
         };
 
         public class Level
         {
-            private readonly string _empty;
             private readonly Func<CatalogItem, string> _key;
             private readonly string[] _order;
 
-            internal Level(string empty, Func<CatalogItem, string> key, string[] order)
+            internal Level(Func<CatalogItem, string> key, string[] order)
             {
-                _empty = empty;
                 _key = key;
                 _order = order;
             }
 
-            /// <summary>表示名と品目の組。候補順、候補外の名前順、空の順に並べる。どの品目も空なら 0 件を返す。</summary>
-            public List<KeyValuePair<string, List<CatalogItem>>> Split(IEnumerable<CatalogItem> items)
+            /// <summary>表示名と品目の組。候補順、候補外の名前順に並べる。空の品目は unclassified に返す。</summary>
+            public List<KeyValuePair<string, List<CatalogItem>>> Split(IEnumerable<CatalogItem> items, out List<CatalogItem> unclassified)
             {
                 var groups = items.GroupBy(i => (_key(i) ?? "").Trim()).ToList();
-                if (groups.All(g => g.Key == "")) return new List<KeyValuePair<string, List<CatalogItem>>>();
-                return groups.OrderBy(g => g.Key == "" ? _order.Length + 1 : Rank(g.Key)).ThenBy(g => g.Key, StringComparer.Ordinal)
-                    .Select(g => new KeyValuePair<string, List<CatalogItem>>(g.Key == "" ? _empty : g.Key, g.ToList())).ToList();
+                unclassified = groups.Where(g => g.Key == "").SelectMany(g => g).ToList();
+                return groups.Where(g => g.Key != "").OrderBy(g => Rank(g.Key)).ThenBy(g => g.Key, StringComparer.Ordinal)
+                    .Select(g => new KeyValuePair<string, List<CatalogItem>>(g.Key, g.ToList())).ToList();
             }
 
             private int Rank(string key)

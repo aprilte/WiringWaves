@@ -279,7 +279,7 @@ namespace WiringSystemDiagrammer.Views
                              (p.HasPower ? "\n　　消費 " + PowerSpec.Text(p) : "") +
                              string.Concat(PowerReport.System(_document.Project, device, p).Select(SystemText)) +
                              string.Concat(p.End.PinMap.Select(pin => "\n　　" + pin.Text))));
-            var traces = device.Spec.Category == PartCategory.Branch ? "" : string.Concat(device.Spec.Ports.Select(p => TraceText(device, p)));
+            var traces = device.Spec.IsJunction ? "" : string.Concat(device.Spec.Ports.Select(p => TraceText(device, p)));
             _adapter.Visible = _adapterBar.Visible = 0 < AdapterAdvisor.Targets(device).Count;
             _adapter.Text = "M8-M12 変換　" + (device.Adapter == null ? "なし" : device.Adapter.Title + "  " + device.Adapter.LengthText + "\n（配線したときに自動で入ります）");
             _clearAdapter.Enabled = device.Adapter != null;
@@ -323,7 +323,7 @@ namespace WiringSystemDiagrammer.Views
             var project = _document.Project;
             var ends = new[] { Tuple.Create(wire.FromDevice, wire.FromPort), Tuple.Create(wire.ToDevice, wire.ToPort) };
             var traces = string.Concat(ends.Select(e => Tuple.Create(project.FindDevice(e.Item1), e.Item2))
-                .Where(e => e.Item1 != null && e.Item1.Spec.Category != PartCategory.Branch && e.Item1.FindPort(e.Item2) != null)
+                .Where(e => e.Item1 != null && !e.Item1.Spec.IsJunction && e.Item1.FindPort(e.Item2) != null)
                 .Select(e => TraceText(e.Item1, e.Item1.FindPort(e.Item2))));
             _trace.Text = traces == "" ? "ピン配置が未登録のため追跡できません" : traces.TrimStart('\n');
         }

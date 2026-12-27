@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.Linq;
 using NUnit.Framework;
 using WiringSystemDiagrammer.Core;
@@ -25,10 +26,10 @@ namespace WiringSystemDiagrammer.Tests
         public void EveryMakerIsLoadedWithoutLoss()
         {
             var raw = MakerCatalog.ResourceNames.Count;
-            Assert.That(raw, Is.EqualTo(4));
-            Assert.That(All.Items.Select(i => i.Maker).Distinct(), Is.EquivalentTo(new[] { "キーエンス", "BALLUFF", "オムロン", "SMC" }));
+            Assert.That(raw, Is.EqualTo(5));
+            Assert.That(All.Items.Select(i => i.Maker).Distinct(), Is.EquivalentTo(new[] { "キーエンス", "BALLUFF", "オムロン", "SMC", "（汎用）" }));
             Assert.That(All.Items.Select(i => i.CatalogId), Is.Unique);
-            Assert.That(All.Items.Where(i => string.IsNullOrWhiteSpace(i.Model) || !i.Note.Contains("出典")), Is.Empty);
+            Assert.That(All.Items.Where(i => string.IsNullOrWhiteSpace(i.Model) || !i.Note.Contains(i.Maker == "（汎用）" ? "実在の型式ではない" : "出典")), Is.Empty);
         }
 
         [Test]
@@ -71,10 +72,13 @@ namespace WiringSystemDiagrammer.Tests
         [Test]
         public void LevelsFollowOrderAndSkipUnclassified()
         {
+            List<CatalogItem> rest;
             var items = new[] { "", "自作", "近接センサ", "光電センサ（反射型）" }.Select(k => new CatalogItem { Kind = k }).ToList();
-            Assert.That(CatalogClass.Levels[0].Split(items).Select(g => g.Key).ToArray(),
-                Is.EqualTo(new[] { "光電センサ（反射型）", "近接センサ", "自作", "（種類なし）" }));
-            Assert.That(CatalogClass.Levels[1].Split(items), Is.Empty);
+            Assert.That(CatalogClass.Levels[0].Split(items, out rest).Select(g => g.Key).ToArray(),
+                Is.EqualTo(new[] { "光電センサ（反射型）", "近接センサ", "自作" }));
+            Assert.That(rest, Is.EqualTo(new[] { items[0] }), "分類の無い品目はグループにしない");
+            Assert.That(CatalogClass.Levels[1].Split(items, out rest), Is.Empty);
+            Assert.That(rest.Count, Is.EqualTo(4));
         }
 
         [Test]

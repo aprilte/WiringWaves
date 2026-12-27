@@ -10,7 +10,7 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>機器の接続口に届いた。</summary>
         Reached,
 
-        /// <summary>分岐コネクタの、配線されていない口に出た。</summary>
+        /// <summary>中継盤・分岐コネクタの、配線されていない口に出た。</summary>
         Open,
 
         /// <summary>登録されたピン配置で、相手の無いピンに当たった。</summary>
@@ -26,7 +26,7 @@ namespace WiringSystemDiagrammer.Core
         public TraceEndKind Kind { get; set; }
         public string Text { get; set; } = "";
 
-        /// <summary>届いた機器、または未接続の口を持つ分岐コネクタ。</summary>
+        /// <summary>届いた機器、または未接続の口を持つ中継盤・分岐コネクタ。</summary>
         public Device Device { get; set; }
         public Port Port { get; set; }
 
@@ -55,6 +55,7 @@ namespace WiringSystemDiagrammer.Core
 
     /// <summary>
     /// ピン配置をたどって、機器のピンがどこへつながるかを求める。
+    /// 中継盤は、左右の同じ順番の口を、同じ番号の端子どうしで直結しているとみなす（信号欄に下の書き方があればそれに従う）。
     /// 分岐コネクタの内部結線は、信号欄の次の書き方で表す（どちらか片側の口に書いてあればよい）。
     ///   共通 / 全口並列 … 同じ番号で同じ表記の全口、「口名-番号」… 相手のピン、「番号と内部短絡」… 同じ口の別ピン、未接続 … 結線なし
     /// </summary>
@@ -92,7 +93,7 @@ namespace WiringSystemDiagrammer.Core
         internal static List<Issue> Check(Project project, Device device, Port port)
         {
             var result = new List<Issue>();
-            if (device.Spec.Category == PartCategory.Branch || IsHostDevice(device)) return result;
+            if (device.Spec.IsJunction || IsHostDevice(device)) return result;
             var paths = Trace(project, device, port);
             var open = paths.Where(p => IsCut(p) && p.Ends.Any(e => e.Kind == TraceEndKind.Open)).ToList();
             var isolated = 0 < open.Count && !paths.SelectMany(p => p.Ends).Any(e => e.IsHost);
@@ -180,7 +181,7 @@ namespace WiringSystemDiagrammer.Core
                 if (stop == null) current = Join(side, current, targetPort.End, null, target.Tag + " / " + targetPort.Name, out stop);
                 if (stop != null)
                 {
-                    stop.MayReachHost = stop.Kind == TraceEndKind.Unknown && (IsHostDevice(target) || target.Spec.Category == PartCategory.Branch);
+                    stop.MayReachHost = stop.Kind == TraceEndKind.Unknown && (IsHostDevice(target) || target.Spec.IsJunction);
                     ends.Add(stop);
                 }
                 else Arrive(project, target, targetPort, current, ends, visited);
@@ -191,12 +192,29 @@ namespace WiringSystemDiagrammer.Core
         {
             if (!visited.Add(Key(device, port, pin))) return;
             var place = device.Tag + " / " + port.Name + PinName(pin);
-            if (device.Spec.Category != PartCategory.Branch)
+            if (!device.Spec.IsJunction)
             {
                 ends.Add(Trim(pin.Signal) == NotConnected
                     ? Broken(place + "（未接続のピン）")
                     : new TraceEnd { Kind = TraceEndKind.Reached, Device = device, Port = port, Text = place });
                 return;
+            }
+            if (device.Spec.Category == PartCategory.RelayBox)
+            {
+                // 端子番号の分からない線は、盤の端子に登録した線色で 1 本に決まれば、その端子に入ったとみなす。
+                if (Trim(pin.No) == "") pin = Only(port.End.PinMap, p => p.Wire, pin.Wire) ?? pin;
+                TraceEnd stop;
+                var straight = Straight(project, device, port, pin, place, out stop);
+                if (stop != null)
+                {
+                    ends.Add(stop);
+                    return;
+                }
+                if (straight != null)
+                {
+                    Exit(project, device, straight.Item1, straight.Item2, ends, visited);
+                    return;
+                }
             }
             if (port.End.PinMap.Count == 0)
             {
@@ -216,21 +234,68 @@ namespace WiringSystemDiagrammer.Core
                 ends.Add(end);
                 return;
             }
-            foreach (var exit in exits)
-            {
-                if (!visited.Add(Key(device, exit.Item1, exit.Item2))) continue;
-                if (project.CountConnections(device.Id, exit.Item1.Id) == 0)
-                    ends.Add(new TraceEnd
-                    {
-                        Kind = TraceEndKind.Open, Device = device, Port = exit.Item1,
-                        Text = device.Tag + " / " + exit.Item1.Name + PinName(exit.Item2) + "（未接続の口）"
-                    });
-                else
-                    Leave(project, device, exit.Item1, exit.Item2, ends, visited);
-            }
+            foreach (var exit in exits) Exit(project, device, exit.Item1, exit.Item2, ends, visited);
         }
 
-        /// <summary>分岐コネクタの内部で、指定ピンと同じ線になるピンの一覧（自分を含む）。</summary>
+        /// <summary>中継盤・分岐コネクタの口から、次の配線へ出る。</summary>
+        private static void Exit(Project project, Device device, Port port, PinInfo pin, List<TraceEnd> ends, HashSet<string> visited)
+        {
+            if (!visited.Add(Key(device, port, pin))) return;
+            if (project.CountConnections(device.Id, port.Id) == 0)
+                ends.Add(new TraceEnd
+                {
+                    Kind = TraceEndKind.Open, Device = device, Port = port,
+                    Text = device.Tag + " / " + port.Name + PinName(pin) + "（未接続の口）"
+                });
+            else
+                Leave(project, device, port, pin, ends, visited);
+        }
+
+        /// <summary>中継盤で、反対側の同じ順番にある口。無ければ null。</summary>
+        private static Port Opposite(CatalogItem spec, Port port)
+        {
+            var index = spec.Ports.Where(p => p.Side == port.Side).ToList().IndexOf(port);
+            return spec.Ports.Where(p => p.Side != port.Side).Skip(index).FirstOrDefault();
+        }
+
+        /// <summary>中継盤の直結で出る口とピン。信号欄で内部結線を指定したピン（指定された側も含む）と、相手の口が無い場合は null。</summary>
+        private static Tuple<Port, PinInfo> Straight(Project project, Device device, Port port, PinInfo pin, string place, out TraceEnd stop)
+        {
+            stop = null;
+            var other = Opposite(device.Spec, port);
+            var no = Trim(pin.No);
+            if (other == null || Trim(pin.Signal) != "" || 1 < Linked(device.Spec, port, pin).Count) return null;
+            if (no == "")
+            {
+                // 線色だけが手掛かりのときは、信号欄の指定や、1 つの口への複数配線があると端子を決められない。
+                if (new[] { port, other }.Any(p => p.End.PinMap.Any(m => Trim(m.Signal) != "") || 1 < project.CountConnections(device.Id, p.Id)))
+                {
+                    stop = Unknown(place + "（入る端子を決められない）");
+                    stop.MayReachHost = true;
+                }
+                return Tuple.Create(other, pin);
+            }
+            if (0 < other.End.Pins && !PinNumbers(other.End).Contains(no))
+            {
+                stop = Broken(place + "（" + other.Name + " に同じ番号の端子なし）");
+                return null;
+            }
+            var target = other.End.PinMap.FirstOrDefault(p => Trim(p.No) == no);
+            if (target == null) return Tuple.Create(other, new PinInfo { No = no, Wire = pin.Wire });
+            return Trim(target.Signal) == "" && Linked(device.Spec, other, target).Count <= 1 ? Tuple.Create(other, target) : null;
+        }
+
+        /// <summary>中継盤の内部で、指定した口とつながる口。</summary>
+        internal static List<Port> LinkedPorts(CatalogItem spec, Port port)
+        {
+            var map = port.End.PinMap;
+            var ports = map.SelectMany(p => Linked(spec, port, p)).Select(l => l.Item1).ToList();
+            var other = Opposite(spec, port);
+            if (other != null && (map.Count == 0 || map.Count < port.End.Pins || map.Any(p => Trim(p.Signal) == ""))) ports.Add(other);
+            return ports.Where(p => p != port).Distinct().ToList();
+        }
+
+        /// <summary>中継盤・分岐コネクタの内部で、指定ピンと同じ線になるピンの一覧（自分を含む）。</summary>
         public static List<Tuple<Port, PinInfo>> Linked(CatalogItem spec, Port port, PinInfo pin)
         {
             var all = spec.Ports.SelectMany(p => p.End.PinMap.Select(m => Tuple.Create(p, m))).ToList();

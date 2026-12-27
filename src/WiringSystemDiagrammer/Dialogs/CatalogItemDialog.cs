@@ -86,10 +86,10 @@ namespace WiringSystemDiagrammer.Dialogs
             return c == PartCategory.RelayCable || c == PartCategory.Branch;
         }
 
-        /// <summary>中継部品と分岐は結線だけなので、消費電力を持たない。</summary>
+        /// <summary>中継部品・中継盤・分岐は結線だけなので、消費電力を持たない。</summary>
         private static bool HasPower(PartCategory c)
         {
-            return !IsRelayCategory(c) && c != PartCategory.Branch;
+            return !IsRelayCategory(c) && c != PartCategory.RelayBox && c != PartCategory.Branch;
         }
 
         private void BuildPortColumns()
@@ -145,11 +145,7 @@ namespace WiringSystemDiagrammer.Dialogs
             }
             fields.Controls.Add(_include, 1, 5);
 
-            _portBar.Controls.Add(Ui.Button("接続口を追加", () => AddPortRow(new Port
-            {
-                Name = "P" + (_ports.Rows.Count + 1), Side = Category == PartCategory.Panel ? PortSide.Right : PortSide.Left,
-                End = Termination.Terminal(0)
-            })));
+            _portBar.Controls.Add(Ui.Button("接続口を追加", AddPort));
             _portBar.Controls.Add(Ui.Button("選択行を複製", DuplicatePort));
             _portBar.Controls.Add(Ui.Button("選択行を削除", RemovePort));
 
@@ -176,6 +172,23 @@ namespace WiringSystemDiagrammer.Dialogs
             root.Controls.Add(_preview, 0, 4);
             root.Controls.Add(buttons, 0, 5);
             Controls.Add(root);
+        }
+
+        /// <summary>中継盤は、直結になる左右の口を 1 組ずつ追加する。</summary>
+        private void AddPort()
+        {
+            if (Category == PartCategory.RelayBox)
+            {
+                var no = _ports.Rows.Cast<DataGridViewRow>().Count(r => Cell(r, "side") == EnumText.Of(PortSide.Left)) + 1;
+                AddPortRow(new Port { Name = "L" + no, Side = PortSide.Left, End = Termination.Terminal(4) });
+                AddPortRow(new Port { Name = "R" + no, Side = PortSide.Right, End = Termination.Terminal(4) });
+                return;
+            }
+            AddPortRow(new Port
+            {
+                Name = "P" + (_ports.Rows.Count + 1), Side = Category == PartCategory.Panel ? PortSide.Right : PortSide.Left,
+                End = Termination.Terminal(0)
+            });
         }
 
         private void LoadItem()

@@ -261,6 +261,7 @@ namespace WiringSystemDiagrammer.Core
             switch (device.Spec.Category)
             {
                 case PartCategory.Panel: return 3;
+                case PartCategory.RelayBox: // リモート機器とは上下が決まらないため、同じ順位にして配線した向きを残す。
                 case PartCategory.Remote: return 2;
                 case PartCategory.Branch: return 1;
                 default: return 0;
