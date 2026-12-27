@@ -119,6 +119,12 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>カタログ登録番号。手入力品は空。</summary>
         [XmlAttribute] public string CatalogId { get; set; } = "";
         [XmlAttribute] public PartCategory Category { get; set; } = PartCategory.Other;
+
+        /// <summary>カタログ一覧での種類（光電センサ・近接センサなど）。候補は CatalogClass、自由入力も可。空は分類なし。</summary>
+        [XmlAttribute, DefaultValue("")] public string Kind { get; set; } = "";
+
+        /// <summary>カタログ一覧での出力形式（NPN / PNP など）。空は分類なし。</summary>
+        [XmlAttribute, DefaultValue("")] public string Output { get; set; } = "";
         public string Maker { get; set; } = "";
         public string Model { get; set; } = "";
         public string Name { get; set; } = "";
@@ -185,6 +191,16 @@ namespace WiringSystemDiagrammer.Core
             return Ports.Any(p => p.HasPower);
         }
 
+        /// <summary>空の分類（種類・出力形式）だけを、同じ品目から写す。写したら true。</summary>
+        public bool FillClass(CatalogItem source)
+        {
+            if (source == null) return false;
+            var before = Kind + "\n" + Output;
+            if (string.IsNullOrEmpty(Kind)) Kind = source.Kind;
+            if (string.IsNullOrEmpty(Output)) Output = source.Output;
+            return before != Kind + "\n" + Output;
+        }
+
         public CatalogItem Clone()
         {
             return XmlStore.Clone(this);
@@ -229,9 +245,20 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>登録済みの品目のうち、電源仕様が空のものだけを補い、件数を返す。</summary>
         public int FillPower(Catalog source)
         {
+            return Fill(source, (item, from) => item.FillPower(from));
+        }
+
+        /// <summary>登録済みの品目のうち、分類が空のものだけを補い、件数を返す。</summary>
+        public int FillClass(Catalog source)
+        {
+            return Fill(source, (item, from) => item.FillClass(from));
+        }
+
+        private int Fill(Catalog source, Func<CatalogItem, CatalogItem, bool> fill)
+        {
             var known = source.Items.Where(i => !string.IsNullOrEmpty(i.CatalogId)).ToDictionary(i => i.CatalogId);
             CatalogItem from;
-            return Items.Count(i => known.TryGetValue(i.CatalogId ?? "", out from) && i.FillPower(from));
+            return Items.Count(i => known.TryGetValue(i.CatalogId ?? "", out from) && fill(i, from));
         }
 
         /// <summary>登録番号が未登録の品目だけを追加し、件数を返す。既存の品目は変更しない。</summary>

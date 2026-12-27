@@ -49,6 +49,52 @@ namespace WiringSystemDiagrammer.Tests
             }
         }
 
+        /// <summary>キーエンスのセンサーは、全件に種類と出力形式がある。候補に無い表記は並び順が乱れるため使わない。</summary>
+        [Test]
+        public void KeyenceSensorsAreClassified()
+        {
+            var sensors = All.Items.Where(i => i.Maker == "キーエンス" && !i.IsRelay).ToList();
+            Assert.That(sensors.Where(i => !CatalogClass.Kinds.Contains(i.Kind) || !CatalogClass.Outputs.Contains(i.Output)).Select(i => i.Model), Is.Empty);
+            Assert.That(sensors.Where(i => i.Name.Contains("NPN出力") && i.Output != "NPN" || i.Name.Contains("PNP出力") && i.Output != "PNP"), Is.Empty);
+            foreach (var row in new[]
+            {
+                "PR-G51N|光電センサ（透過型）|NPN", "PZ-G61CP|光電センサ（回帰反射型）|PNP", "PZ-G41B|光電センサ（反射型）|NPN+PNP",
+                "LR-W500C|光電センサ（反射型）|NPN/PNP切換", "ER-08PNC|近接センサ|PNP", "ER-M05NC|近接センサ|NPN", "IV4-500CA|画像センサ（カメラ）|NPN/PNP切換",
+                "IV3-500CA|画像センサ（カメラ）|フォトMOSリレー", "GS-M51N|セーフティドアセンサ|NPN"
+            })
+            {
+                var item = Find("KEYENCE:" + row.Split('|')[0]);
+                Assert.That(item.Model + "|" + item.Kind + "|" + item.Output, Is.EqualTo(row));
+            }
+        }
+
+        [Test]
+        public void LevelsFollowOrderAndSkipUnclassified()
+        {
+            var items = new[] { "", "自作", "近接センサ", "光電センサ（反射型）" }.Select(k => new CatalogItem { Kind = k }).ToList();
+            Assert.That(CatalogClass.Levels[0].Split(items).Select(g => g.Key).ToArray(),
+                Is.EqualTo(new[] { "光電センサ（反射型）", "近接センサ", "自作", "（種類なし）" }));
+            Assert.That(CatalogClass.Levels[1].Split(items), Is.Empty);
+        }
+
+        [Test]
+        public void FillClassKeepsRegisteredValues()
+        {
+            var old = new Catalog();
+            foreach (var id in new[] { "KEYENCE:PR-G51N", "KEYENCE:PR-G51P" })
+            {
+                var item = Find(id).Clone();
+                item.Output = "";
+                item.Kind = "";
+                old.Items.Add(item);
+            }
+            old.Items[1].Kind = "自作の分類";
+            Assert.That(old.FillClass(All), Is.EqualTo(2));
+            Assert.That(old.Items.Select(i => i.Kind + i.Output).ToArray(), Is.EqualTo(new[] { "光電センサ（透過型）NPN", "自作の分類PNP" }));
+            Assert.That(old.FillClass(All), Is.EqualTo(0));
+            Assert.That(XmlStore.Clone(old).Items[1].Kind, Is.EqualTo("自作の分類"));
+        }
+
         /// <summary>製品画像は利用者が登録する。同梱データに画像の指定を入れない。</summary>
         [Test]
         public void NoImageIsBundled()

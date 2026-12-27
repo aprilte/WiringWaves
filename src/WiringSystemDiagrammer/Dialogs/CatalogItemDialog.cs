@@ -22,6 +22,8 @@ namespace WiringSystemDiagrammer.Dialogs
         private readonly TextBox _maker = new TextBox { Dock = DockStyle.Fill };
         private readonly TextBox _model = new TextBox { Dock = DockStyle.Fill };
         private readonly TextBox _name = new TextBox { Dock = DockStyle.Fill };
+        private readonly ComboBox _kind = new ComboBox { Dock = DockStyle.Fill };
+        private readonly ComboBox _output = new ComboBox { Dock = DockStyle.Fill };
         private readonly TextBox _prefix = new TextBox { Dock = DockStyle.Fill };
         private readonly NumericUpDown _length = new NumericUpDown { DecimalPlaces = 2, Maximum = 10000, Dock = DockStyle.Fill };
         private readonly NumericUpDown _lead = new NumericUpDown { Maximum = 3650, Dock = DockStyle.Fill };
@@ -47,6 +49,8 @@ namespace WiringSystemDiagrammer.Dialogs
 
             var categories = EnumText.Values<PartCategory>().Where(c => relayOnly == IsRelayCategory(c) || IsCatalogEdit);
             _category.Items.AddRange(categories.Select(c => (object)EnumText.Of(c)).ToArray());
+            _kind.Items.AddRange(CatalogClass.Kinds);
+            _output.Items.AddRange(CatalogClass.Outputs);
             BuildPortColumns();
             BuildLayout();
             LoadItem();
@@ -130,6 +134,7 @@ namespace WiringSystemDiagrammer.Dialogs
             {
                 Tuple.Create("区分", (Control)_category), Tuple.Create("メーカー", (Control)_maker),
                 Tuple.Create("型式", (Control)_model), Tuple.Create("品名", (Control)_name),
+                Tuple.Create("種類（一覧の分類）", (Control)_kind), Tuple.Create("出力形式", (Control)_output),
                 Tuple.Create("ケーブル長 [m]", (Control)_length), Tuple.Create("標準リードタイム [日]", (Control)_lead),
                 Tuple.Create("タグ接頭辞", (Control)_prefix), Tuple.Create("備考", (Control)_note)
             };
@@ -138,7 +143,7 @@ namespace WiringSystemDiagrammer.Dialogs
                 fields.Controls.Add(Ui.Label(cells[i].Item1), i % 2 * 2, i / 2);
                 fields.Controls.Add(cells[i].Item2, i % 2 * 2 + 1, i / 2);
             }
-            fields.Controls.Add(_include, 1, 4);
+            fields.Controls.Add(_include, 1, 5);
 
             _portBar.Controls.Add(Ui.Button("接続口を追加", () => AddPortRow(new Port
             {
@@ -179,6 +184,8 @@ namespace WiringSystemDiagrammer.Dialogs
             _maker.Text = _source.Maker;
             _model.Text = _source.Model;
             _name.Text = _source.Name;
+            _kind.Text = _source.Kind;
+            _output.Text = _source.Output;
             _prefix.Text = _source.TagPrefix;
             _length.Value = Math.Max(0, Math.Min(_length.Maximum, _source.LengthM));
             _lead.Value = Math.Max(0, Math.Min(_lead.Maximum, _source.LeadTimeDays));
@@ -330,6 +337,8 @@ namespace WiringSystemDiagrammer.Dialogs
             item.Maker = _maker.Text.Trim();
             item.Model = _model.Text.Trim();
             item.Name = _name.Text.Trim();
+            item.Kind = _kind.Text.Trim();
+            item.Output = _output.Text.Trim();
             item.TagPrefix = _prefix.Text.Trim();
             item.LengthM = HasLength(Category) ? _length.Value : 0;
             item.LeadTimeDays = (int)_lead.Value;

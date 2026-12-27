@@ -46,10 +46,11 @@ class Maker:
     def __init__(self, name, key):
         self.name, self.key, self.items = name, key, []
 
-    def add(self, category, model, name, ports, length='', note='', prefix=None):
+    def add(self, category, model, name, ports, length='', note='', prefix=None, kind='', output=''):
         if prefix is None:
             prefix = {'Branch': 'BR', 'Sensor': 'S', 'LightCurtain': 'LC', 'DoorSwitch': 'DS', 'Other': 'X'}.get(category, '')
-        self.items.append(dict(category=category, model=model, name=name, ports=ports, length=length, note=note, prefix=prefix))
+        self.items.append(dict(category=category, model=model, name=name, ports=ports, length=length, note=note, prefix=prefix,
+                               attrs={k: v for k, v in (('Kind', kind), ('Output', output)) if v}))
 
     def cable(self, model, name, a, b, length, note=''):
         self.add('RelayCable', model, name, [('A端', 'Left', a), ('B端', 'Right', b)], length, note)
@@ -64,7 +65,7 @@ class Maker:
         root = ET.Element('Catalog', FormatVersion='1')
         items = ET.SubElement(root, 'Items')
         for i in self.items:
-            e = ET.SubElement(items, 'CatalogItem', CatalogId=self.key + ':' + i['model'], Category=i['category'])
+            e = ET.SubElement(items, 'CatalogItem', CatalogId=self.key + ':' + i['model'], Category=i['category'], **i['attrs'])
             for tag, value in (('Maker', self.name), ('Model', i['model']), ('Name', i['name']), ('TagPrefix', i['prefix']),
                                ('LengthM', str(i['length'] or 0)), ('LeadTimeDays', '0'), ('IncludeInParts', 'true'), ('Note', i['note'])):
                 ET.SubElement(e, tag).text = value
@@ -422,7 +423,7 @@ def keyence():
                 note += '極数は未確認。'
             elif codes[0].startswith('M12') and series not in ('iv3', 'iv4'):
                 note += 'M12 のコードは資料に明記がなく、標準の A として登録。'
-            k.add(row['category'], model, row['name'], ports, note=note)
+            k.add(row['category'], model, row['name'], ports, note=note, kind=row['kind'], output=row['output'])
 
     # 接続ケーブル（コネクタ片端・バラ線）
     p4 = pins(STD4)
