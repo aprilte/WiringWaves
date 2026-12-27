@@ -9090,13 +9090,23 @@
       <LengthM>0.3</LengthM>
       <LeadTimeDays>0</LeadTimeDays>
       <IncludeInParts>true</IncludeInParts>
-      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/lr-z/models/op-80282/（2026-12-27 確認）。4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/lr-z/models/op-80282/（2026-12-27 確認）。4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
       <Ports>
         <Port Id="1" Name="A端" Side="Left">
-          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="" />
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
         <Port Id="2" Name="B端" Side="Right">
-          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
       </Ports>
     </CatalogItem>
@@ -9108,13 +9118,23 @@
       <LengthM>2</LengthM>
       <LeadTimeDays>0</LeadTimeDays>
       <IncludeInParts>true</IncludeInParts>
-      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88456/（2026-12-27 確認）。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88456/（2026-12-27 確認）。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
       <Ports>
         <Port Id="1" Name="A端" Side="Left">
-          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="" />
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
         <Port Id="2" Name="B端" Side="Right">
-          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
       </Ports>
     </CatalogItem>
@@ -9126,13 +9146,23 @@
       <LengthM>2</LengthM>
       <LeadTimeDays>0</LeadTimeDays>
       <IncludeInParts>true</IncludeInParts>
-      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88071/（2026-12-27 確認）。オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88071/（2026-12-27 確認）。オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
       <Ports>
         <Port Id="1" Name="A端" Side="Left">
-          <End Kind="Connector" Shape="M12" Gender="Male" Pins="0" Coding="A" ImageId="" />
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="0" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
         <Port Id="2" Name="B端" Side="Right">
-          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
         </Port>
       </Ports>
     </CatalogItem>
