@@ -1,3 +1,4 @@
+using System.IO;
 using System.Linq;
 using NUnit.Framework;
 using WiringSystemDiagrammer.Core;
@@ -88,6 +89,59 @@ namespace WiringSystemDiagrammer.Tests
             _project.Connections.Clear();
             AdapterAdvisor.Assign(_project, sensor, null);
             Assert.That(_project.Connect(m12, m12.Spec.Ports[0], sensor, sensor.Spec.Ports[0]).Relays, Is.Empty);
+        }
+
+        /// <summary>選び直しと解除は、配線済みの変換にも反映する。主ケーブルなど他の中継部品には触れない。</summary>
+        [TestCase(true)]
+        [TestCase(false)]
+        public void ChangingChoiceReplacesWiredAdapter(bool sensorIsFrom)
+        {
+            var sensor = Place("KEYENCE:PR-G61CP");
+            var remote = Remote(ConnectorShape.M12);
+            var wire = _project.Connect(remote, remote.Spec.Ports[0], sensor, sensor.Spec.Ports[0]);
+            if (sensorIsFrom)
+            {
+                wire.FromDevice = sensor.Id; wire.FromPort = sensor.Spec.Ports[0].Id;
+                wire.ToDevice = remote.Id; wire.ToPort = remote.Spec.Ports[0].Id;
+            }
+            AdapterAdvisor.Assign(_project, sensor, All.Find("KEYENCE:OP-80282"));
+            ConnectionChecker.InsertRelay(_project, wire, All.Find("OMRON:XS5W-D421-D81-F"));
+            Assert.That(AdapterAdvisor.Assign(_project, sensor, All.Find("KEYENCE:OP-88456")), Is.EqualTo(1));
+            var models = wire.Relays.Select(r => r.Spec.Model).ToList();
+            if (!sensorIsFrom) models.Reverse();
+            Assert.That(models, Is.EqualTo(new[] { "OP-88456", "XS5W-D421-D81-F" }));
+            Assert.That(ConnectionChecker.Check(_project, wire), Is.Empty);
+            AdapterAdvisor.Assign(_project, sensor, null);
+            Assert.That(wire.Relays.Select(r => r.Spec.Model), Is.EqualTo(new[] { "XS5W-D421-D81-F" }));
+        }
+
+        /// <summary>以前の版が読み飛ばす要素を含む図面だけ、形式番号を上げる。</summary>
+        [Test]
+        public void FormatVersionIsRaisedOnlyWhenNeeded()
+        {
+            var path = Path.Combine(Path.GetTempPath(), "wsd-" + System.Guid.NewGuid().ToString("N") + ".wsdx");
+            try
+            {
+                var document = new ProjectDocument();
+                var sensor = document.Project.AddDevice(All.Find("KEYENCE:PR-G61CP"), 0, 0);
+                System.Func<int> saved = () =>
+                {
+                    document.Save(path, new ConnectorImage[0]);
+                    return XmlStore.LoadProject(path).FormatVersion;
+                };
+                Assert.That(saved(), Is.EqualTo(1));
+                AdapterAdvisor.Assign(document.Project, sensor, All.Find("KEYENCE:OP-80282"));
+                Assert.That(saved(), Is.EqualTo(2));
+                AdapterAdvisor.Assign(document.Project, sensor, null);
+                Assert.That(saved(), Is.EqualTo(1));
+                document.Project.AddDevice(All.Find("COMMON:中継盤-4回路"), 0, 0);
+                Assert.That(saved(), Is.EqualTo(2));
+            }
+            finally
+            {
+                File.Delete(path);
+                File.Delete(path + ".bak");
+            }
         }
 
         [Test]

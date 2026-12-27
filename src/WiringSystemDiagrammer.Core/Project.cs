@@ -101,9 +101,17 @@ namespace WiringSystemDiagrammer.Core
 
     public class Project
     {
-        public const int CurrentFormatVersion = 1;
+        /// <summary>読み込める最新の形式。2 で、機器に記録した変換と中継盤を追加した。</summary>
+        public const int CurrentFormatVersion = 2;
 
-        [XmlAttribute] public int FormatVersion { get; set; } = CurrentFormatVersion;
+        /// <summary>この図面を正しく扱うのに必要な形式。新しい要素が無ければ 1 とし、以前の版でも開けるようにする。</summary>
+        [XmlIgnore]
+        public int RequiredFormatVersion
+        {
+            get { return Devices.Any(d => d.Adapter != null || d.Spec.Category == PartCategory.RelayBox) ? 2 : 1; }
+        }
+
+        [XmlAttribute] public int FormatVersion { get; set; } = 1;
         public string Title { get; set; } = "";
         public string DrawingNo { get; set; } = "";
         public string Author { get; set; } = "";

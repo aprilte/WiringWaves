@@ -31,9 +31,23 @@ namespace WiringSystemDiagrammer.Core
                     .OrderBy(i => i.CatalogId == Preferred ? 0 : i.Maker == device.Spec.Maker ? 1 : 2).ThenBy(i => i.LengthM).ThenBy(i => Extras(i.Name)).ThenBy(i => i.Model, StringComparer.Ordinal).ToList();
         }
 
-        /// <summary>変換を機器に記録し、配線済みの口にも挿入する。null は記録の解除（挿入済みの中継は残す）。挿入数を返す。</summary>
+        /// <summary>
+        /// 変換を機器に記録し、配線済みの口にも挿入する。口にある別の変換は入れ替える。
+        /// null は記録の解除で、記録していた変換を配線からも外す。挿入・入れ替えの数を返す。
+        /// </summary>
         public static int Assign(Project project, Device device, CatalogItem adapter)
         {
+            foreach (var connection in project.Connections.Where(c => c.Uses(device.Id)))
+            {
+                var isFrom = connection.FromDevice == device.Id;
+                var port = device.FindPort(isFrom ? connection.FromPort : connection.ToPort);
+                var relay = isFrom ? connection.Relays.FirstOrDefault() : connection.Relays.LastOrDefault();
+                if (port == null || relay == null || !Targets(device).Contains(port) || !Fits(relay.Spec, port.End)) continue;
+                if (adapter == null
+                    ? device.Adapter != null && device.Adapter.CatalogId == relay.Spec.CatalogId
+                    : Fits(adapter, port.End) && XmlStore.ToXml(adapter) != XmlStore.ToXml(relay.Spec))
+                    connection.Relays.Remove(relay);
+            }
             device.Adapter = adapter == null ? null : adapter.Clone();
             return project.Connections.Where(c => c.Uses(device.Id)).ToList().Count(c => Apply(project, c, device));
         }
