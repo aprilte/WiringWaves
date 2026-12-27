@@ -450,6 +450,17 @@ def keyence():
             k.cable(model, '%s 4Pメス(%s) - バラ線 %s' % (shape, form, sheath), loose(colors, 4),
                     conn(shape, F, 4, 'A' if shape == 'M12' else '', colors), length,
                     src % series if colors else '出典: キーエンス LR-T シリーズ ラインナップ（' + CHECKED + '）。線色は未確認。')
+
+    # M8-M12 変換ケーブル（両端コネクタ）。ピンの対応は資料に記載がないため、ピン配置は登録しない。
+    base = 'https://www.keyence.co.jp/products/'
+    for model, name, m12_pins, length, page, text in [
+            ('OP-80282', 'M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC', 4, '0.3', 'sensor/photoelectric/lr-z/models/op-80282/',
+             '4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。'),
+            ('OP-88456', 'M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC', 4, '2', 'process/flow/fd-h/models/op-88456/', ''),
+            ('OP-88071', 'M12 オス(ストレート) - M8 4Pメス PUR 耐油', 0, '2', 'process/flow/fd-h/models/op-88071/',
+             'オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。')]:
+        k.cable(model, name, m12(M, m12_pins), conn('M8', F, 4), length,
+                '出典: キーエンス ' + base + page + '（2026-12-27 確認）。' + text + 'M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。')
     k.write()
 
 

@@ -19,6 +19,9 @@ namespace WiringSystemDiagrammer.Core
         public string Note { get; set; } = "";
         public CatalogItem Spec { get; set; } = new CatalogItem();
 
+        /// <summary>配線時に自動で入れる M8-M12 変換。null は指定なし。</summary>
+        public CatalogItem Adapter { get; set; }
+
         public Port FindPort(string portId)
         {
             return Spec.Ports.FirstOrDefault(p => p.Id == portId);
@@ -196,6 +199,7 @@ namespace WiringSystemDiagrammer.Core
                 WireNo = NextWireNo(), FromDevice = a.Id, FromPort = portA.Id, ToDevice = b.Id, ToPort = portB.Id
             };
             Connections.Add(connection);
+            foreach (var device in new[] { a, b }) AdapterAdvisor.Apply(this, connection, device);
             return connection;
         }
 
@@ -236,6 +240,7 @@ namespace WiringSystemDiagrammer.Core
                 copy.Mirrored = source.Mirrored;
                 copy.Location = source.Location;
                 copy.Note = source.Note;
+                copy.Adapter = source.Adapter == null ? null : source.Adapter.Clone();
                 map[source.Id] = copy;
             }
             foreach (var source in Connections.Where(c => map.ContainsKey(c.FromDevice) && map.ContainsKey(c.ToDevice)).ToList())

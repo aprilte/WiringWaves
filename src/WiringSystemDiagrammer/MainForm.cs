@@ -52,6 +52,10 @@ namespace WiringSystemDiagrammer
 
             BuildPages();
             BuildMenu();
+            var toast = new AdapterToast(_document, () => _repository.Catalog);
+            _canvas.Controls.Add(toast);
+            _canvas.DevicePlaced += toast.Suggest;
+            toast.Status += text => _status.Text = text;
             _canvas.Status += text => _status.Text = text;
             _canvas.ItemActivated += (s, e) =>
             {

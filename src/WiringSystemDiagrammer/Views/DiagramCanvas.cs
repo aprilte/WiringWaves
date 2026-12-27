@@ -53,6 +53,9 @@ namespace WiringSystemDiagrammer.Views
         public event EventHandler ItemActivated;
         public event Action<string> Status;
 
+        /// <summary>カタログから機器を 1 台配置した。</summary>
+        public event Action<Device> DevicePlaced;
+
         public bool ShowProcurement
         {
             get { return _renderer.ShowProcurement; }
@@ -149,6 +152,7 @@ namespace WiringSystemDiagrammer.Views
             var device = project.AddDevice(item, x, y);
             Select(new[] { device.Id });
             _document.Commit();
+            if (DevicePlaced != null) DevicePlaced(device);
         }
 
         public void DeleteSelection()
@@ -408,7 +412,8 @@ namespace WiringSystemDiagrammer.Views
             Select(new[] { connection.Id });
             _document.Commit();
             var issues = ConnectionChecker.Check(_document.Project, connection);
-            Say(connection.WireNo + "：" + (issues.Count == 0 ? "接続しました。" : string.Join(" / ", issues.Select(i => i.Text))));
+            var relays = connection.Relays.Count == 0 ? "" : string.Join("・", connection.Relays.Select(r => r.Spec.Model)) + " を入れました。";
+            Say(connection.WireNo + "：" + relays + (issues.Count == 0 ? "接続しました。" : string.Join(" / ", issues.Select(i => i.Text))));
         }
 
         private void FinishBand()

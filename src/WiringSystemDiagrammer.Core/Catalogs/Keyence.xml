@@ -9082,5 +9082,59 @@
         </Port>
       </Ports>
     </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-80282" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-80282</Model>
+      <Name>M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/lr-z/models/op-80282/（2026-12-27 確認）。4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-88456" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-88456</Model>
+      <Name>M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88456/（2026-12-27 確認）。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-88071" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-88071</Model>
+      <Name>M12 オス(ストレート) - M8 4Pメス PUR 耐油</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88071/（2026-12-27 確認）。オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載なし。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="0" Coding="A" ImageId="" />
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
   </Items>
 </Catalog>

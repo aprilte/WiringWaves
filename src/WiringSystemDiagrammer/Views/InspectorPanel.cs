@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
@@ -21,6 +22,10 @@ namespace WiringSystemDiagrammer.Views
         private readonly TextBox _deviceNote = NewText(true);
         private readonly CheckBox _mirrored = new CheckBox { Text = "接続口を左右反転", AutoSize = true };
         private readonly Label _spec = NewInfo();
+
+        private readonly Label _adapter = NewInfo();
+        private readonly Button _clearAdapter;
+        private readonly Control _adapterBar;
 
         private readonly TableLayoutPanel _wirePanel = NewTable();
         private readonly TextBox _wireNo = NewText();
@@ -49,6 +54,10 @@ namespace WiringSystemDiagrammer.Views
             AddRow(_devicePanel, "備考", _deviceNote);
             AddWide(_devicePanel, _mirrored);
             AddWide(_devicePanel, _spec);
+            _clearAdapter = Ui.Button("解除", () => SetAdapter(null));
+            _adapterBar = Flow(Ui.Button("変換を選ぶ...", PickAdapter), _clearAdapter);
+            AddWide(_devicePanel, _adapter);
+            AddWide(_devicePanel, _adapterBar);
             AddWide(_devicePanel, Ui.Button("機器仕様を編集...", EditDevice));
 
             AddRow(_wirePanel, "線番", _wireNo);
@@ -125,6 +134,23 @@ namespace WiringSystemDiagrammer.Views
                 _document.Commit();
                 if (0 < removed) Ui.Info(this, "接続口の削除に伴い、配線を " + removed + " 本削除しました。元に戻す場合は Ctrl+Z です。");
             }
+        }
+
+        private void PickAdapter()
+        {
+            Apply();
+            if (ShownDevice == null) return;
+            var candidates = new HashSet<CatalogItem>(AdapterAdvisor.Candidates(_catalog(), ShownDevice));
+            using (var dialog = new CatalogPickDialog(_catalog(), candidates.Contains, ShownDevice.Tag + " の M8-M12 変換を選択"))
+                if (dialog.ShowDialog(this) == DialogResult.OK) SetAdapter(dialog.Result);
+        }
+
+        private void SetAdapter(CatalogItem adapter)
+        {
+            Apply();
+            if (ShownDevice == null) return;
+            AdapterAdvisor.Assign(_document.Project, ShownDevice, adapter);
+            _document.Commit();
         }
 
         public void AddRelayFromCatalog()
@@ -254,6 +280,9 @@ namespace WiringSystemDiagrammer.Views
                              string.Concat(PowerReport.System(_document.Project, device, p).Select(SystemText)) +
                              string.Concat(p.End.PinMap.Select(pin => "\n　　" + pin.Text))));
             var traces = device.Spec.Category == PartCategory.Branch ? "" : string.Concat(device.Spec.Ports.Select(p => TraceText(device, p)));
+            _adapter.Visible = _adapterBar.Visible = 0 < AdapterAdvisor.Targets(device).Count;
+            _adapter.Text = "M8-M12 変換　" + (device.Adapter == null ? "なし" : device.Adapter.Title + "  " + device.Adapter.LengthText + "\n（配線したときに自動で入ります）");
+            _clearAdapter.Enabled = device.Adapter != null;
             if (traces != "") _spec.Text += "\n\n信号の行き先" + traces;
         }
 
