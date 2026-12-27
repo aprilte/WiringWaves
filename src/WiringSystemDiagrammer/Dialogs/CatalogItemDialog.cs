@@ -22,6 +22,8 @@ namespace WiringSystemDiagrammer.Dialogs
         private readonly TextBox _maker = new TextBox { Dock = DockStyle.Fill };
         private readonly TextBox _model = new TextBox { Dock = DockStyle.Fill };
         private readonly TextBox _name = new TextBox { Dock = DockStyle.Fill };
+        private readonly ComboBox _kind = new ComboBox { Dock = DockStyle.Fill };
+        private readonly ComboBox _output = new ComboBox { Dock = DockStyle.Fill };
         private readonly TextBox _prefix = new TextBox { Dock = DockStyle.Fill };
         private readonly NumericUpDown _length = new NumericUpDown { DecimalPlaces = 2, Maximum = 10000, Dock = DockStyle.Fill };
         private readonly NumericUpDown _lead = new NumericUpDown { Maximum = 3650, Dock = DockStyle.Fill };
@@ -47,6 +49,8 @@ namespace WiringSystemDiagrammer.Dialogs
 
             var categories = EnumText.Values<PartCategory>().Where(c => relayOnly == IsRelayCategory(c) || IsCatalogEdit);
             _category.Items.AddRange(categories.Select(c => (object)EnumText.Of(c)).ToArray());
+            _kind.Items.AddRange(CatalogClass.Kinds);
+            _output.Items.AddRange(CatalogClass.Outputs);
             BuildPortColumns();
             BuildLayout();
             LoadItem();
@@ -82,10 +86,10 @@ namespace WiringSystemDiagrammer.Dialogs
             return c == PartCategory.RelayCable || c == PartCategory.Branch;
         }
 
-        /// <summary>中継部品と分岐は結線だけなので、消費電力を持たない。</summary>
+        /// <summary>中継部品・中継盤・分岐は結線だけなので、消費電力を持たない。</summary>
         private static bool HasPower(PartCategory c)
         {
-            return !IsRelayCategory(c) && c != PartCategory.Branch;
+            return !IsRelayCategory(c) && c != PartCategory.RelayBox && c != PartCategory.Branch;
         }
 
         private void BuildPortColumns()
@@ -130,6 +134,7 @@ namespace WiringSystemDiagrammer.Dialogs
             {
                 Tuple.Create("区分", (Control)_category), Tuple.Create("メーカー", (Control)_maker),
                 Tuple.Create("型式", (Control)_model), Tuple.Create("品名", (Control)_name),
+                Tuple.Create("種類（一覧の分類）", (Control)_kind), Tuple.Create("出力形式", (Control)_output),
                 Tuple.Create("ケーブル長 [m]", (Control)_length), Tuple.Create("標準リードタイム [日]", (Control)_lead),
                 Tuple.Create("タグ接頭辞", (Control)_prefix), Tuple.Create("備考", (Control)_note)
             };
@@ -138,13 +143,9 @@ namespace WiringSystemDiagrammer.Dialogs
                 fields.Controls.Add(Ui.Label(cells[i].Item1), i % 2 * 2, i / 2);
                 fields.Controls.Add(cells[i].Item2, i % 2 * 2 + 1, i / 2);
             }
-            fields.Controls.Add(_include, 1, 4);
+            fields.Controls.Add(_include, 1, 5);
 
-            _portBar.Controls.Add(Ui.Button("接続口を追加", () => AddPortRow(new Port
-            {
-                Name = "P" + (_ports.Rows.Count + 1), Side = Category == PartCategory.Panel ? PortSide.Right : PortSide.Left,
-                End = Termination.Terminal(0)
-            })));
+            _portBar.Controls.Add(Ui.Button("接続口を追加", AddPort));
             _portBar.Controls.Add(Ui.Button("選択行を複製", DuplicatePort));
             _portBar.Controls.Add(Ui.Button("選択行を削除", RemovePort));
 
@@ -173,12 +174,31 @@ namespace WiringSystemDiagrammer.Dialogs
             Controls.Add(root);
         }
 
+        /// <summary>中継盤は、直結になる左右の口を 1 組ずつ追加する。</summary>
+        private void AddPort()
+        {
+            if (Category == PartCategory.RelayBox)
+            {
+                var no = _ports.Rows.Cast<DataGridViewRow>().Count(r => Cell(r, "side") == EnumText.Of(PortSide.Left)) + 1;
+                AddPortRow(new Port { Name = "L" + no, Side = PortSide.Left, End = Termination.Terminal(4) });
+                AddPortRow(new Port { Name = "R" + no, Side = PortSide.Right, End = Termination.Terminal(4) });
+                return;
+            }
+            AddPortRow(new Port
+            {
+                Name = "P" + (_ports.Rows.Count + 1), Side = Category == PartCategory.Panel ? PortSide.Right : PortSide.Left,
+                End = Termination.Terminal(0)
+            });
+        }
+
         private void LoadItem()
         {
             _category.SelectedItem = EnumText.Of(_source.Category);
             _maker.Text = _source.Maker;
             _model.Text = _source.Model;
             _name.Text = _source.Name;
+            _kind.Text = _source.Kind;
+            _output.Text = _source.Output;
             _prefix.Text = _source.TagPrefix;
             _length.Value = Math.Max(0, Math.Min(_length.Maximum, _source.LengthM));
             _lead.Value = Math.Max(0, Math.Min(_lead.Maximum, _source.LeadTimeDays));
@@ -330,6 +350,8 @@ namespace WiringSystemDiagrammer.Dialogs
             item.Maker = _maker.Text.Trim();
             item.Model = _model.Text.Trim();
             item.Name = _name.Text.Trim();
+            item.Kind = _kind.Text.Trim();
+            item.Output = _output.Text.Trim();
             item.TagPrefix = _prefix.Text.Trim();
             item.LengthM = HasLength(Category) ? _length.Value : 0;
             item.LeadTimeDays = (int)_lead.Value;

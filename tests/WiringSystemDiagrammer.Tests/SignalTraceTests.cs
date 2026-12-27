@@ -51,6 +51,20 @@ namespace WiringSystemDiagrammer.Tests
             return string.Join("\n", ConnectionChecker.Check(_project, wire).Select(i => i.Text));
         }
 
+        /// <summary>キーエンスの M8-M12 変換は、同じ番号どうしの直結として登録している。</summary>
+        [TestCase("OP-80282")]
+        [TestCase("OP-88456")]
+        [TestCase("OP-88071")]
+        public void KeyenceAdapterIsStraight(string model)
+        {
+            var sensor = _project.AddDevice(Find("KEYENCE:PR-G61CP"), 0, 0);
+            AdapterAdvisor.Assign(_project, sensor, Find("KEYENCE:" + model));
+            var wire = Wire(_remote, 0, sensor, 0);
+            Assert.That(wire.Relays.Single().Spec.Model, Is.EqualTo(model));
+            foreach (var no in new[] { "1", "2", "3", "4" })
+                Assert.That(Hosts(sensor, no), Is.EqualTo("RIO1 / X0 " + no + "番"));
+        }
+
         [Test]
         public void YBranchCarriesEachLegToItsOwnTrunkPin()
         {
@@ -265,8 +279,10 @@ namespace WiringSystemDiagrammer.Tests
                 var ends = item.Ports.Select(p =>
                 {
                     var opposite = p.End.Gender == ConnectorGender.Male ? ConnectorGender.Female : ConnectorGender.Male;
+                    // 極数が未登録の端末は、ピン配置の本数を相手の極数とする。
+                    var pins = p.End.Pins == 0 ? p.End.PinMap.Count : p.End.Pins;
                     var spec = new CatalogItem { Category = PartCategory.Remote };
-                    spec.Ports.Add(new Port { End = Termination.Connector(p.End.Shape, opposite, p.End.Pins, p.End.Coding) });
+                    spec.Ports.Add(new Port { End = Termination.Connector(p.End.Shape, opposite, pins, p.End.Coding) });
                     return project.AddDevice(spec, 0, 0);
                 }).ToList();
                 var wire = project.Connect(ends[0], ends[0].Spec.Ports[0], ends[1], ends[1].Spec.Ports[0]);

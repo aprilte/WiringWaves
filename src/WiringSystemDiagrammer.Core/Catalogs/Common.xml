@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog FormatVersion="1">
+  <Items>
+    <CatalogItem CatalogId="COMMON:中継盤-4回路" Category="RelayBox">
+      <Maker>（汎用）</Maker>
+      <Model>中継盤-4回路</Model>
+      <Name>左右端子台 4P×4</Name>
+      <TagPrefix>JB</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>実在の型式ではない汎用の型枠。L1 と R1 のように、左右の同じ番号の口・端子どうしが直結。型式・端子数は実物に合わせて編集する。</Note>
+      <Ports>
+        <Port Id="1" Name="L1" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="L2" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="3" Name="L3" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="4" Name="L4" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="5" Name="R1" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="6" Name="R2" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="7" Name="R3" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="8" Name="R4" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="COMMON:中継盤-8回路" Category="RelayBox">
+      <Maker>（汎用）</Maker>
+      <Model>中継盤-8回路</Model>
+      <Name>左右端子台 4P×8</Name>
+      <TagPrefix>JB</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>実在の型式ではない汎用の型枠。L1 と R1 のように、左右の同じ番号の口・端子どうしが直結。型式・端子数は実物に合わせて編集する。</Note>
+      <Ports>
+        <Port Id="1" Name="L1" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="L2" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="3" Name="L3" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="4" Name="L4" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="5" Name="L5" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="6" Name="L6" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="7" Name="L7" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="8" Name="L8" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="9" Name="R1" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="10" Name="R2" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="11" Name="R3" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="12" Name="R4" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="13" Name="R5" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="14" Name="R6" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="15" Name="R7" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="16" Name="R8" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="COMMON:中継盤-16回路" Category="RelayBox">
+      <Maker>（汎用）</Maker>
+      <Model>中継盤-16回路</Model>
+      <Name>左右端子台 4P×16</Name>
+      <TagPrefix>JB</TagPrefix>
+      <LengthM>0</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>実在の型式ではない汎用の型枠。L1 と R1 のように、左右の同じ番号の口・端子どうしが直結。型式・端子数は実物に合わせて編集する。</Note>
+      <Ports>
+        <Port Id="1" Name="L1" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="2" Name="L2" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="3" Name="L3" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="4" Name="L4" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="5" Name="L5" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="6" Name="L6" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="7" Name="L7" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="8" Name="L8" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="9" Name="L9" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="10" Name="L10" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="11" Name="L11" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="12" Name="L12" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="13" Name="L13" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="14" Name="L14" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="15" Name="L15" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="16" Name="L16" Side="Left">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="17" Name="R1" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="18" Name="R2" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="19" Name="R3" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="20" Name="R4" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="21" Name="R5" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="22" Name="R6" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="23" Name="R7" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="24" Name="R8" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="25" Name="R9" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="26" Name="R10" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="27" Name="R11" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="28" Name="R12" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="29" Name="R13" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="30" Name="R14" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="31" Name="R15" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+        <Port Id="32" Name="R16" Side="Right">
+          <End Kind="Terminal" Shape="None" Gender="None" Pins="4" Coding="" ImageId="" />
+        </Port>
+      </Ports>
+    </CatalogItem>
+  </Items>
+</Catalog>

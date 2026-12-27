@@ -46,10 +46,11 @@ class Maker:
     def __init__(self, name, key):
         self.name, self.key, self.items = name, key, []
 
-    def add(self, category, model, name, ports, length='', note='', prefix=None):
+    def add(self, category, model, name, ports, length='', note='', prefix=None, kind='', output=''):
         if prefix is None:
-            prefix = {'Branch': 'BR', 'Sensor': 'S', 'LightCurtain': 'LC', 'DoorSwitch': 'DS', 'Other': 'X'}.get(category, '')
-        self.items.append(dict(category=category, model=model, name=name, ports=ports, length=length, note=note, prefix=prefix))
+            prefix = {'Branch': 'BR', 'RelayBox': 'JB', 'Sensor': 'S', 'LightCurtain': 'LC', 'DoorSwitch': 'DS', 'Other': 'X'}.get(category, '')
+        self.items.append(dict(category=category, model=model, name=name, ports=ports, length=length, note=note, prefix=prefix,
+                               attrs={k: v for k, v in (('Kind', kind), ('Output', output)) if v}))
 
     def cable(self, model, name, a, b, length, note=''):
         self.add('RelayCable', model, name, [('A端', 'Left', a), ('B端', 'Right', b)], length, note)
@@ -64,7 +65,7 @@ class Maker:
         root = ET.Element('Catalog', FormatVersion='1')
         items = ET.SubElement(root, 'Items')
         for i in self.items:
-            e = ET.SubElement(items, 'CatalogItem', CatalogId=self.key + ':' + i['model'], Category=i['category'])
+            e = ET.SubElement(items, 'CatalogItem', CatalogId=self.key + ':' + i['model'], Category=i['category'], **i['attrs'])
             for tag, value in (('Maker', self.name), ('Model', i['model']), ('Name', i['name']), ('TagPrefix', i['prefix']),
                                ('LengthM', str(i['length'] or 0)), ('LeadTimeDays', '0'), ('IncludeInParts', 'true'), ('Note', i['note'])):
                 ET.SubElement(e, tag).text = value
@@ -422,7 +423,7 @@ def keyence():
                 note += '極数は未確認。'
             elif codes[0].startswith('M12') and series not in ('iv3', 'iv4'):
                 note += 'M12 のコードは資料に明記がなく、標準の A として登録。'
-            k.add(row['category'], model, row['name'], ports, note=note)
+            k.add(row['category'], model, row['name'], ports, note=note, kind=row['kind'], output=row['output'])
 
     # 接続ケーブル（コネクタ片端・バラ線）
     p4 = pins(STD4)
@@ -449,7 +450,28 @@ def keyence():
             k.cable(model, '%s 4Pメス(%s) - バラ線 %s' % (shape, form, sheath), loose(colors, 4),
                     conn(shape, F, 4, 'A' if shape == 'M12' else '', colors), length,
                     src % series if colors else '出典: キーエンス LR-T シリーズ ラインナップ（' + CHECKED + '）。線色は未確認。')
+
+    # M8-M12 変換ケーブル（両端コネクタ）。ピンの対応は資料に記載がなく、利用者の判断で同じ番号どうしの直結とする。線色は空欄。
+    base = 'https://www.keyence.co.jp/products/'
+    for model, name, m12_pins, length, page, text in [
+            ('OP-80282', 'M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC', 4, '0.3', 'sensor/photoelectric/lr-z/models/op-80282/',
+             '4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。'),
+            ('OP-88456', 'M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC', 4, '2', 'process/flow/fd-h/models/op-88456/', ''),
+            ('OP-88071', 'M12 オス(ストレート) - M8 4Pメス PUR 耐油', 0, '2', 'process/flow/fd-h/models/op-88071/',
+             'オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。')]:
+        k.cable(model, name, m12(M, m12_pins, 'A', blank('1234')), conn('M8', F, 4, '', blank('1234')), length,
+                '出典: キーエンス ' + base + page + '（2026-12-27 確認）。' + text + 'M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。')
     k.write()
+
+
+def common():
+    """メーカー品ではない汎用の型枠。左右の同じ順番の口が、同じ番号の端子どうしで直結する。"""
+    c = Maker('（汎用）', 'COMMON')
+    for n in (4, 8, 16):
+        c.add('RelayBox', '中継盤-%d回路' % n, '左右端子台 4P×%d' % n,
+              [('L%d' % i, 'Left', terminal(4)) for i in range(1, n + 1)] + [('R%d' % i, 'Right', terminal(4)) for i in range(1, n + 1)],
+              note='実在の型式ではない汎用の型枠。L1 と R1 のように、左右の同じ番号の口・端子どうしが直結。型式・端子数は実物に合わせて編集する。')
+    c.write()
 
 
 if __name__ == '__main__':
@@ -457,4 +479,5 @@ if __name__ == '__main__':
     omron()
     balluff()
     smc()
+    common()
     keyence()

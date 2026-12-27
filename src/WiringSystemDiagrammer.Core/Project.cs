@@ -19,6 +19,9 @@ namespace WiringSystemDiagrammer.Core
         public string Note { get; set; } = "";
         public CatalogItem Spec { get; set; } = new CatalogItem();
 
+        /// <summary>配線時に自動で入れる M8-M12 変換。null は指定なし。</summary>
+        public CatalogItem Adapter { get; set; }
+
         public Port FindPort(string portId)
         {
             return Spec.Ports.FirstOrDefault(p => p.Id == portId);
@@ -98,9 +101,17 @@ namespace WiringSystemDiagrammer.Core
 
     public class Project
     {
-        public const int CurrentFormatVersion = 1;
+        /// <summary>読み込める最新の形式。2 で、機器に記録した変換と中継盤を追加した。</summary>
+        public const int CurrentFormatVersion = 2;
 
-        [XmlAttribute] public int FormatVersion { get; set; } = CurrentFormatVersion;
+        /// <summary>この図面を正しく扱うのに必要な形式。新しい要素が無ければ 1 とし、以前の版でも開けるようにする。</summary>
+        [XmlIgnore]
+        public int RequiredFormatVersion
+        {
+            get { return Devices.Any(d => d.Adapter != null || d.Spec.Category == PartCategory.RelayBox) ? 2 : 1; }
+        }
+
+        [XmlAttribute] public int FormatVersion { get; set; } = 1;
         public string Title { get; set; } = "";
         public string DrawingNo { get; set; } = "";
         public string Author { get; set; } = "";
@@ -196,6 +207,7 @@ namespace WiringSystemDiagrammer.Core
                 WireNo = NextWireNo(), FromDevice = a.Id, FromPort = portA.Id, ToDevice = b.Id, ToPort = portB.Id
             };
             Connections.Add(connection);
+            foreach (var device in new[] { a, b }) AdapterAdvisor.Apply(this, connection, device);
             return connection;
         }
 
@@ -236,6 +248,7 @@ namespace WiringSystemDiagrammer.Core
                 copy.Mirrored = source.Mirrored;
                 copy.Location = source.Location;
                 copy.Note = source.Note;
+                copy.Adapter = source.Adapter == null ? null : source.Adapter.Clone();
                 map[source.Id] = copy;
             }
             foreach (var source in Connections.Where(c => map.ContainsKey(c.FromDevice) && map.ContainsKey(c.ToDevice)).ToList())
@@ -256,6 +269,7 @@ namespace WiringSystemDiagrammer.Core
             switch (device.Spec.Category)
             {
                 case PartCategory.Panel: return 3;
+                case PartCategory.RelayBox: // リモート機器とは上下が決まらないため、同じ順位にして配線した向きを残す。
                 case PartCategory.Remote: return 2;
                 case PartCategory.Branch: return 1;
                 default: return 0;

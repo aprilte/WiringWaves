@@ -16,7 +16,7 @@ namespace WiringSystemDiagrammer.Views
         {
             Dock = DockStyle.Fill, HideSelection = false, ShowNodeToolTips = true, BorderStyle = BorderStyle.None, ItemHeight = 22
         };
-        /// <summary>1 メーカーがこの件数を超えるときは畳んで表示する。</summary>
+        /// <summary>メーカーの直下がこの行数を超えるときは畳んで表示する。</summary>
         private const int ExpandLimit = 30;
         private Catalog _catalog = new Catalog();
 
@@ -34,7 +34,7 @@ namespace WiringSystemDiagrammer.Views
                 images.Images.Add(category.ToString(), bitmap);
             }
             _tree.ImageList = images;
-            var hint = new Label { Text = "検索（型式・品名・メーカー・形状）", Dock = DockStyle.Top, AutoSize = false, Height = 20, ForeColor = Color.DimGray };
+            var hint = new Label { Text = "検索（型式・品名・種類・NPN/PNP・形状）", Dock = DockStyle.Top, AutoSize = false, Height = 20, ForeColor = Color.DimGray };
             Controls.Add(_tree);
             Controls.Add(_search);
             Controls.Add(hint);
@@ -78,14 +78,15 @@ namespace WiringSystemDiagrammer.Views
 
         public void SelectItem(string catalogId)
         {
-            foreach (TreeNode group in _tree.Nodes)
-                foreach (TreeNode maker in group.Nodes)
-                    foreach (TreeNode node in maker.Nodes)
-                        if (((CatalogItem)node.Tag).CatalogId == catalogId)
-                        {
-                            _tree.SelectedNode = node;
-                            node.EnsureVisible();
-                        }
+            var node = Leaves(_tree.Nodes).FirstOrDefault(n => ((CatalogItem)n.Tag).CatalogId == catalogId);
+            if (node == null) return;
+            _tree.SelectedNode = node;
+            node.EnsureVisible();
+        }
+
+        private static IEnumerable<TreeNode> Leaves(TreeNodeCollection nodes)
+        {
+            return nodes.Cast<TreeNode>().SelectMany(n => n.Tag is CatalogItem ? new[] { n } : Leaves(n.Nodes));
         }
 
         private void Reload()
@@ -98,23 +99,14 @@ namespace WiringSystemDiagrammer.Views
             foreach (var group in items.GroupBy(i => i.Category).OrderBy(x => (int)x.Key))
             {
                 var key = group.Key.ToString();
-                var parent = new TreeNode(EnumText.Of(group.Key) + " (" + group.Count() + ")") { ImageKey = key, SelectedImageKey = key };
+                var parent = AddGroup(_tree.Nodes, EnumText.Of(group.Key), group.Count(), key);
                 foreach (var makerGroup in group.GroupBy(i => (i.Maker ?? "").Trim()).OrderBy(x => x.Key, StringComparer.Ordinal))
                 {
-                    var maker = new TreeNode((makerGroup.Key == "" ? "（メーカー未入力）" : makerGroup.Key) + " (" + makerGroup.Count() + ")")
-                    {
-                        ImageKey = key, SelectedImageKey = key
-                    };
-                    foreach (var item in makerGroup.OrderBy(i => i.Model, StringComparer.Ordinal).ThenBy(i => i.LengthM))
-                        maker.Nodes.Add(new TreeNode((item.Title + "  " + item.LengthText).Trim())
-                        {
-                            Tag = item, ImageKey = key, SelectedImageKey = key, ToolTipText = ToolTipOf(item)
-                        });
-                    parent.Nodes.Add(maker);
-                    if (makerGroup.Count() <= ExpandLimit) maker.Expand();
+                    var maker = AddGroup(parent.Nodes, makerGroup.Key == "" ? "（メーカー未入力）" : makerGroup.Key, makerGroup.Count(), key);
+                    AddItems(maker, makerGroup.ToList(), key, 0);
+                    if (maker.Nodes.Count <= ExpandLimit) maker.Expand();
                     shown += makerGroup.Count();
                 }
-                _tree.Nodes.Add(parent);
                 parent.Expand();
             }
             if (shown <= ExpandLimit * 4) _tree.ExpandAll();
@@ -123,9 +115,35 @@ namespace WiringSystemDiagrammer.Views
             Raise(ItemSelected);
         }
 
+        /// <summary>種類・出力形式の段を順に作り、最後に品目を並べる。分類の無い品目は、段を作らず同じ場所に並べる。</summary>
+        private static void AddItems(TreeNode parent, List<CatalogItem> items, string key, int depth)
+        {
+            if (depth < CatalogClass.Levels.Length)
+            {
+                List<CatalogItem> unclassified;
+                foreach (var group in CatalogClass.Levels[depth].Split(items, out unclassified))
+                    AddItems(AddGroup(parent.Nodes, group.Key, group.Value.Count, key), group.Value, key, depth + 1);
+                AddItems(parent, unclassified, key, depth + 1);
+                return;
+            }
+            foreach (var item in items.OrderBy(i => i.Model, StringComparer.Ordinal).ThenBy(i => i.LengthM))
+                parent.Nodes.Add(new TreeNode((item.Title + "  " + item.LengthText).Trim())
+                {
+                    Tag = item, ImageKey = key, SelectedImageKey = key, ToolTipText = ToolTipOf(item)
+                });
+        }
+
+        private static TreeNode AddGroup(TreeNodeCollection nodes, string name, int count, string key)
+        {
+            var node = new TreeNode(name + " (" + count + ")") { ImageKey = key, SelectedImageKey = key };
+            nodes.Add(node);
+            return node;
+        }
+
         private static string ToolTipOf(CatalogItem item)
         {
-            var lines = new List<string> { item.Maker + " " + item.Model, item.EndsSummary };
+            var lines = new List<string> { item.Maker + " " + item.Model, (item.Kind + "  " + item.Output).Trim(), item.EndsSummary };
+            lines.RemoveAll(string.IsNullOrWhiteSpace);
             lines.AddRange(item.Ports.Where(p => 0 < p.End.PinMap.Count)
                 .Select(p => p.Name + "： " + string.Join(" / ", p.End.PinMap.Select(pin => pin.Text))));
             if (!string.IsNullOrWhiteSpace(item.Note)) lines.Add(item.Note);
@@ -134,7 +152,7 @@ namespace WiringSystemDiagrammer.Views
 
         private static bool Matches(CatalogItem item, string word)
         {
-            var text = string.Join("\n", new List<string> { item.Maker, item.Model, item.Name, item.EndsSummary, EnumText.Of(item.Category) });
+            var text = string.Join("\n", new List<string> { item.Maker, item.Model, item.Name, item.EndsSummary, EnumText.Of(item.Category), item.Kind, item.Output });
             return 0 <= text.IndexOf(word, StringComparison.OrdinalIgnoreCase);
         }
 

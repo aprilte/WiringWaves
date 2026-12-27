@@ -119,6 +119,12 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>カタログ登録番号。手入力品は空。</summary>
         [XmlAttribute] public string CatalogId { get; set; } = "";
         [XmlAttribute] public PartCategory Category { get; set; } = PartCategory.Other;
+
+        /// <summary>カタログ一覧での種類（光電センサ・近接センサなど）。候補は CatalogClass、自由入力も可。空は分類なし。</summary>
+        [XmlAttribute, DefaultValue("")] public string Kind { get; set; } = "";
+
+        /// <summary>カタログ一覧での出力形式（NPN / PNP など）。空は分類なし。</summary>
+        [XmlAttribute, DefaultValue("")] public string Output { get; set; } = "";
         public string Maker { get; set; } = "";
         public string Model { get; set; } = "";
         public string Name { get; set; } = "";
@@ -141,11 +147,18 @@ namespace WiringSystemDiagrammer.Core
             get { return Category == PartCategory.RelayConnector || Category == PartCategory.RelayCable; }
         }
 
-        /// <summary>盤・リモート機器・分岐コネクタのように、他の機器を接続される側か。</summary>
+        /// <summary>盤・リモート機器・中継盤・分岐コネクタのように、他の機器を接続される側か。</summary>
         [XmlIgnore]
         public bool IsHost
         {
-            get { return Category == PartCategory.Panel || Category == PartCategory.Remote || Category == PartCategory.Branch; }
+            get { return Category == PartCategory.Panel || Category == PartCategory.Remote || IsJunction; }
+        }
+
+        /// <summary>中継盤・分岐コネクタのように、信号を内部で通り抜けさせる機器か。</summary>
+        [XmlIgnore]
+        public bool IsJunction
+        {
+            get { return Category == PartCategory.RelayBox || Category == PartCategory.Branch; }
         }
 
         [XmlIgnore]
@@ -185,15 +198,25 @@ namespace WiringSystemDiagrammer.Core
             return Ports.Any(p => p.HasPower);
         }
 
+        /// <summary>空の分類（種類・出力形式）だけを、同じ品目から写す。写したら true。</summary>
+        public bool FillClass(CatalogItem source)
+        {
+            if (source == null) return false;
+            var before = Kind + "\n" + Output;
+            if (string.IsNullOrEmpty(Kind)) Kind = source.Kind;
+            if (string.IsNullOrEmpty(Output)) Output = source.Output;
+            return before != Kind + "\n" + Output;
+        }
+
         public CatalogItem Clone()
         {
             return XmlStore.Clone(this);
         }
 
-        /// <summary>登録に必要な接続口の数。分岐コネクタは幹線 1 + 枝 2 の 3 口（4 口以上の分岐もある）。</summary>
+        /// <summary>登録に必要な接続口の数。中継盤は左右の 2 口、分岐コネクタは幹線 1 + 枝 2 の 3 口（それ以上もある）。</summary>
         public static int MinPorts(PartCategory category)
         {
-            return category == PartCategory.Branch ? 3 : 1;
+            return category == PartCategory.Branch ? 3 : category == PartCategory.RelayBox ? 2 : 1;
         }
 
         public static string DefaultTagPrefix(PartCategory category)
@@ -201,6 +224,7 @@ namespace WiringSystemDiagrammer.Core
             switch (category)
             {
                 case PartCategory.Panel: return "CP";
+                case PartCategory.RelayBox: return "JB";
                 case PartCategory.Remote: return "RIO";
                 case PartCategory.Sensor: return "S";
                 case PartCategory.Motor: return "M";
@@ -229,9 +253,20 @@ namespace WiringSystemDiagrammer.Core
         /// <summary>登録済みの品目のうち、電源仕様が空のものだけを補い、件数を返す。</summary>
         public int FillPower(Catalog source)
         {
+            return Fill(source, (item, from) => item.FillPower(from));
+        }
+
+        /// <summary>登録済みの品目のうち、分類が空のものだけを補い、件数を返す。</summary>
+        public int FillClass(Catalog source)
+        {
+            return Fill(source, (item, from) => item.FillClass(from));
+        }
+
+        private int Fill(Catalog source, Func<CatalogItem, CatalogItem, bool> fill)
+        {
             var known = source.Items.Where(i => !string.IsNullOrEmpty(i.CatalogId)).ToDictionary(i => i.CatalogId);
             CatalogItem from;
-            return Items.Count(i => known.TryGetValue(i.CatalogId ?? "", out from) && i.FillPower(from));
+            return Items.Count(i => known.TryGetValue(i.CatalogId ?? "", out from) && fill(i, from));
         }
 
         /// <summary>登録番号が未登録の品目だけを追加し、件数を返す。既存の品目は変更しない。</summary>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog FormatVersion="1">
   <Items>
-    <CatalogItem CatalogId="KEYENCE:PR-G51N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G51N" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G51N</Model>
       <Name>アンプ内蔵型光電センサ 透過</Name>
@@ -28,7 +28,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G56N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G56N" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G56N</Model>
       <Name>アンプ内蔵型光電センサ 透過 (スリット内蔵)</Name>
@@ -55,7 +55,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G61N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G61N" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G61N</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射</Name>
@@ -75,7 +75,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G41N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G41N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G41N</Model>
       <Name>アンプ内蔵型光電センサ 拡散反射 (長距離)</Name>
@@ -95,7 +95,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G42N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G42N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G42N</Model>
       <Name>アンプ内蔵型光電センサ 拡散反射 (近距離)</Name>
@@ -115,7 +115,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G51CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G51CN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-G51CN</Model>
       <Name>アンプ内蔵型光電センサ 透過</Name>
@@ -142,7 +142,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G51P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G51P" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G51P</Model>
       <Name>アンプ内蔵型光電センサ 透過</Name>
@@ -169,7 +169,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G61P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G61P" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G61P</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射</Name>
@@ -189,7 +189,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G51CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G51CP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G51CP</Model>
       <Name>アンプ内蔵型光電センサ 透過</Name>
@@ -216,7 +216,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G61CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G61CP" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G61CP</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射</Name>
@@ -236,7 +236,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G41CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G41CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G41CP</Model>
       <Name>アンプ内蔵型光電センサ 拡散反射 (長距離)</Name>
@@ -256,7 +256,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-G42CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-G42CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-G42CP</Model>
       <Name>アンプ内蔵型光電センサ 拡散反射 (近距離)</Name>
@@ -276,7 +276,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-M51N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-M51N1" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-M51N1</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -302,7 +302,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB15N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB15N1" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB15N1</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -322,7 +322,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB30N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB30N1" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB30N1</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -342,7 +342,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-F51N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-F51N1" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-F51N1</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -368,7 +368,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB15N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB15N1" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB15N1</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -388,7 +388,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB30N1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB30N1" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB30N1</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -408,7 +408,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-M51N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-M51N3" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-M51N3</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -434,7 +434,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB15N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB15N3" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB15N3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -454,7 +454,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB30N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB30N3" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB30N3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -474,7 +474,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-F51N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-F51N3" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-F51N3</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -500,7 +500,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB15N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB15N3" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB15N3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -520,7 +520,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB30N3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB30N3" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB30N3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -540,7 +540,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-M51CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-M51CN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-M51CN</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -566,7 +566,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB15CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB15CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB15CN</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -586,7 +586,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB30CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB30CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-MB30CN</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -606,7 +606,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-F51CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-F51CN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-F51CN</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -632,7 +632,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB15CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB15CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB15CN</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -652,7 +652,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB30CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB30CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PR-FB30CN</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -672,7 +672,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-M51P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-M51P3" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-M51P3</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -698,7 +698,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB15P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB15P3" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-MB15P3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -718,7 +718,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB30P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB30P3" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-MB30P3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -738,7 +738,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-F51P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-F51P3" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-F51P3</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -764,7 +764,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB15P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB15P3" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-FB15P3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -784,7 +784,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB30P3" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB30P3" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-FB30P3</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -804,7 +804,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-M51CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-M51CP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-M51CP</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -830,7 +830,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB15CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB15CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-MB15CP</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -850,7 +850,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-MB30CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-MB30CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-MB30CP</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -870,7 +870,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-F51CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-F51CP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-F51CP</Model>
       <Name>超小型アンプ内蔵型光電センサ 透過</Name>
@@ -896,7 +896,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB15CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB15CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-FB15CP</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -916,7 +916,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PR-FB30CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PR-FB30CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PR-FB30CP</Model>
       <Name>超小型アンプ内蔵型光電センサ BGS反射</Name>
@@ -936,7 +936,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51CN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51CN</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -954,7 +954,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52CN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52CN</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -972,7 +972,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41CN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -987,7 +987,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42CN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1002,7 +1002,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101CN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1017,7 +1017,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102CN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102CN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1032,7 +1032,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61CN" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61CN</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1047,7 +1047,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62CN" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62CN</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1062,7 +1062,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51CP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51CP</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1080,7 +1080,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52CP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52CP</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1098,7 +1098,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41CP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1113,7 +1113,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42CP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1128,7 +1128,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101CP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1143,7 +1143,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102CP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102CP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1158,7 +1158,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61CP" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61CP</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1173,7 +1173,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62CP" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62CP</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1188,7 +1188,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51EN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51EN</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1206,7 +1206,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52EN" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52EN</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1224,7 +1224,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41EN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41EN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1239,7 +1239,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42EN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42EN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1254,7 +1254,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101EN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101EN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1269,7 +1269,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102EN" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102EN</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1284,7 +1284,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61EN" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61EN</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1299,7 +1299,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62EN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62EN" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62EN</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1314,7 +1314,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51EP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51EP</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1332,7 +1332,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52EP" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52EP</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1350,7 +1350,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41EP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41EP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1365,7 +1365,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42EP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42EP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1380,7 +1380,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101EP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101EP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1395,7 +1395,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102EP" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102EP</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1410,7 +1410,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61EP" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61EP</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1425,7 +1425,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62EP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62EP" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62EP</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1440,7 +1440,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51B" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51B</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1458,7 +1458,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52B" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52B</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1476,7 +1476,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41B" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41B</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1491,7 +1491,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42B" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42B</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1506,7 +1506,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101B" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101B</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1521,7 +1521,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102B" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102B</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1536,7 +1536,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61B" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61B</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1551,7 +1551,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62B" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62B" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62B</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1566,7 +1566,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51CB" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51CB</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1584,7 +1584,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52CB" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52CB</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1602,7 +1602,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41CB" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41CB</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1617,7 +1617,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42CB" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42CB</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1632,7 +1632,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101CB" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101CB</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1647,7 +1647,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102CB" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102CB</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1662,7 +1662,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61CB" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61CB</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1677,7 +1677,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62CB" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62CB" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN+PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62CB</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1692,7 +1692,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51N" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51N</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1710,7 +1710,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52N" Category="Sensor" Kind="光電センサ（透過型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52N</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1728,7 +1728,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41N</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1743,7 +1743,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42N</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1758,7 +1758,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101N</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1773,7 +1773,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102N" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102N</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1788,7 +1788,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61N" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61N</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1803,7 +1803,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62N" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62N</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1818,7 +1818,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G51P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G51P" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G51P</Model>
       <Name>アンプ内蔵型光電センサ 透過型 標準</Name>
@@ -1836,7 +1836,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G52P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G52P" Category="Sensor" Kind="光電センサ（透過型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G52P</Model>
       <Name>アンプ内蔵型光電センサ 透過型 ハイパワー</Name>
@@ -1854,7 +1854,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G41P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G41P" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G41P</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 長距離</Name>
@@ -1869,7 +1869,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G42P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G42P" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G42P</Model>
       <Name>アンプ内蔵型光電センサ 反射型 拡散反射 近距離</Name>
@@ -1884,7 +1884,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G101P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G101P" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G101P</Model>
       <Name>アンプ内蔵型光電センサ 反射型 狭視界</Name>
@@ -1899,7 +1899,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G102P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G102P" Category="Sensor" Kind="光電センサ（反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G102P</Model>
       <Name>アンプ内蔵型光電センサ 反射型 限定反射</Name>
@@ -1914,7 +1914,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G61P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G61P" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G61P</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 長距離 (P.R.O.機能付)</Name>
@@ -1929,7 +1929,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PZ-G62P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PZ-G62P" Category="Sensor" Kind="光電センサ（回帰反射型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PZ-G62P</Model>
       <Name>アンプ内蔵型光電センサ 回帰反射型 透明体検出 (P.R.O.機能なし)</Name>
@@ -1944,7 +1944,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZH500N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZH500N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZH500N</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -1964,7 +1964,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB250AN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB250AN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB250AN</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -1984,7 +1984,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB100N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB100N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB100N</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2004,7 +2004,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZH500CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZH500CN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZH500CN</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2024,7 +2024,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB250CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB250CN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB250CN</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2044,7 +2044,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB100CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB100CN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB100CN</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2064,7 +2064,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZH500P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZH500P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZH500P</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2084,7 +2084,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB250AP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB250AP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB250AP</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2104,7 +2104,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB100P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB100P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB100P</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2124,7 +2124,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZH500CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZH500CP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZH500CP</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2144,7 +2144,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB250CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB250CP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB250CP</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2164,7 +2164,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-ZB100CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-ZB100CP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-ZB100CP</Model>
       <Name>アンプ内蔵型CMOSレーザセンサ</Name>
@@ -2184,7 +2184,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB2000" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB2000" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB2000</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2199,7 +2199,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB2000C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB2000C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB2000C</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2214,7 +2214,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB2000CL" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB2000CL" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB2000CL</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2229,7 +2229,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB5000" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB5000" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB5000</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2244,7 +2244,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB5000C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB5000C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB5000C</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2259,7 +2259,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-TB5000CL" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-TB5000CL" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-TB5000CL</Model>
       <Name>アンプ内蔵型TOFレーザセンサ</Name>
@@ -2274,7 +2274,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-W500" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-W500" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-W500</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2294,7 +2294,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-W500C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-W500C" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-W500C</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2314,7 +2314,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-W70" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-W70" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-W70</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2334,7 +2334,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-W70C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-W70C" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-W70C</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2354,7 +2354,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-WF10" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-WF10" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-WF10</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2374,7 +2374,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-WF10C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-WF10C" Category="Sensor" Kind="光電センサ（反射型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-WF10C</Model>
       <Name>ホワイトスポット光電センサ</Name>
@@ -2394,7 +2394,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X50" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X50" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X50</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2409,7 +2409,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X100" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X100" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X100</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2424,7 +2424,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X250" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X250" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X250</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2439,7 +2439,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X50C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X50C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X50C</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2454,7 +2454,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X100C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X100C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X100C</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2469,7 +2469,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X250C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X250C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X250C</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2484,7 +2484,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X50CG" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X50CG" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X50CG</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2499,7 +2499,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X100CG" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X100CG" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X100CG</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2514,7 +2514,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-X250CG" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-X250CG" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-X250CG</Model>
       <Name>CMOSレーザセンサ</Name>
@@ -2529,7 +2529,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-XN11N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-XN11N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-XN11N</Model>
       <Name>CMOSレーザセンサ アンプ</Name>
@@ -2544,7 +2544,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-XN12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-XN12N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LR-XN12N</Model>
       <Name>CMOSレーザセンサ アンプ</Name>
@@ -2559,7 +2559,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-XN11P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-XN11P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-XN11P</Model>
       <Name>CMOSレーザセンサ アンプ</Name>
@@ -2574,7 +2574,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-XN12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-XN12P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LR-XN12P</Model>
       <Name>CMOSレーザセンサ アンプ</Name>
@@ -2589,7 +2589,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LR-XN11C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LR-XN11C" Category="Sensor" Kind="レーザセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>LR-XN11C</Model>
       <Name>CMOSレーザセンサ アンプ</Name>
@@ -2604,7 +2604,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N11N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N11N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N11N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2623,7 +2623,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N12N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N12N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2640,7 +2640,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N11CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N11CN" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N11CN</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2660,7 +2660,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N12CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N12CN" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N12CN</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2678,7 +2678,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N13N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N13N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N13N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2699,7 +2699,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N14N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N14N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N14N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2718,7 +2718,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N11MN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N11MN" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N11MN</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2738,7 +2738,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N11P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N11P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N11P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2757,7 +2757,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N12P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N12P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2774,7 +2774,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N11CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N11CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N11CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2794,7 +2794,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N12CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N12CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N12CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2812,7 +2812,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N13P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N13P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N13P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2833,7 +2833,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N14P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N14P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N14P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2852,7 +2852,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N13CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N13CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N13CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2872,7 +2872,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N14CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N14CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N14CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2890,7 +2890,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N15CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N15CN" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N15CN</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2910,7 +2910,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N15CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N15CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N15CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2930,7 +2930,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N41N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N41N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N41N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2945,7 +2945,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N42N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N42N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N42N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2960,7 +2960,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N43N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N43N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N43N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2975,7 +2975,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N44N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N44N" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-N44N</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -2990,7 +2990,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N41P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N41P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N41P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3005,7 +3005,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N42P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N42P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N42P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3020,7 +3020,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N43P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N43P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N43P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3035,7 +3035,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N44P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N44P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-N44P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3050,7 +3050,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-N41C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-N41C" Category="Sensor" Kind="ファイバセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FS-N41C</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3065,7 +3065,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V31" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V31" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V31</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3080,7 +3080,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V32" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V32" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V32</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3095,7 +3095,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V31C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V31C" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V31C</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3110,7 +3110,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V32C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V32C" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V32C</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3125,7 +3125,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V33" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V33" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V33</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3140,7 +3140,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V34" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V34" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V34</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3155,7 +3155,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V33C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V33C" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V33C</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3170,7 +3170,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V34C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V34C" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V34C</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3185,7 +3185,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V31P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V31P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V31P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3200,7 +3200,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V32P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V32P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V32P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3215,7 +3215,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V31CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V31CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V31CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3230,7 +3230,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V32CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V32CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V32CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3245,7 +3245,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V33P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V33P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V33P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3260,7 +3260,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V34P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V34P" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V34P</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3275,7 +3275,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V33CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V33CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V33CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3290,7 +3290,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V34CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V34CP" Category="Sensor" Kind="ファイバセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>FS-V34CP</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3305,7 +3305,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FS-V31M" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FS-V31M" Category="Sensor" Kind="ファイバセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>FS-V31M</Model>
       <Name>デジタルファイバセンサ アンプ</Name>
@@ -3320,7 +3320,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N11N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N11N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LV-N11N</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3341,7 +3341,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N12N" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LV-N12N</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3360,7 +3360,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N11CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N11CN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LV-N11CN</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3380,7 +3380,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N12CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N12CN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LV-N12CN</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3398,7 +3398,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N11MN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N11MN" Category="Sensor" Kind="レーザセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>LV-N11MN</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3419,7 +3419,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N11P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N11P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LV-N11P</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3440,7 +3440,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N12P" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LV-N12P</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3459,7 +3459,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N11CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N11CP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LV-N11CP</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3479,7 +3479,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:LV-N12CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:LV-N12CP" Category="Sensor" Kind="レーザセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>LV-N12CP</Model>
       <Name>汎用タイプデジタルレーザセンサ アンプ</Name>
@@ -3497,7 +3497,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N11N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N11N" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PS-N11N</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3517,7 +3517,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N12N" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PS-N12N</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3534,7 +3534,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N11CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N11CN" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PS-N11CN</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3554,7 +3554,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N12CN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N12CN" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PS-N12CN</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3572,7 +3572,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N11P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N11P" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PS-N11P</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3592,7 +3592,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N12P" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PS-N12P</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3609,7 +3609,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N11CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N11CP" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PS-N11CP</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3629,7 +3629,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PS-N12CP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PS-N12CP" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PS-N12CP</Model>
       <Name>アンプ分離型光電センサ アンプ</Name>
@@ -3647,7 +3647,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PX-10" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PX-10" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>PX-10</Model>
       <Name>耐油・防水型光電センサ アンプ</Name>
@@ -3662,7 +3662,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:PX-10P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:PX-10P" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>PX-10P</Model>
       <Name>耐油・防水型光電センサ アンプ</Name>
@@ -3677,7 +3677,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08P</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力</Name>
@@ -3692,7 +3692,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08PNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08PNC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08PNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力 N.C.</Name>
@@ -3707,7 +3707,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08P(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08P(5000)" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08P(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル PNP出力 5 m</Name>
@@ -3722,7 +3722,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08PC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -3737,7 +3737,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08TPC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -3752,7 +3752,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-08P03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力</Name>
@@ -3767,7 +3767,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12P</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力</Name>
@@ -3782,7 +3782,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12PNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12PNC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12PNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力 N.C.</Name>
@@ -3797,7 +3797,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12P(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12P(5000)" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12P(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル PNP出力 5 m</Name>
@@ -3812,7 +3812,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12PC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -3827,7 +3827,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12TPC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -3842,7 +3842,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-12P03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力</Name>
@@ -3857,7 +3857,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-18P</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力</Name>
@@ -3872,7 +3872,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18PNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18PNC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-18PNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力 N.C.</Name>
@@ -3887,7 +3887,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18P(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18P(5000)" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-18P(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル PNP出力 5 m</Name>
@@ -3902,7 +3902,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-18PC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力</Name>
@@ -3917,7 +3917,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-18P03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） PNP出力</Name>
@@ -3932,7 +3932,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-30P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-30P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-30P</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル PNP出力</Name>
@@ -3947,7 +3947,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-30PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-30PC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力</Name>
@@ -3962,7 +3962,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-30P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-30P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-30P03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） PNP出力</Name>
@@ -3977,7 +3977,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-08N</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力</Name>
@@ -3992,7 +3992,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08NNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08NNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-08NNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力 N.C.</Name>
@@ -4007,7 +4007,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08N(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08N(5000)" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-08N(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル NPN出力 5 m</Name>
@@ -4022,7 +4022,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-08N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-08N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-08N03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力</Name>
@@ -4037,7 +4037,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-12N</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力</Name>
@@ -4052,7 +4052,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12NNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12NNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-12NNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力 N.C.</Name>
@@ -4067,7 +4067,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12N(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12N(5000)" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-12N(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル NPN出力 5 m</Name>
@@ -4082,7 +4082,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-12N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-12N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-12N03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力</Name>
@@ -4097,7 +4097,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-18N</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力</Name>
@@ -4112,7 +4112,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18NNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18NNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-18NNC</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力 N.C.</Name>
@@ -4127,7 +4127,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18N(5000)" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18N(5000)" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-18N(5000)</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル NPN出力 5 m</Name>
@@ -4142,7 +4142,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-18N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-18N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-18N03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） NPN出力</Name>
@@ -4157,7 +4157,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-30N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-30N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-30N</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル NPN出力</Name>
@@ -4172,7 +4172,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-30N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-30N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-30N03C</Model>
       <Name>長距離近接センサ 超長距離シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） NPN出力</Name>
@@ -4187,7 +4187,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U08P</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M8 ケーブル PNP出力</Name>
@@ -4202,7 +4202,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U08PC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -4217,7 +4217,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U08TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U08TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U08TPC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -4232,7 +4232,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U12P</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M12 ケーブル PNP出力</Name>
@@ -4247,7 +4247,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U12PC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -4262,7 +4262,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U12TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U12TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U12TPC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -4277,7 +4277,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U18P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U18P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U18P</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M18 ケーブル PNP出力</Name>
@@ -4292,7 +4292,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U18PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U18PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U18PC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力</Name>
@@ -4307,7 +4307,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U30P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U30P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U30P</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M30 ケーブル PNP出力</Name>
@@ -4322,7 +4322,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U30PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-U30PC</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力</Name>
@@ -4337,7 +4337,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-U08N</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M8 ケーブル NPN出力</Name>
@@ -4352,7 +4352,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-U12N</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M12 ケーブル NPN出力</Name>
@@ -4367,7 +4367,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U18N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U18N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-U18N</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M18 ケーブル NPN出力</Name>
@@ -4382,7 +4382,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-U30N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-U30N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-U30N</Model>
       <Name>長距離近接センサ 超長距離非シールド ネジ型 M30 ケーブル NPN出力</Name>
@@ -4397,7 +4397,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル PNP出力 長距離</Name>
@@ -4412,7 +4412,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 長距離</Name>
@@ -4427,7 +4427,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08TPC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 長距離</Name>
@@ -4442,7 +4442,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4457,7 +4457,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 長距離</Name>
@@ -4472,7 +4472,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4487,7 +4487,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12TPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12TPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12TPC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4502,7 +4502,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4517,7 +4517,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL18P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL18P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL18P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル PNP出力 長距離</Name>
@@ -4532,7 +4532,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL18PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL18PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL18PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4547,7 +4547,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL18P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL18P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL18P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4562,7 +4562,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL30P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL30P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL30P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル PNP出力 長距離</Name>
@@ -4577,7 +4577,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL30PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL30PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M30 コネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4592,7 +4592,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL30P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL30P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GL30P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） PNP出力 長距離</Name>
@@ -4607,7 +4607,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル NPN出力 長距離</Name>
@@ -4622,7 +4622,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL08N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL08N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL08N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離</Name>
@@ -4637,7 +4637,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 長距離</Name>
@@ -4652,7 +4652,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL12N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL12N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL12N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離</Name>
@@ -4667,7 +4667,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL18N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL18N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL18N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル NPN出力 長距離</Name>
@@ -4682,7 +4682,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL18N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL18N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL18N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M18 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離</Name>
@@ -4697,7 +4697,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL30N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL30N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL30N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル NPN出力 長距離</Name>
@@ -4712,7 +4712,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GL30N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GL30N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GL30N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M30 ケーブル付きコネクタ（M12 4pin） NPN出力 長距離</Name>
@@ -4727,7 +4727,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM08P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル PNP出力 中距離</Name>
@@ -4742,7 +4742,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM08PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力 中距離</Name>
@@ -4757,7 +4757,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM08P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM08P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM08P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） PNP出力 中距離</Name>
@@ -4772,7 +4772,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GS12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GS12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GS12P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 短距離</Name>
@@ -4787,7 +4787,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GS12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GS12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GS12PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 短距離</Name>
@@ -4802,7 +4802,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GS12P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GS12P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GS12P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 短距離</Name>
@@ -4817,7 +4817,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM12P</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル PNP出力 中距離</Name>
@@ -4832,7 +4832,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM12PC</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力 中距離</Name>
@@ -4847,7 +4847,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM12P03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM12P03C" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GM12P03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） PNP出力 中距離</Name>
@@ -4862,7 +4862,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GM08N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル NPN出力 中距離</Name>
@@ -4877,7 +4877,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM08N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM08N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GM08N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M8 ケーブル付きコネクタ（M12 4pin） NPN出力 中距離</Name>
@@ -4892,7 +4892,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GS12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GS12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GS12N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 短距離</Name>
@@ -4907,7 +4907,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GS12N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GS12N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GS12N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 短距離</Name>
@@ -4922,7 +4922,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GM12N</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル NPN出力 中距離</Name>
@@ -4937,7 +4937,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GM12N03C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GM12N03C" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GM12N03C</Model>
       <Name>長距離近接センサ 汎用メタル シールド ネジ型 M12 ケーブル付きコネクタ（M12 4pin） NPN出力 中距離</Name>
@@ -4952,7 +4952,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR08P</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M8 ケーブル PNP出力</Name>
@@ -4967,7 +4967,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR08PC</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -4982,7 +4982,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR12P</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M12 ケーブル PNP出力</Name>
@@ -4997,7 +4997,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR12PC</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -5012,7 +5012,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR18P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR18P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR18P</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M18 ケーブル PNP出力</Name>
@@ -5027,7 +5027,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR18PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR18PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GR18PC</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力</Name>
@@ -5042,7 +5042,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GR08N</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M8 ケーブル NPN出力</Name>
@@ -5057,7 +5057,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GR12N</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M12 ケーブル NPN出力</Name>
@@ -5072,7 +5072,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GR18N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GR18N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GR18N</Model>
       <Name>長距離近接センサ 耐環境メタル シールド ネジ型 M18 ケーブル NPN出力</Name>
@@ -5087,7 +5087,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW08P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW08P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW08P</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M8 ケーブル PNP出力</Name>
@@ -5102,7 +5102,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW08PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW08PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW08PC</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M8 コネクタ（M8 3pin） PNP出力</Name>
@@ -5117,7 +5117,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW12P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW12P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW12P</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M12 ケーブル PNP出力</Name>
@@ -5132,7 +5132,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW12PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW12PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW12PC</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M12 コネクタ（M12 4pin） PNP出力</Name>
@@ -5147,7 +5147,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW18P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW18P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW18P</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M18 ケーブル PNP出力</Name>
@@ -5162,7 +5162,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW18PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW18PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-GW18PC</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M18 コネクタ（M12 4pin） PNP出力</Name>
@@ -5177,7 +5177,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW08N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW08N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GW08N</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M8 ケーブル NPN出力</Name>
@@ -5192,7 +5192,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW12N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW12N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GW12N</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M12 ケーブル NPN出力</Name>
@@ -5207,7 +5207,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-GW18N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-GW18N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-GW18N</Model>
       <Name>長距離近接センサ 耐溶接メタル シールド ネジ型 M18 ケーブル NPN出力</Name>
@@ -5222,7 +5222,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M045P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M045P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M045P</Model>
       <Name>長距離近接センサ 小型メタル シールド 円柱型 ø4.5 ケーブル PNP出力</Name>
@@ -5237,7 +5237,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M045PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M045PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M045PC</Model>
       <Name>長距離近接センサ 小型メタル シールド 円柱型 ø4.5 コネクタ（M8 3pin） PNP出力</Name>
@@ -5252,7 +5252,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M05P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M05P" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M05P</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M5 ケーブル PNP出力</Name>
@@ -5267,7 +5267,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M05PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M05PC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M05PC</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M5 コネクタ（M8 3pin） PNP出力</Name>
@@ -5282,7 +5282,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08LP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08LP" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M08LP</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M8 L字 ケーブル PNP出力</Name>
@@ -5297,7 +5297,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08LPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08LPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M08LPC</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M8 L字 コネクタ（M8 3pin） PNP出力</Name>
@@ -5312,7 +5312,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08FP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08FP" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M08FP</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝4.7 ケーブル PNP出力</Name>
@@ -5327,7 +5327,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08FPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08FPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M08FPC</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝4.7 コネクタ（M8 3pin） PNP出力</Name>
@@ -5342,7 +5342,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M18FP" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M18FP" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M18FP</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝8 ケーブル PNP出力</Name>
@@ -5357,7 +5357,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M18FPC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M18FPC" Category="Sensor" Kind="近接センサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>ER-M18FPC</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝8 コネクタ（M8 3pin） PNP出力</Name>
@@ -5372,7 +5372,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M045N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M045N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M045N</Model>
       <Name>長距離近接センサ 小型メタル シールド 円柱型 ø4.5 ケーブル NPN出力</Name>
@@ -5387,7 +5387,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M045NC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M045NC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M045NC</Model>
       <Name>長距離近接センサ 小型メタル シールド 円柱型 ø4.5 コネクタ（M8 3pin） NPN出力</Name>
@@ -5402,7 +5402,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M05N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M05N" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M05N</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M5 ケーブル NPN出力</Name>
@@ -5417,7 +5417,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M05NC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M05NC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M05NC</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M5 コネクタ（M8 3pin） NPN出力</Name>
@@ -5432,7 +5432,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08LN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08LN" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M08LN</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M8 L字 ケーブル NPN出力</Name>
@@ -5447,7 +5447,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08LNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08LNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M08LNC</Model>
       <Name>長距離近接センサ 小型メタル シールド ネジ型 M8 L字 コネクタ（M8 3pin） NPN出力</Name>
@@ -5462,7 +5462,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08FN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08FN" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M08FN</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝4.7 ケーブル NPN出力</Name>
@@ -5477,7 +5477,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M08FNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M08FNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M08FNC</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝4.7 コネクタ（M8 3pin） NPN出力</Name>
@@ -5492,7 +5492,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M18FN" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M18FN" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M18FN</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝8 ケーブル NPN出力</Name>
@@ -5507,7 +5507,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:ER-M18FNC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:ER-M18FNC" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>ER-M18FNC</Model>
       <Name>長距離近接センサ 小型メタル シールド 薄型 t＝8 コネクタ（M8 3pin） NPN出力</Name>
@@ -5522,7 +5522,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EV-112F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EV-112F" Category="Sensor" Kind="近接センサ" Output="直流2線式">
       <Maker>キーエンス</Maker>
       <Model>EV-112F</Model>
       <Name>スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)</Name>
@@ -5537,7 +5537,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EV-118F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EV-118F" Category="Sensor" Kind="近接センサ" Output="直流2線式">
       <Maker>キーエンス</Maker>
       <Model>EV-118F</Model>
       <Name>スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)</Name>
@@ -5552,7 +5552,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EV-130F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EV-130F" Category="Sensor" Kind="近接センサ" Output="直流2線式">
       <Maker>キーエンス</Maker>
       <Model>EV-130F</Model>
       <Name>スパッタ対策2線式近接センサ シールド (金属に埋め込み使用可)</Name>
@@ -5567,7 +5567,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EZ-8M" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EZ-8M" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>EZ-8M</Model>
       <Name>3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型</Name>
@@ -5582,7 +5582,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EZ-12M" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EZ-12M" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>EZ-12M</Model>
       <Name>3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型</Name>
@@ -5597,7 +5597,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EZ-18M" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EZ-18M" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>EZ-18M</Model>
       <Name>3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型</Name>
@@ -5612,7 +5612,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EZ-30M" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EZ-30M" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>EZ-30M</Model>
       <Name>3線式近接センサ シールド (金属中に埋め込み使用可) ネジ型</Name>
@@ -5627,7 +5627,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:EZ-18T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:EZ-18T" Category="Sensor" Kind="近接センサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>EZ-18T</Model>
       <Name>3線式近接センサ シールド (金属中に埋め込み使用可) 薄型</Name>
@@ -5642,7 +5642,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:AI-1000" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:AI-1000" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>AI-1000</Model>
       <Name>面光電センサ アンプ</Name>
@@ -5657,7 +5657,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:AI-1000C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:AI-1000C" Category="Sensor" Kind="光電センサ（アンプ分離型）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>AI-1000C</Model>
       <Name>面光電センサ アンプ</Name>
@@ -5672,7 +5672,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC30PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5687,7 +5687,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC40PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC40PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC40PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5702,7 +5702,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC50PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC50PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC50PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5717,7 +5717,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC60PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC60PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC60PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5732,7 +5732,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC75PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC75PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC75PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5747,7 +5747,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC100PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC100PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC100PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5762,7 +5762,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC125PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC125PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC125PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5777,7 +5777,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC150PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC150PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC150PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5792,7 +5792,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC175PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC175PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC175PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5807,7 +5807,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC200PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC200PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC200PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5822,7 +5822,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC30P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC30P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC30P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5837,7 +5837,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC40P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC40P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC40P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5852,7 +5852,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC50P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC50P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC50P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5867,7 +5867,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC60P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC60P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC60P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5882,7 +5882,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC75P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC75P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC75P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5897,7 +5897,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC100P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC100P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC100P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5912,7 +5912,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC125P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC125P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC125P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5927,7 +5927,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC150P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC150P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC150P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5942,7 +5942,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC175P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC175P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC175P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5957,7 +5957,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC200P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC200P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LC200P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5972,7 +5972,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC30N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC30N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC30N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -5987,7 +5987,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC40N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC40N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC40N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6002,7 +6002,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC50N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC50N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC50N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6017,7 +6017,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC60N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC60N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC60N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6032,7 +6032,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC75N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC75N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC75N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6047,7 +6047,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC100N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC100N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC100N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6062,7 +6062,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC125N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC125N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC125N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6077,7 +6077,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC150N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC150N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC150N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6092,7 +6092,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC175N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC175N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC175N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6107,7 +6107,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LC200N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LC200N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LC200N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6122,7 +6122,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT30PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6137,7 +6137,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT40PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT40PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT40PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6152,7 +6152,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT50PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT50PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT50PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6167,7 +6167,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT60PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT60PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT60PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6182,7 +6182,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT80PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT80PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT80PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6197,7 +6197,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT100PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT100PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT100PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6212,7 +6212,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT125PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT125PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT125PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6227,7 +6227,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT150PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT150PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT150PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6242,7 +6242,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT175PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT175PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT175PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6257,7 +6257,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT200PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT200PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT200PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6272,7 +6272,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT30P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT30P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT30P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6287,7 +6287,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT40P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT40P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT40P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6302,7 +6302,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT50P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT50P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT50P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6317,7 +6317,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT60P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT60P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT60P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6332,7 +6332,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT80P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT80P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT80P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6347,7 +6347,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT100P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT100P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT100P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6362,7 +6362,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT125P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT125P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT125P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6377,7 +6377,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT150P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT150P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT150P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6392,7 +6392,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT175P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT175P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT175P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6407,7 +6407,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT200P" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT200P" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LT200P</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6422,7 +6422,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT30N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT30N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT30N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6437,7 +6437,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT40N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT40N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT40N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6452,7 +6452,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT50N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT50N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT50N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6467,7 +6467,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT60N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT60N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT60N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6482,7 +6482,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT80N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT80N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT80N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6497,7 +6497,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT100N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT100N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT100N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6512,7 +6512,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT125N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT125N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT125N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6527,7 +6527,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT150N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT150N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT150N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6542,7 +6542,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT175N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT175N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT175N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6557,7 +6557,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LT200N" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LT200N" Category="Sensor" Kind="シリンダセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>CS-LT200N</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6572,7 +6572,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LDC30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LDC30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LDC30PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6587,7 +6587,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LDT30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LDT30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LDT30PC</Model>
       <Name>ライン型シリンダセンサ</Name>
@@ -6602,7 +6602,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LGF15PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LGF15PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LGF15PC</Model>
       <Name>ライン型シリンダセンサ チャックタイプ</Name>
@@ -6617,7 +6617,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LGF30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LGF30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LGF30PC</Model>
       <Name>ライン型シリンダセンサ チャックタイプ</Name>
@@ -6632,7 +6632,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LGS15PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LGS15PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LGS15PC</Model>
       <Name>ライン型シリンダセンサ チャックタイプ</Name>
@@ -6647,7 +6647,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:CS-LGS30PC" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:CS-LGS30PC" Category="Sensor" Kind="シリンダセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>CS-LGS30PC</Model>
       <Name>ライン型シリンダセンサ チャックタイプ</Name>
@@ -6662,7 +6662,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M001T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M001T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M001T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6677,7 +6677,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M010T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M010T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M010T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6692,7 +6692,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M025T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M025T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M025T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6707,7 +6707,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M100T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M100T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M100T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6722,7 +6722,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M250T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M250T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M250T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6737,7 +6737,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M400T" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M400T" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M400T</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6752,7 +6752,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M001" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M001" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M001</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6767,7 +6767,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M010" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M010" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M010</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6782,7 +6782,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M025" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M025" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M025</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6797,7 +6797,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M100" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M100" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M100</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6812,7 +6812,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M250" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M250" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M250</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6827,7 +6827,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GP-M400" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:GP-M400" Category="Sensor" Kind="圧力センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>GP-M400</Model>
       <Name>耐環境デジタル圧力センサ</Name>
@@ -6842,7 +6842,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FL-001" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FL-001" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FL-001</Model>
       <Name>ガイドパルス式レベルセンサ</Name>
@@ -6857,7 +6857,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FL-S001" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FL-S001" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FL-S001</Model>
       <Name>ガイドパルス式レベルセンサ</Name>
@@ -6872,7 +6872,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FL-C001" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FL-C001" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FL-C001</Model>
       <Name>ガイドパルス式レベルセンサ</Name>
@@ -6887,7 +6887,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G25" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G25" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G25</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6902,7 +6902,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G50" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G50" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G50</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6917,7 +6917,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G80" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G80" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G80</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6932,7 +6932,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G125" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G125" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G125</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6947,7 +6947,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G200" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G200" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G200</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6962,7 +6962,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G25L" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G25L" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G25L</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6977,7 +6977,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G50L" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G50L" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G50L</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -6992,7 +6992,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G80L" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G80L" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G80L</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -7007,7 +7007,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G125L" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G125L" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G125L</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -7022,7 +7022,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-G200L" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-G200L" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-G200L</Model>
       <Name>クランプオン式気体流量計</Name>
@@ -7037,7 +7037,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H10" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H10" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H10</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7052,7 +7052,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H10K" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H10K" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H10K</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7067,7 +7067,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H20" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H20" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H20</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7082,7 +7082,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H20K" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H20K" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H20K</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7097,7 +7097,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H32" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H32" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H32</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7112,7 +7112,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H32K" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H32K" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H32K</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7127,7 +7127,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H22F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H22F" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H22F</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7142,7 +7142,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H32F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H32F" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H32F</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7157,7 +7157,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H47F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H47F" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H47F</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7172,7 +7172,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-H63F" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-H63F" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-H63F</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7187,7 +7187,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T8" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T8" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T8</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7202,7 +7202,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T15" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T15" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T15</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7217,7 +7217,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T25" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T25" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T25</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7232,7 +7232,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T50" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T50" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T50</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7247,7 +7247,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T100" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T100" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T100</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7262,7 +7262,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-T200" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-T200" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-T200</Model>
       <Name>クランプオン式流量センサ 温度測定</Name>
@@ -7277,7 +7277,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FI-1000" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FI-1000" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FI-1000</Model>
       <Name>クランプオン式流量センサ 表示ユニット</Name>
@@ -7292,7 +7292,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-Q10C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-Q10C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-Q10C</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7312,7 +7312,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-Q20C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-Q20C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-Q20C</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7332,7 +7332,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-Q32C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-Q32C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-Q32C</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7352,7 +7352,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-Q50C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-Q50C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-Q50C</Model>
       <Name>クランプオン式流量センサ</Name>
@@ -7372,7 +7372,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-R50" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-R50" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-R50</Model>
       <Name>クランプオン式流量計</Name>
@@ -7392,7 +7392,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-R80" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-R80" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-R80</Model>
       <Name>クランプオン式流量計</Name>
@@ -7412,7 +7412,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-R125" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-R125" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-R125</Model>
       <Name>クランプオン式流量計</Name>
@@ -7432,7 +7432,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-R200" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-R200" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-R200</Model>
       <Name>クランプオン式流量計</Name>
@@ -7452,7 +7452,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-ECA1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-ECA1" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-ECA1</Model>
       <Name>クランプオン式流量センサ アンプ</Name>
@@ -7467,7 +7467,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-ECA1C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-ECA1C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-ECA1C</Model>
       <Name>クランプオン式流量センサ アンプ</Name>
@@ -7482,7 +7482,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-EPA1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-EPA1" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-EPA1</Model>
       <Name>流量・圧力デュアルセンサ アンプ</Name>
@@ -7497,7 +7497,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FD-EPA1C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FD-EPA1C" Category="Sensor" Kind="流量センサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FD-EPA1C</Model>
       <Name>流量・圧力デュアルセンサ アンプ</Name>
@@ -7512,7 +7512,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FR-SA1" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FR-SA1" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FR-SA1</Model>
       <Name>レーダー式レベルセンサ アンプ</Name>
@@ -7527,7 +7527,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FR-SA2" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FR-SA2" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FR-SA2</Model>
       <Name>レーダー式レベルセンサ アンプ</Name>
@@ -7542,7 +7542,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:FR-SA1C" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:FR-SA1C" Category="Sensor" Kind="レベルセンサ" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>FR-SA1C</Model>
       <Name>レーダー式レベルセンサ アンプ</Name>
@@ -7557,7 +7557,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-51P5" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-51P5" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-51P5</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7572,7 +7572,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-51N5" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-51N5" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-51N5</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7587,7 +7587,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-51P10" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-51P10" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-51P10</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7602,7 +7602,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-51N10" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-51N10" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-51N10</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7617,7 +7617,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-51PC" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-51PC" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-51PC</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7632,7 +7632,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-53PC" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-53PC" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-53PC</Model>
       <Name>セーフティドアセンサ 高機能 ロック付</Name>
@@ -7647,7 +7647,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-71P5" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-71P5" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-71P5</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7662,7 +7662,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-71N5" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-71N5" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-71N5</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7677,7 +7677,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-71P10" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-71P10" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-71P10</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7692,7 +7692,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-71N10" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-71N10" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-71N10</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7707,7 +7707,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-71PC" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-71PC" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-71PC</Model>
       <Name>セーフティドアセンサ 標準 ロック付</Name>
@@ -7722,7 +7722,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-73PC" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-73PC" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-73PC</Model>
       <Name>セーフティドアセンサ 高機能 ロック付</Name>
@@ -7737,7 +7737,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-11P5" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-11P5" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-11P5</Model>
       <Name>セーフティドアセンサ 標準</Name>
@@ -7752,7 +7752,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-11N5" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-11N5" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-11N5</Model>
       <Name>セーフティドアセンサ 標準</Name>
@@ -7767,7 +7767,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-11P10" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-11P10" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-11P10</Model>
       <Name>セーフティドアセンサ 標準</Name>
@@ -7782,7 +7782,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-11N10" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-11N10" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-11N10</Model>
       <Name>セーフティドアセンサ 標準</Name>
@@ -7797,7 +7797,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-11PC" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-11PC" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-11PC</Model>
       <Name>セーフティドアセンサ 標準</Name>
@@ -7812,7 +7812,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-10PC" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-10PC" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-10PC</Model>
       <Name>セーフティドアセンサ 単機能</Name>
@@ -7827,7 +7827,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-13P5" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-13P5" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-13P5</Model>
       <Name>セーフティドアセンサ 高機能</Name>
@@ -7842,7 +7842,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-13PC" Category="DoorSwitch">
+    <CatalogItem CatalogId="KEYENCE:GS-13PC" Category="DoorSwitch" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-13PC</Model>
       <Name>セーフティドアセンサ 高機能</Name>
@@ -7857,7 +7857,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M50P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M50P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-M50P</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 小型 端子台</Name>
@@ -7872,7 +7872,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M50N" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M50N" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-M50N</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 小型 端子台</Name>
@@ -7887,7 +7887,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M51P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M51P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-M51P</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 標準</Name>
@@ -7902,7 +7902,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M51N" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M51N" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-M51N</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 標準</Name>
@@ -7917,7 +7917,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M53P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M53P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-M53P</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 小型 M12コネクタ 高機能</Name>
@@ -7932,7 +7932,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M91P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M91P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-M91P</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 標準</Name>
@@ -7947,7 +7947,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M91N" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M91N" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-M91N</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 標準</Name>
@@ -7962,7 +7962,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-M93P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-M93P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-M93P</Model>
       <Name>小型セーフティドアセンサ ヒンジ扉用 高保持力 M12コネクタ 高機能</Name>
@@ -7977,7 +7977,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-ML51P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-ML51P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-ML51P</Model>
       <Name>小型セーフティドアセンサ スライド扉用 M12コネクタ 標準</Name>
@@ -7992,7 +7992,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-ML51N" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-ML51N" Category="DoorLock" Kind="セーフティドアセンサ" Output="NPN">
       <Maker>キーエンス</Maker>
       <Model>GS-ML51N</Model>
       <Name>小型セーフティドアセンサ スライド扉用 M12コネクタ 標準</Name>
@@ -8007,7 +8007,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:GS-ML53P" Category="DoorLock">
+    <CatalogItem CatalogId="KEYENCE:GS-ML53P" Category="DoorLock" Kind="セーフティドアセンサ" Output="PNP">
       <Maker>キーエンス</Maker>
       <Model>GS-ML53P</Model>
       <Name>小型セーフティドアセンサ スライド扉用 M12コネクタ 高機能</Name>
@@ -8022,7 +8022,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV3-500CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV3-500CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="フォトMOSリレー">
       <Maker>キーエンス</Maker>
       <Model>IV3-500CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8040,7 +8040,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV3-500MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV3-500MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="フォトMOSリレー">
       <Maker>キーエンス</Maker>
       <Model>IV3-500MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8058,7 +8058,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV3-600CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV3-600CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="フォトMOSリレー">
       <Maker>キーエンス</Maker>
       <Model>IV3-600CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8076,7 +8076,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV3-600MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV3-600MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="フォトMOSリレー">
       <Maker>キーエンス</Maker>
       <Model>IV3-600MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8094,7 +8094,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H400CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H400CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H400CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8112,7 +8112,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H400MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H400MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H400MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8130,7 +8130,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H500CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H500CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H500CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8148,7 +8148,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H500MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H500MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H500MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8166,7 +8166,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H600CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H600CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H600CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8184,7 +8184,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-H600MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-H600MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-H600MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8202,7 +8202,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-400CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-400CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-400CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8220,7 +8220,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-400MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-400MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-400MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8238,7 +8238,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-500CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-500CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-500CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8256,7 +8256,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-500MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-500MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-500MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8274,7 +8274,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-600CA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-600CA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-600CA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -8292,7 +8292,7 @@
         </Port>
       </Ports>
     </CatalogItem>
-    <CatalogItem CatalogId="KEYENCE:IV4-600MA" Category="Sensor">
+    <CatalogItem CatalogId="KEYENCE:IV4-600MA" Category="Sensor" Kind="画像センサ（カメラ）" Output="NPN/PNP切換">
       <Maker>キーエンス</Maker>
       <Model>IV4-600MA</Model>
       <Name>AI搭載 画像センサ</Name>
@@ -9078,6 +9078,90 @@
             <Pin No="2" Wire="白" Signal="" />
             <Pin No="3" Wire="青" Signal="" />
             <Pin No="4" Wire="黒" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-80282" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-80282</Model>
+      <Name>M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC</Name>
+      <TagPrefix />
+      <LengthM>0.3</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/sensor/photoelectric/lr-z/models/op-80282/（2026-12-27 確認）。4 芯。オス・メスは、対象商品（M8コネクタセンサ）から判断。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-88456" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-88456</Model>
+      <Name>M12 4Pオス(ストレート) - M8 4Pメス(ストレート) PVC</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88456/（2026-12-27 確認）。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="4" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+      </Ports>
+    </CatalogItem>
+    <CatalogItem CatalogId="KEYENCE:OP-88071" Category="RelayCable">
+      <Maker>キーエンス</Maker>
+      <Model>OP-88071</Model>
+      <Name>M12 オス(ストレート) - M8 4Pメス PUR 耐油</Name>
+      <TagPrefix />
+      <LengthM>2</LengthM>
+      <LeadTimeDays>0</LeadTimeDays>
+      <IncludeInParts>true</IncludeInParts>
+      <Note>出典: キーエンス https://www.keyence.co.jp/products/process/flow/fd-h/models/op-88071/（2026-12-27 確認）。オス・メスと M8 の極数は、対象商品（CS-L などの M8 4 ピンのセンサ）から判断。M12 の極数は資料に記載なし。M12 のコードは明記がなく、標準の A として登録。ピンの対応は資料に記載がなく、同じ番号どうしの直結（1-1、2-2、3-3、4-4）として登録（現物で要確認）。</Note>
+      <Ports>
+        <Port Id="1" Name="A端" Side="Left">
+          <End Kind="Connector" Shape="M12" Gender="Male" Pins="0" Coding="A" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
+          </End>
+        </Port>
+        <Port Id="2" Name="B端" Side="Right">
+          <End Kind="Connector" Shape="M8" Gender="Female" Pins="4" Coding="" ImageId="">
+            <Pin No="1" Wire="" Signal="" />
+            <Pin No="2" Wire="" Signal="" />
+            <Pin No="3" Wire="" Signal="" />
+            <Pin No="4" Wire="" Signal="" />
           </End>
         </Port>
       </Ports>

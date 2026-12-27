@@ -52,6 +52,10 @@ namespace WiringSystemDiagrammer
 
             BuildPages();
             BuildMenu();
+            var toast = new AdapterToast(_document, () => _repository.Catalog);
+            _canvas.Controls.Add(toast);
+            _canvas.DevicePlaced += toast.Suggest;
+            toast.Status += text => _status.Text = text;
             _canvas.Status += text => _status.Text = text;
             _canvas.ItemActivated += (s, e) =>
             {
@@ -454,19 +458,21 @@ namespace WiringSystemDiagrammer
                 ChangeCatalog(c => c.Items.RemoveAll(i => i.CatalogId == item.CatalogId));
         }
 
-        /// <summary>既存カタログへ後から追加する。登録済みの品目は利用者の編集を守るため変更せず、空の電源仕様だけを補う。</summary>
+        /// <summary>既存カタログへ後から追加する。登録済みの品目は利用者の編集を守るため変更せず、空の分類と電源仕様だけを補う。</summary>
         private void AddMakerCatalogs()
         {
             var added = 0;
             var filled = 0;
+            var classed = 0;
             ChangeCatalog(c =>
             {
                 var bundled = MakerCatalog.LoadAll();
                 filled = c.FillPower(bundled);
+                classed = c.FillClass(bundled);
                 added = c.Merge(bundled);
             });
-            Ui.Info(this, "同梱メーカーカタログから " + added + " 件を追加し、登録済みの " + filled +
-                          " 件に電源仕様を補いました。登録済みの値は変更していません。");
+            Ui.Info(this, "同梱メーカーカタログから " + added + " 件を追加し、登録済みの品目に、分類 " + classed + " 件、電源仕様 " + filled +
+                          " 件を補いました。登録済みの値は変更していません。");
         }
 
         private void ImportCatalog()

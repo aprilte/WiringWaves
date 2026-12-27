@@ -52,6 +52,7 @@ namespace WiringSystemDiagrammer.Core
                 .Where(i => i != null).Distinct().ToList();
             var file = XmlStore.Clone(Project);
             file.Images = used;
+            file.FormatVersion = file.RequiredFormatVersion;
             XmlStore.Save(path, file);
             EmbeddedImages = used;
             FilePath = path;
